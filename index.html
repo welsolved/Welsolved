@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Welsolved — SaaS Products &amp; Custom Software Development</title>
-  <meta name="description" content="Welsolved is a new software studio building SaaS products and custom software for startups and growing businesses. Tell us what you need and get a reply within 24 hours.">
+  <meta name="description" content="Welsolved designs and builds SaaS products, custom software and mobile apps for startups and growing businesses. Tell us what you need and get a reply within 24 hours.">
   <meta name="theme-color" content="#f5f5f7">
   <meta name="color-scheme" content="light">
 
@@ -16,16 +16,19 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Welsolved">
   <meta property="og:title" content="Have an idea? Consider it Welsolved.">
-  <meta property="og:description" content="A new software studio building SaaS products and custom software for startups and growing businesses.">
+  <meta property="og:description" content="SaaS products, custom software and mobile apps for startups and growing businesses.">
   <meta property="og:image" content="https://welsolved.com/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
 
+  <!-- Apple devices use SF Pro (system font); everywhere else uses Inter. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap">
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
 
-<!-- Icons + the Welsolved mark (used as background art) -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
     <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
@@ -34,6 +37,25 @@
     <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m2 7 10 7 10-7"/></symbol>
+    <symbol id="i-chev-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-chev-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-builders" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.6-3.3 3-5.2 6-5.2s5.4 1.9 6 5.2"/><circle cx="17" cy="9" r="2.6"/><path d="M16.2 14.4c2.6 0 4.4 1.6 4.9 4.6"/></symbol>
+    <symbol id="i-scope" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4.5v-1h6v1M9 12.5l2 2 4-4"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.6 5.6 1.9-5.6 1.9L12 18l-1.9-5.6-5.6-1.9 5.6-1.9z"/><path d="M19 16v4M17 18h4"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 20 12z"/></symbol>
+    <symbol id="i-life" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.6"/><path d="M5.6 5.6l3.9 3.9M14.5 14.5l3.9 3.9M18.4 5.6l-3.9 3.9M9.5 14.5l-3.9 3.9"/></symbol>
+    <symbol id="i-health" viewBox="0 0 24 24"><path d="M3 12h4l2-5 4 10 2-5h6"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+    <symbol id="i-edu" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></symbol>
+    <symbol id="i-fit" viewBox="0 0 24 24"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 9h4l4 4v3h-8"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+    <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 13h18"/></symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 8h12v5a6 6 0 0 1-12 0z"/><path d="M16 9h2a2.5 2.5 0 0 1 0 5h-2M7 3v2M11 3v2"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M12 15l-3-3c1-4.5 4.5-8 10-9-1 5.5-4.5 9-7 12z"/><path d="M9 12l-4 .5L7.5 9H11M12 15l-.5 4 3.5-2.5V13"/><circle cx="15" cy="9" r="1.3"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/></symbol>
     <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
     <symbol id="w-mark" viewBox="143 184.5 300.75 152.5">
       <path opacity=".7" d="M147.55 212.39 Q134.34 190.00 160.34 190.00 L219.34 190.00 Q234.34 190.00 241.96 202.92 L297.22 296.58 Q297.73 297.45 297.22 298.30 L281.72 324.14 Q274.00 337.00 259.00 337.00 L236.07 337.00 Q221.07 337.00 213.45 324.08 Z"/>
@@ -46,85 +68,305 @@
 
 <a class="skip" href="#main">Skip to content</a>
 
-<!-- ============ NAV ============ -->
-<header class="nav" id="nav">
-  <div class="wrap nav-inner">
-    <a class="brand" href="#top" aria-label="Welsolved, back to top">
-      <img src="assets/logo.svg" alt="Welsolved" width="189" height="22">
-    </a>
-    <nav class="nav-links" id="nav-links" aria-label="Main">
-      <a href="#process">How it works</a>
-      <a href="#services">Services</a>
-      <a href="#why">Why us</a>
-      <a href="#faq">FAQ</a>
-      <a class="nav-wa" href="https://wa.me/919488329318?text=Hi%20Welsolved!%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener">WhatsApp</a>
-    </nav>
-    <div class="nav-actions">
-      <a class="btn btn-dark btn-sm" href="#start">Start a project</a>
-      <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+<!-- ============ NAV (links jump to sections on this page) ============ -->
+<header class="gn" id="gn">
+  <nav class="gn-inner" aria-label="Main">
+    <a class="gn-logo" href="#top" aria-label="Welsolved, back to top"><img src="assets/logo.svg" alt="" width="129" height="15"></a>
+    <ul class="gn-list" id="gn-list">
+      <li class="gn-item"><a class="gn-link" href="#services">Services</a></li>
+      <li class="gn-item"><a class="gn-link" href="#process">How we work</a></li>
+      <li class="gn-item"><a class="gn-link" href="#about">About</a></li>
+      <li class="gn-item"><a class="gn-link" href="#labs">Labs</a></li>
+      <li class="gn-item"><a class="gn-link" href="#faq">FAQ</a></li>
+      <li class="gn-item"><a class="gn-link" href="#contact">Contact</a></li>
+    </ul>
+    <div class="gn-actions">
+      <a class="btn btn-primary btn-sm gn-cta" href="#contact">Start a project</a>
+      <button class="gn-toggle" id="gn-toggle" type="button" aria-controls="gn-list" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
     </div>
-  </div>
+  </nav>
 </header>
+
+<p class="ribbon">Welsolved is now taking on new projects. <a class="more" href="#contact">Tell us about yours</a></p>
 
 <main id="main">
 
 <!-- ============ HERO ============ -->
-<section class="hero" id="top">
-  <div class="sky">
-    <div class="sky-art" aria-hidden="true">
-      <svg class="w w2"><use href="#w-mark"/></svg>
-      <svg class="w w3"><use href="#w-mark"/></svg>
-      <svg class="w w1"><use href="#w-mark"/></svg>
-    </div>
-
-    <div class="hero-inner">
-      <p class="hero-note">New studio. Now taking our first projects.</p>
-      <h1>Have an idea?<br>Consider it Welsolved.</h1>
-      <p class="hero-sub">We build SaaS products and custom software for startups and growing businesses.</p>
-
-      <form class="ask" data-ask novalidate>
-        <label class="sr-only" for="ask-hero">Describe what you want to build</label>
-        <textarea id="ask-hero" rows="2" maxlength="1500" placeholder="I want to build…" enterkeyhint="send"></textarea>
-        <button class="ask-send" type="submit" aria-label="Continue to the project form"><svg class="icon"><use href="#i-arrow-up"/></svg></button>
-      </form>
-
-      <div class="ask-chips">
-        <button type="button" data-need="SaaS product">A SaaS product</button>
-        <button type="button" data-need="Custom software">Custom software</button>
-        <button type="button" data-need="Mobile app">A mobile app</button>
-        <button type="button" data-need="Not sure yet">Not sure yet</button>
-      </div>
-      <p class="hero-fine">Free first call. Reply within 24 hours.</p>
+<section class="tile tile-hero tile-sky on-sky" id="top" aria-labelledby="hero-title">
+  <div class="sky-art" aria-hidden="true">
+    <svg class="w w2"><use href="#w-mark"/></svg>
+    <svg class="w w3"><use href="#w-mark"/></svg>
+    <svg class="w w1"><use href="#w-mark"/></svg>
+  </div>
+  <div class="tile-copy">
+    <h1 class="h-1" id="hero-title">Have an idea?<br>Consider it Welsolved.</h1>
+    <p class="sub-1">Software, designed and built for growing businesses.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="#contact">Start a project</a>
+      <a class="btn btn-secondary" href="#services">Explore services</a>
     </div>
   </div>
 </section>
 
-<!-- ============ HOW IT WORKS ============ -->
-<section class="section" id="process">
+<!-- ============ SERVICES ============ -->
+<div class="tiles" id="services">
+
+  <section class="tile tile-full tile-dark on-dark" aria-labelledby="t-custom">
+    <div class="tile-copy reveal">
+      <h2 class="h-1" id="t-custom">Custom software.</h2>
+      <p class="sub-1">Built around the way your business works.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#contact" data-need="Custom software">Start a project</a>
+        <a class="btn btn-secondary" href="#industries">Industries we serve</a>
+      </div>
+    </div>
+    <div class="tile-art" aria-hidden="true">
+      <div class="win win-dark" style="margin-bottom:-40px">
+        <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">ops.your-company.com</span></div>
+        <div class="dash">
+          <div class="dash-side"><span class="dash-logo"></span><i class="on w70"></i><i class="w80"></i><i class="w60"></i><i class="w70"></i><i class="w50"></i></div>
+          <div class="dash-main">
+            <div class="dash-top"><b>Orders</b><em class="st st-blue">Today</em></div>
+            <div class="kpis">
+              <div class="kpi"><small>New</small><b>128</b><i>+12%</i></div>
+              <div class="kpi"><small>Packed</small><b>64</b><i>+8%</i></div>
+              <div class="kpi"><small>Shipped</small><b>52</b><i>+15%</i></div>
+            </div>
+            <div class="chart">
+              <svg viewBox="0 0 600 90" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#8296ff" stop-opacity=".35"/><stop offset="1" stop-color="#8296ff" stop-opacity="0"/></linearGradient>
+                  <linearGradient id="chartLine" x1="0" x2="1"><stop offset="0" stop-color="#8296ff"/><stop offset="1" stop-color="#c08cff"/></linearGradient>
+                </defs>
+                <path d="M0 70 C60 66 90 52 150 56 S250 40 300 44 S400 22 450 28 S540 12 600 8 V90 H0Z" fill="url(#chartFill)"/>
+                <path d="M0 70 C60 66 90 52 150 56 S250 40 300 44 S400 22 450 28 S540 12 600 8" fill="none" stroke="url(#chartLine)" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+              </svg>
+            </div>
+            <div class="tbl">
+              <div class="tr th"><span>Order</span><span>Customer</span><span>Status</span></div>
+              <div class="tr"><span>#1042</span><span><i class="ln-bar w60"></i></span><em class="st st-blue">Packed</em></div>
+              <div class="tr"><span>#1043</span><span><i class="ln-bar w40"></i></span><em class="st st-green">Shipped</em></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tile" aria-labelledby="t-mobile">
+    <div class="tile-copy reveal">
+      <h2 class="h-3" id="t-mobile">Mobile apps.</h2>
+      <p class="sub-2">For iOS and Android.</p>
+      <div class="ctas"><a class="btn btn-primary" href="#contact" data-need="Mobile app">Start an app</a></div>
+    </div>
+    <div class="tile-art" aria-hidden="true">
+      <div class="phone">
+        <span class="island"></span>
+        <div class="ph-head"><small>Tuesday</small><b>Appointments</b></div>
+        <div class="ph-next"><span>Next up</span><b>10:30 AM</b><i class="ln-bar w60"></i></div>
+        <div class="ph-row"><i class="av"></i><span><i class="ln-bar w80"></i><i class="ln-bar w50"></i></span><em class="st st-green">Confirmed</em></div>
+        <div class="ph-row"><i class="av b"></i><span><i class="ln-bar w70"></i><i class="ln-bar w40"></i></span><em class="st">Pending</em></div>
+        <div class="ph-row"><i class="av"></i><span><i class="ln-bar w80"></i><i class="ln-bar w50"></i></span><em class="st st-green">Confirmed</em></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tile tile-navy on-dark" aria-labelledby="t-ai">
+    <div class="tile-copy reveal">
+      <h2 class="h-3" id="t-ai">AI and automation.</h2>
+      <p class="sub-2">Busywork that runs itself.</p>
+      <div class="ctas"><a class="btn btn-primary" href="#contact" data-need="AI &amp; automation">Automate it</a></div>
+    </div>
+    <div class="tile-art" aria-hidden="true">
+      <div class="nodes">
+        <span class="node"><i class="ring"></i>New enquiry arrives<small>9:02</small></span>
+        <span class="node"><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Reply drafted for you<small>9:02</small></span>
+        <span class="node"><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Follow-up booked<small>9:03</small></span>
+        <span class="node is-dim"><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>CRM updated<small>9:03</small></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="tile tile-dark on-dark" aria-labelledby="t-design">
+    <div class="tile-copy reveal">
+      <h2 class="h-3" id="t-design">UI/UX design.</h2>
+      <p class="sub-2">Designed and tested before we write code.</p>
+      <div class="ctas"><a class="btn btn-primary" href="#contact" data-need="UI/UX design">Start designing</a></div>
+    </div>
+    <div class="tile-art" aria-hidden="true">
+      <div class="kit">
+        <div class="kit-row">
+          <span class="sel"><span class="kit-btn">Continue</span><span class="sel-box"><i></i><i></i><i></i><i></i></span><span class="sel-tag">Button / Primary</span></span>
+          <span class="kit-btn kit-btn-2">Cancel</span>
+          <span class="kit-toggle"><i></i></span>
+        </div>
+        <span class="kit-input">name@company.com</span>
+        <div class="kit-row"><b class="kit-aa">Aa</b><span class="kit-swatches"><i style="--c:#0a2cf7"></i><i style="--c:#1208d6"></i><i style="--c:#3304cf"></i><i style="--c:#8a1efb"></i><i style="--c:#f5f5f7"></i></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tile" aria-labelledby="t-cloud">
+    <div class="tile-copy reveal">
+      <h2 class="h-3" id="t-cloud">Cloud and support.</h2>
+      <p class="sub-2">Looked after long after launch day.</p>
+      <div class="ctas"><a class="btn btn-primary" href="#contact" data-need="Cloud &amp; support">Ask us</a></div>
+    </div>
+    <div class="tile-art" aria-hidden="true">
+      <div class="status">
+        <div class="status-head"><b><i class="live"></i>All systems running</b><span>Live</span></div>
+        <div class="status-row">Web app<em>Operational</em></div>
+        <div class="status-row">API<em>Operational</em></div>
+        <div class="status-row">Database and backups<em>Operational</em></div>
+        <div class="up-bars"></div>
+        <div class="up-foot"><span>90 days ago</span><span>Today</span></div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ============ COMMITMENTS ============ -->
+<section class="section" id="commitments" aria-labelledby="commit-title">
   <div class="wrap">
-    <header class="head reveal">
-      <h2>From idea to launch.</h2>
-      <p>One small team takes you the whole way, and you see every step.</p>
+    <header class="section-head reveal">
+      <h2 class="h-2" id="commit-title">What you can count on.</h2>
+      <p class="lede"><strong>Simple promises we keep on every project.</strong> No fine print, no surprises halfway through.</p>
+    </header>
+    <div class="stats reveal">
+      <div class="stat"><b>24h</b><h3>Reply to every brief</h3><p>Send us an idea today and hear back by tomorrow at the latest.</p></div>
+      <div class="stat"><b>1 team</b><h3>From design to launch</h3><p>The same people plan, design, build and support your product.</p></div>
+      <div class="stat"><b>100%</b><h3>Yours to keep</h3><p>The code, designs and accounts belong to you from day one.</p></div>
+      <div class="stat"><b>0</b><h3>Lock-in</h3><p>Clean, documented work that any good team could pick up.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY WELSOLVED (gallery) ============ -->
+<section class="section section-alt" id="why" aria-labelledby="why-title">
+  <div class="wrap">
+    <h2 class="h-2 section-head reveal" id="why-title">Why Welsolved. <span class="muted">The better way to build your product.</span></h2>
+  </div>
+  <div class="gallery reveal" data-gallery>
+    <ul class="gallery-track" tabindex="0" aria-label="Reasons to work with Welsolved">
+      <li class="gcard">
+        <div class="gcard-art" aria-hidden="true">
+          <div class="ga ga-chat">
+            <p class="ga-msg"><i class="ga-av">D</i><span><b>Your designer</b>New screens are ready.</span></p>
+            <p class="ga-msg"><i class="ga-av v">E</i><span><b>Your engineer</b>Booking flow is live.</span></p>
+            <p class="ga-msg me"><span>Looks great. Ship it!</span></p>
+          </div>
+        </div>
+        <p class="gcard-kicker">Direct access</p>
+        <h3 class="h-4">Talk to the people who build it.</h3>
+        <p>No account managers and no hand-offs. You work with the designers and engineers making your product.</p>
+      </li>
+      <li class="gcard">
+        <div class="gcard-art" aria-hidden="true">
+          <div class="ga ga-doc">
+            <div class="ga-head"><b>Project plan</b><em class="st st-green">Agreed</em></div>
+            <span class="ga-line"><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Scope<small>12 screens</small></span>
+            <span class="ga-line"><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Timeline<small>8 weeks</small></span>
+            <span class="ga-line"><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Cost<small>Fixed quote</small></span>
+            <span class="ga-sign"><i></i>Signed by you</span>
+          </div>
+        </div>
+        <p class="gcard-kicker">Clear scope</p>
+        <h3 class="h-4">Know the plan before we start.</h3>
+        <p>Scope, timeline and cost are agreed in writing first, so there are no surprises later.</p>
+      </li>
+      <li class="gcard">
+        <div class="gcard-art" aria-hidden="true">
+          <div class="ga ga-repo">
+            <div class="ga-head"><b>your-company / app</b><em class="st st-blue">Owner: you</em></div>
+            <span class="ga-file"><i class="ga-folder"></i>source code</span>
+            <span class="ga-file"><i class="ga-folder"></i>design files</span>
+            <span class="ga-file"><i class="ga-folder"></i>docs and accounts</span>
+          </div>
+        </div>
+        <p class="gcard-kicker">Full ownership</p>
+        <h3 class="h-4">Everything we make is yours.</h3>
+        <p>Your code lives in your repository and your product runs on your accounts.</p>
+      </li>
+      <li class="gcard">
+        <div class="gcard-art" aria-hidden="true">
+          <div class="ga ga-score">
+            <div class="ga-ring"><b>98</b><small>Speed</small></div>
+            <div class="ga-metrics">
+              <span>Security<em>A+</em></span>
+              <span>Accessibility<em>100</em></span>
+              <span>Mobile ready<em>Yes</em></span>
+            </div>
+          </div>
+        </div>
+        <p class="gcard-kicker">Modern by default</p>
+        <h3 class="h-4">Built to be fast, secure and ready to grow.</h3>
+        <p>Today's best tools and practices, chosen for your product rather than out of habit.</p>
+      </li>
+      <li class="gcard">
+        <div class="gcard-art" aria-hidden="true">
+          <div class="ga ga-update">
+            <div class="ga-head"><b>Friday update</b><small>Week 4 of 8</small></div>
+            <div class="ga-bar"><i></i></div>
+            <p>Payments are done. Next week: reminders and testing.</p>
+            <em class="st st-green">On track</em>
+          </div>
+        </div>
+        <p class="gcard-kicker">Plain language</p>
+        <h3 class="h-4">Always know where things stand.</h3>
+        <p>Regular updates and working demos, explained without jargon, with honest timelines.</p>
+      </li>
+      <li class="gcard">
+        <div class="gcard-art" aria-hidden="true">
+          <div class="ga ga-uptime">
+            <div class="ga-head"><b><i class="live"></i>Your app</b><small>Last 30 days</small></div>
+            <b class="ga-big">99.9%<small> uptime</small></b>
+            <div class="up-bars"></div>
+            <span class="ga-line">Last improvement shipped<small>2 days ago</small></span>
+          </div>
+        </div>
+        <p class="gcard-kicker">After launch</p>
+        <h3 class="h-4">We stay with you after launch.</h3>
+        <p>Hosting, monitoring, fixes and new features, for as long as you need us.</p>
+      </li>
+    </ul>
+    <div class="paddles">
+      <button class="paddle" type="button" data-dir="-1" aria-label="Previous"><svg class="icon"><use href="#i-chev-left"/></svg></button>
+      <button class="paddle" type="button" data-dir="1" aria-label="Next"><svg class="icon"><use href="#i-chev-right"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW WE WORK ============ -->
+<section class="section" id="process" aria-labelledby="process-title">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <h2 class="h-2" id="process-title">How we work.</h2>
+      <p class="lede"><strong>From idea to launch with one team.</strong> You see every step and can change direction at any point.</p>
     </header>
 
     <div class="flow reveal" data-flow>
-      <div class="flow-tabs" role="tablist" aria-label="How it works">
+      <div class="flow-tabs" role="tablist" aria-label="How we work">
         <button class="flow-tab is-active" role="tab" id="flow-t1" aria-controls="flow-p1" aria-selected="true">
+          <span class="flow-num">01</span>
           <span class="flow-title">Tell us your idea.</span>
           <span class="flow-desc">A few lines are enough to start.</span>
           <span class="flow-bar"><i></i></span>
         </button>
         <button class="flow-tab" role="tab" id="flow-t2" aria-controls="flow-p2" aria-selected="false" tabindex="-1">
+          <span class="flow-num">02</span>
           <span class="flow-title">We plan and design it.</span>
           <span class="flow-desc">Scope, timeline and cost, agreed before we build.</span>
           <span class="flow-bar"><i></i></span>
         </button>
         <button class="flow-tab" role="tab" id="flow-t3" aria-controls="flow-p3" aria-selected="false" tabindex="-1">
+          <span class="flow-num">03</span>
           <span class="flow-title">We build it in the open.</span>
-          <span class="flow-desc">Short cycles and regular updates, so you can steer.</span>
+          <span class="flow-desc">Short cycles and regular demos, so you can steer.</span>
           <span class="flow-bar"><i></i></span>
         </button>
         <button class="flow-tab" role="tab" id="flow-t4" aria-controls="flow-p4" aria-selected="false" tabindex="-1">
+          <span class="flow-num">04</span>
           <span class="flow-title">We launch and keep improving.</span>
           <span class="flow-desc">We ship it, watch it closely and stay with you.</span>
           <span class="flow-bar"><i></i></span>
@@ -132,16 +374,14 @@
       </div>
 
       <div class="flow-stage">
-        <!-- 1: the idea -->
-        <div class="flow-panel is-active" role="tabpanel" id="flow-p1" aria-labelledby="flow-t1">
+        <div class="flow-panel" role="tabpanel" id="flow-p1" aria-labelledby="flow-t1">
           <div class="v-chat" aria-hidden="true">
             <p class="bubble me">A booking app for my clinic, with reminders for patients.</p>
-            <p class="bubble us">Love it. Who makes the bookings: patients, or your front desk?</p>
+            <p class="bubble us">Great idea. Who makes the bookings: patients, or your front desk?</p>
             <p class="bubble me">Both, ideally.</p>
             <p class="bubble us typing"><i></i><i></i><i></i></p>
           </div>
         </div>
-        <!-- 2: the plan -->
         <div class="flow-panel" role="tabpanel" id="flow-p2" aria-labelledby="flow-t2" hidden>
           <div class="v-plan" aria-hidden="true">
             <div class="v-card v-list">
@@ -158,7 +398,6 @@
             </div>
           </div>
         </div>
-        <!-- 3: the build -->
         <div class="flow-panel" role="tabpanel" id="flow-p3" aria-labelledby="flow-t3" hidden>
           <div class="v-card v-build" aria-hidden="true">
             <div class="v-build-head"><b>This week</b><span>Update 3</span></div>
@@ -168,14 +407,13 @@
             <span class="v-row">Payments<em class="st st-blue">In progress</em></span>
           </div>
         </div>
-        <!-- 4: the launch -->
         <div class="flow-panel" role="tabpanel" id="flow-p4" aria-labelledby="flow-t4" hidden>
           <div class="v-card v-site" aria-hidden="true">
-            <div class="v-site-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">your-idea.app</span><em class="st st-green">Live</em></div>
+            <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">your-idea.app</span></div>
             <div class="v-site-body">
-              <i class="ln ln-lg w60"></i>
-              <i class="ln w80"></i>
-              <i class="ln w50"></i>
+              <i class="ln-bar lg w60"></i>
+              <i class="ln-bar w80"></i>
+              <i class="ln-bar w50"></i>
               <i class="wf wf-btn"></i>
             </div>
           </div>
@@ -185,175 +423,190 @@
   </div>
 </section>
 
-<!-- ============ SERVICES ============ -->
-<section class="section section-band" id="services">
+<!-- ============ ENGAGEMENT MODELS ============ -->
+<section class="section section-alt" id="models" aria-labelledby="models-title">
   <div class="wrap">
-    <header class="head reveal">
-      <h2>What we build.</h2>
-      <p>Products people pay for, and software made to fit how you work.</p>
+    <header class="section-head center reveal">
+      <h2 class="h-2" id="models-title">Which way of working is right for you?</h2>
+      <p class="lede"><strong>Three simple ways to work with us.</strong> Every one starts with a free call and a written plan.</p>
     </header>
-  </div>
-
-  <div class="band">
-    <svg class="band-w" aria-hidden="true"><use href="#w-mark"/></svg>
-    <div class="wrap bento">
-
-      <article class="tile t-7 reveal">
-        <header class="tile-head">
-          <div><h3>SaaS products.</h3><p>Sign-ups, subscriptions and dashboards, from first sketch to paying customers.</p></div>
-          <a class="tile-go" href="#start" data-need="SaaS product" aria-label="Start a SaaS product"><svg class="icon"><use href="#i-arrow-right"/></svg></a>
-        </header>
-        <div class="vg vg-plans" aria-hidden="true">
-          <div class="plan"><b>Starter</b><i class="bar w50"></i><i class="ln"></i><i class="ln w70"></i><em>Choose</em></div>
-          <div class="plan is-pick"><small>Most popular</small><b>Pro</b><i class="bar w60"></i><i class="ln"></i><i class="ln w70"></i><em>Choose</em></div>
-          <div class="plan"><b>Team</b><i class="bar w70"></i><i class="ln"></i><i class="ln w70"></i><em>Choose</em></div>
-        </div>
+    <div class="models reveal">
+      <article class="model">
+        <svg class="icon model-icon" aria-hidden="true"><use href="#i-flag"/></svg>
+        <h3>Launch</h3>
+        <p class="model-tag">A focused first version, to test your idea with real users.</p>
+        <div class="model-time"><small>Typical timeline</small><b>4–8 weeks</b></div>
+        <ul>
+          <li><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Discovery and scope</li>
+          <li><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Design of the core screens</li>
+          <li><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>A working product you can launch</li>
+          <li><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Fixed quote before we start</li>
+        </ul>
+        <div class="model-cta"><a class="btn btn-secondary" href="#contact">Plan a launch</a></div>
       </article>
-
-      <article class="tile t-5 reveal">
-        <header class="tile-head">
-          <div><h3>Custom software.</h3><p>Web apps, portals and internal tools that replace spreadsheets.</p></div>
-          <a class="tile-go" href="#start" data-need="Custom software" aria-label="Start custom software"><svg class="icon"><use href="#i-arrow-right"/></svg></a>
-        </header>
-        <div class="vg vg-table" aria-hidden="true">
-          <div class="tr th"><span>Order</span><span>Customer</span><span>Status</span></div>
-          <div class="tr"><span>#1042</span><span><i class="ln w70"></i></span><span><em class="st st-blue">Packed</em></span></div>
-          <div class="tr"><span>#1043</span><span><i class="ln w50"></i></span><span><em class="st st-green">Shipped</em></span></div>
-          <div class="tr"><span>#1044</span><span><i class="ln w60"></i></span><span><em class="st">New</em></span></div>
-        </div>
+      <article class="model is-pick">
+        <span class="model-flag">A good place to start</span>
+        <svg class="icon model-icon" aria-hidden="true"><use href="#i-layers"/></svg>
+        <h3>Build</h3>
+        <p class="model-tag">A complete product or platform, designed and engineered end to end.</p>
+        <div class="model-time"><small>Typical timeline</small><b>2–6 months</b></div>
+        <ul>
+          <li><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Everything in Launch</li>
+          <li><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Full design system</li>
+          <li><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Web, mobile and admin</li>
+          <li><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Demos every two weeks</li>
+        </ul>
+        <div class="model-cta"><a class="btn btn-primary" href="#contact">Plan a build</a></div>
       </article>
-
-      <article class="tile t-4 reveal">
-        <header class="tile-head">
-          <div><h3>Mobile apps.</h3><p>For iOS and Android.</p></div>
-          <a class="tile-go" href="#start" data-need="Mobile app" aria-label="Start a mobile app"><svg class="icon"><use href="#i-arrow-right"/></svg></a>
-        </header>
-        <div class="vg vg-phone" aria-hidden="true">
-          <div class="phone">
-            <span class="notch"></span>
-            <i class="ln ln-lg w50"></i>
-            <div class="ph-row"><i class="av"></i><span><i class="ln w80"></i><i class="ln w50"></i></span></div>
-            <div class="ph-row"><i class="av"></i><span><i class="ln w70"></i><i class="ln w40"></i></span></div>
-            <div class="ph-row"><i class="av"></i><span><i class="ln w80"></i><i class="ln w50"></i></span></div>
-          </div>
-        </div>
+      <article class="model">
+        <svg class="icon model-icon" aria-hidden="true"><use href="#i-repeat"/></svg>
+        <h3>Partner</h3>
+        <p class="model-tag">An ongoing team to support, improve and grow your product.</p>
+        <div class="model-time"><small>Typical timeline</small><b>Month to month</b></div>
+        <ul>
+          <li><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Hosting and monitoring</li>
+          <li><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Fixes and updates</li>
+          <li><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>New features each month</li>
+          <li><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Cancel any time</li>
+        </ul>
+        <div class="model-cta"><a class="btn btn-secondary" href="#contact">Talk to us</a></div>
       </article>
-
-      <article class="tile t-4 reveal">
-        <header class="tile-head">
-          <div><h3>AI and automation.</h3><p>Busywork that runs itself.</p></div>
-          <a class="tile-go" href="#start" data-need="AI &amp; automation" aria-label="Start an AI or automation project"><svg class="icon"><use href="#i-arrow-right"/></svg></a>
-        </header>
-        <div class="vg vg-auto" aria-hidden="true">
-          <span class="node">New enquiry arrives</span>
-          <span class="node"><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Reply drafted for you</span>
-          <span class="node"><i class="tick"><svg class="icon"><use href="#i-check"/></svg></i>Follow-up booked</span>
-        </div>
-      </article>
-
-      <article class="tile t-4 reveal">
-        <header class="tile-head">
-          <div><h3>UI/UX design.</h3><p>Designed and tested before we write the code.</p></div>
-          <a class="tile-go" href="#start" data-need="UI/UX design" aria-label="Start a design project"><svg class="icon"><use href="#i-arrow-right"/></svg></a>
-        </header>
-        <div class="vg vg-kit" aria-hidden="true">
-          <div class="kit-row"><span class="kit-btn">Continue</span><span class="kit-btn kit-btn-2">Cancel</span><span class="kit-toggle"><i></i></span></div>
-          <span class="kit-input">name@company.com</span>
-          <div class="kit-row"><b class="kit-aa">Aa</b><span class="kit-swatches"><i style="--c:#0a2cf7"></i><i style="--c:#3304cf"></i><i style="--c:#8a1efb"></i><i style="--c:#0a0a3c"></i></span></div>
-        </div>
-      </article>
-
-      <article class="tile t-12 tile-row reveal">
-        <header class="tile-head">
-          <div><h3>Cloud and support.</h3><p>Hosting, monitoring and updates, long after launch day.</p></div>
-          <a class="tile-go" href="#start" data-need="Cloud &amp; support" aria-label="Ask about cloud and support"><svg class="icon"><use href="#i-arrow-right"/></svg></a>
-        </header>
-        <div class="vg vg-uptime" aria-hidden="true">
-          <div class="up-head"><span><i class="live"></i>All systems running</span><span>Last 30 days</span></div>
-          <div class="up-bars"></div>
-        </div>
-      </article>
-
     </div>
   </div>
 </section>
 
-<!-- ============ WHY ============ -->
-<section class="section" id="why">
+<!-- ============ INDUSTRIES ============ -->
+<section class="section" id="industries" aria-labelledby="ind-title">
   <div class="wrap">
-    <div class="dark reveal">
-      <h2>We're new. That's your advantage.</h2>
-      <p class="dark-lead">No layers, no hand-offs, no old habits. Just people who love building, with everything to prove.</p>
+    <header class="section-head reveal">
+      <h2 class="h-2" id="ind-title">Built for the way your industry works.</h2>
+      <p class="lede"><strong>Every business is different.</strong> These are some of the areas we design and build for.</p>
+    </header>
+    <div class="cards-4 reveal">
+      <div class="card"><svg class="icon" aria-hidden="true"><use href="#i-health"/></svg><h3>Healthcare and clinics</h3><p>Bookings, reminders and patient records.</p></div>
+      <div class="card"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg><h3>Retail and e-commerce</h3><p>Online stores, orders and inventory.</p></div>
+      <div class="card"><svg class="icon" aria-hidden="true"><use href="#i-edu"/></svg><h3>Education</h3><p>Courses, classes and student portals.</p></div>
+      <div class="card"><svg class="icon" aria-hidden="true"><use href="#i-fit"/></svg><h3>Fitness and wellness</h3><p>Memberships, schedules and payments.</p></div>
+      <div class="card"><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg><h3>Logistics</h3><p>Tracking, dispatch and delivery apps.</p></div>
+      <div class="card"><svg class="icon" aria-hidden="true"><use href="#i-brief"/></svg><h3>Professional services</h3><p>Client portals, quotes and invoicing.</p></div>
+      <div class="card"><svg class="icon" aria-hidden="true"><use href="#i-cup"/></svg><h3>Hospitality</h3><p>Reservations, menus and loyalty.</p></div>
+      <div class="card"><svg class="icon" aria-hidden="true"><use href="#i-rocket"/></svg><h3>Startups</h3><p>First versions built to find product-market fit.</p></div>
+    </div>
 
-      <div class="acc" data-accordion>
-        <div class="acc-item is-open">
-          <h3><button class="acc-head" type="button" aria-expanded="true" aria-controls="acc-1">You work with the builders</button></h3>
-          <div class="acc-body" id="acc-1"><div><p>You talk directly to the people designing and coding your product. Nothing gets lost in between.</p></div></div>
-        </div>
-        <div class="acc-item">
-          <h3><button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-2">Your project is our priority</button></h3>
-          <div class="acc-body" id="acc-2"><div><p>As one of our first clients, you are never a ticket in a queue. Your success is how we build our name.</p></div></div>
-        </div>
-        <div class="acc-item">
-          <h3><button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-3">Modern from day one</button></h3>
-          <div class="acc-body" id="acc-3"><div><p>We build with today's best tools and practices, so your product is fast, secure and ready to grow.</p></div></div>
-        </div>
-        <div class="acc-item">
-          <h3><button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-4">Clear, honest communication</button></h3>
-          <div class="acc-body" id="acc-4"><div><p>Plain-language updates and realistic timelines. You always know where things stand.</p></div></div>
-        </div>
-      </div>
+    <div class="stack reveal" id="stack" style="margin-top:80px">
+      <div class="stack-col"><h3>Web</h3><ul><li>React</li><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li></ul></div>
+      <div class="stack-col"><h3>Mobile</h3><ul><li>Flutter</li><li>React Native</li><li>Swift</li><li>Kotlin</li></ul></div>
+      <div class="stack-col"><h3>Backend</h3><ul><li>Node.js</li><li>Python</li><li>PostgreSQL</li><li>Redis</li></ul></div>
+      <div class="stack-col"><h3>Cloud</h3><ul><li>AWS</li><li>Google Cloud</li><li>Vercel</li><li>Docker</li></ul></div>
+      <div class="stack-col"><h3>AI</h3><ul><li>LLM APIs</li><li>Vector search</li><li>Automation</li><li>Analytics</li></ul></div>
     </div>
   </div>
 </section>
 
-<!-- ============ JUST GETTING STARTED ============ -->
-<section class="section section-road" id="products">
+<!-- ============ ABOUT ============ -->
+<section class="section section-alt" id="about" aria-labelledby="about-title">
+  <div class="wrap">
+    <h2 class="sr-only" id="about-title">About Welsolved</h2>
+    <p class="statement reveal">Every good idea deserves <span class="grad-text">software built with care.</span> <span class="muted">That's why we started Welsolved, and it's what we bring to every project.</span></p>
+    <div class="story reveal">
+      <p class="lede"><strong>Our name is our promise.</strong> You bring a problem, and we work with you until it's well solved: planned clearly, designed thoughtfully and built to last.</p>
+      <p class="lede"><strong>Small by design.</strong> We keep our team close-knit so the people you talk to are the people building your product.</p>
+    </div>
+
+    <div class="principles reveal" id="principles" style="margin-top:80px">
+      <div class="pr"><span class="pr-num">01</span><h3>People first.</h3><p>We start with the people who will use the product, and keep them in mind at every step.</p></div>
+      <div class="pr"><span class="pr-num">02</span><h3>Own the outcome.</h3><p>We don't just deliver tasks. We care whether the product works for your business.</p></div>
+      <div class="pr"><span class="pr-num">03</span><h3>Ship, then sharpen.</h3><p>Get something real in front of users early, then improve it with what we learn.</p></div>
+      <div class="pr"><span class="pr-num">04</span><h3>Say it plainly.</h3><p>Clear updates, honest timelines and no jargon. Bad news early, never late.</p></div>
+      <div class="pr"><span class="pr-num">05</span><h3>Sweat the details.</h3><p>Small things make software feel great. We take the time to get them right.</p></div>
+      <div class="pr"><span class="pr-num">06</span><h3>Build for the long run.</h3><p>Clean, documented work that is easy to maintain and ready to grow.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LABS ============ -->
+<section class="section section-dark section-road on-dark" id="labs" aria-labelledby="labs-title">
   <div class="wrap road">
     <div class="road-copy reveal">
-      <h2>Just getting started.</h2>
-      <p>Welsolved is new, and we're building for the long run. Alongside client work, we're making SaaS products of our own. The first ones are on their way.</p>
-      <a class="btn btn-light" href="#start" data-early>Get early access</a>
+      <p class="eyebrow grad-text">Welsolved Labs</p>
+      <h2 class="h-1" id="labs-title">Our own products are on the way.</h2>
+      <p class="sub-2 muted">Alongside client work, we're building SaaS products of our own. Be the first to try them.</p>
+      <div class="ctas left"><a class="btn btn-primary" href="#contact" data-early>Get early access</a></div>
     </div>
 
     <div class="road-chart reveal" aria-hidden="true">
       <svg viewBox="0 0 1160 420" preserveAspectRatio="none">
         <defs>
           <linearGradient id="roadStroke" x1="0" x2="1" y1="0" y2="0">
-            <stop offset="0" stop-color="#0A2CF7" stop-opacity="0"/>
-            <stop offset=".25" stop-color="#0A2CF7" stop-opacity=".55"/>
-            <stop offset=".7" stop-color="#3304CF"/>
-            <stop offset="1" stop-color="#8A1EFB"/>
+            <stop offset="0" stop-color="#2a48ff" stop-opacity="0"/>
+            <stop offset=".25" stop-color="#2a48ff" stop-opacity=".7"/>
+            <stop offset=".7" stop-color="#6a3cff"/>
+            <stop offset="1" stop-color="#a65cff"/>
           </linearGradient>
         </defs>
         <path class="road-glow" d="M0 404 C190 400 300 380 420 336 S640 254 760 222 S960 186 1040 112 S1118 44 1140 26" fill="none" stroke="url(#roadStroke)" stroke-width="26" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
-        <path class="road-line" d="M0 404 C190 400 300 380 420 336 S640 254 760 222 S960 186 1040 112 S1118 44 1140 26" fill="none" stroke="url(#roadStroke)" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+        <path d="M0 404 C190 400 300 380 420 336 S640 254 760 222 S960 186 1040 112 S1118 44 1140 26" fill="none" stroke="url(#roadStroke)" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
       </svg>
-      <span class="stop" style="--x:36.2%;--y:80%"><b>Now</b>Taking our first projects</span>
-      <span class="stop" style="--x:65.5%;--y:52.9%"><b>Next</b>First launches go live</span>
-      <span class="stop stop-end" style="--x:89.7%;--y:26.7%"><b>Soon</b>Our own SaaS products</span>
+      <span class="stop" style="--x:36.2%;--y:80%"><b>Now</b>Client products</span>
+      <span class="stop" style="--x:65.5%;--y:52.9%"><b>Next</b>Early access opens</span>
+      <span class="stop" style="--x:89.7%;--y:26.7%"><b>Soon</b>Welsolved SaaS</span>
       <img class="road-mark" src="assets/icon.svg" alt="" width="64" height="32">
     </div>
   </div>
 </section>
 
-<!-- ============ REQUIREMENTS FORM ============ -->
-<section class="section" id="start">
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq">
+    <h2 class="h-2 reveal" id="faq-title">Questions? <span class="muted">Answers.</span></h2>
+
+    <div class="faq-list reveal">
+      <details>
+        <summary>Who will I actually be working with?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>The people designing and building your product. You get a direct line to them from the first call to launch and beyond, with no account managers in between.</p>
+      </details>
+      <details>
+        <summary>I only have a rough idea. Is that enough to get started?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>Yes. Most good products start as a rough idea. Tell us the problem you want to solve and who it's for, and we'll help you turn it into a clear plan.</p>
+      </details>
+      <details>
+        <summary>How much will my project cost?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>It depends on what you need. Once we understand your requirements, we'll send you a clear estimate with the scope and timeline before any work starts, so there are no surprises.</p>
+      </details>
+      <details>
+        <summary>How long does it take to build?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>It depends on the size. A focused first version can be ready much sooner than a large platform. We'll give you a realistic timeline once we understand what you need, and we'll tell you honestly if something can't be done by your date.</p>
+      </details>
+      <details>
+        <summary>Who owns the code and designs?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>You do. The code lives in a repository you own, the product runs on accounts in your name, and every design file is handed over.</p>
+      </details>
+      <details>
+        <summary>Are you hiring?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p>We grow carefully, but we're always glad to meet great engineers, designers and product people. Send your work to <a class="text-link" href="mailto:welsolved@gmail.com?subject=Working%20at%20Welsolved">welsolved@gmail.com</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT + REQUIREMENTS FORM ============ -->
+<section class="section section-alt" id="contact" aria-labelledby="start-title">
   <div class="wrap start">
     <div class="start-copy reveal">
-      <h2>Tell us what you need.</h2>
-      <p class="start-lead">It takes about two minutes. A rough idea is plenty.</p>
+      <p class="eyebrow grad-text">Contact</p>
+      <h2 class="h-2" id="start-title" style="margin-top:8px">Let's build something.</h2>
+      <p class="lede"><strong>Tell us what you need.</strong> It takes about two minutes, and a rough idea is plenty.</p>
 
       <ol class="after">
-        <li><span>1</span>We read your brief.</li>
-        <li><span>2</span>We reply within 24 hours.</li>
-        <li><span>3</span>You get a clear plan: scope, timeline and cost.</li>
+        <li><span>01</span>We read your brief.</li>
+        <li><span>02</span>We reply within 24 hours.</li>
+        <li><span>03</span>You get a clear plan: scope, timeline and cost.</li>
       </ol>
 
       <p class="start-alt">Prefer to talk it through?</p>
       <div class="start-links">
-        <a class="btn btn-light" href="https://wa.me/919488329318?text=Hi%20Welsolved!%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="icon icon-fill wa"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
-        <a class="text-link" href="mailto:tharun@welsolved.com">tharun@welsolved.com</a>
+        <a class="btn btn-white" href="https://wa.me/919488329318?text=Hi%20Welsolved!%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="icon icon-fill wa"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
+        <a class="text-link" href="mailto:welsolved@gmail.com">welsolved@gmail.com</a>
       </div>
     </div>
 
@@ -437,7 +690,7 @@
         <!-- Step 3 -->
         <div class="wz-step" data-title="Your contact" role="group" aria-labelledby="wz-t3" hidden>
           <h3 id="wz-t3" tabindex="-1">Where should we reply?</h3>
-          <p class="wz-hint">We'll only use these details to get back to you about your project.</p>
+          <p class="wz-hint">We'll only use these details to get back to you about your project. See our <a class="text-link" href="privacy.html">privacy policy</a>.</p>
 
           <div class="fields-2">
             <div class="field">
@@ -464,7 +717,7 @@
           <label class="check">
             <input type="checkbox" name="updates" id="f-updates">
             <span class="check-box"><svg class="icon"><use href="#i-check"/></svg></span>
-            <span>Tell me when Welsolved launches its own products</span>
+            <span>Give me early access to Welsolved Labs products</span>
           </label>
 
           <!-- Spam trap: real people never see or fill this -->
@@ -474,16 +727,16 @@
             <b>We couldn't send your form just now.</b>
             <p>Your answers are safe. Send them another way; everything is already filled in for you.</p>
             <div class="wz-fail-actions">
-              <a class="btn btn-light btn-sm" id="fail-wa" href="#" target="_blank" rel="noopener"><svg class="icon icon-fill wa"><use href="#i-whatsapp"/></svg>Send on WhatsApp</a>
-              <a class="btn btn-light btn-sm" id="fail-mail" href="#"><svg class="icon"><use href="#i-mail"/></svg>Send by email</a>
+              <a class="btn btn-white" id="fail-wa" href="#" target="_blank" rel="noopener"><svg class="icon icon-fill wa"><use href="#i-whatsapp"/></svg>Send on WhatsApp</a>
+              <a class="btn btn-white" id="fail-mail" href="#"><svg class="icon"><use href="#i-mail"/></svg>Send by email</a>
             </div>
           </div>
         </div>
 
         <div class="wz-nav">
-          <button class="btn btn-light" type="button" id="wz-back" hidden><svg class="icon"><use href="#i-arrow-left"/></svg>Back</button>
-          <button class="btn btn-dark" type="button" id="wz-next">Continue<svg class="icon"><use href="#i-arrow-right"/></svg></button>
-          <button class="btn btn-dark" type="submit" id="wz-send" hidden><span class="spinner" aria-hidden="true"></span><span class="send-label">Send my requirements</span></button>
+          <button class="btn btn-gray" type="button" id="wz-back" hidden><svg class="icon"><use href="#i-arrow-left"/></svg>Back</button>
+          <button class="btn btn-primary" type="button" id="wz-next">Continue<svg class="icon"><use href="#i-arrow-right"/></svg></button>
+          <button class="btn btn-primary" type="submit" id="wz-send" hidden><span class="spinner" aria-hidden="true"></span><span class="send-label">Send my requirements</span></button>
         </div>
       </form>
 
@@ -492,59 +745,10 @@
         <h3>Thank you, <span id="ok-name">friend</span>.</h3>
         <p>Your requirements are with us. We'll reply to <b id="ok-email">your email</b> within 24 hours.</p>
         <div class="success-actions">
-          <a class="btn btn-light" href="https://wa.me/919488329318?text=Hi%20Welsolved!%20I%20just%20sent%20my%20project%20requirements%20through%20your%20website." target="_blank" rel="noopener"><svg class="icon icon-fill wa"><use href="#i-whatsapp"/></svg>Say hi on WhatsApp</a>
-          <button class="btn btn-light" type="button" id="wz-again">Send another brief</button>
+          <a class="btn btn-white" href="https://wa.me/919488329318?text=Hi%20Welsolved!%20I%20just%20sent%20my%20project%20requirements%20through%20your%20website." target="_blank" rel="noopener"><svg class="icon icon-fill wa"><use href="#i-whatsapp"/></svg>Say hi on WhatsApp</a>
+          <button class="btn btn-gray" type="button" id="wz-again">Send another brief</button>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FAQ ============ -->
-<section class="section" id="faq">
-  <div class="wrap faq">
-    <h2 class="reveal">Good questions.</h2>
-
-    <div class="faq-list reveal">
-      <details>
-        <summary>You're a new company. Why should I work with you?<svg class="icon"><use href="#i-plus"/></svg></summary>
-        <p>Because being new works in your favour. You get our full attention, direct access to the people building your product, and a team with everything to prove. We're building our reputation one project at a time, so yours matters a lot to us.</p>
-      </details>
-      <details>
-        <summary>I only have a rough idea. Is that enough to get started?<svg class="icon"><use href="#i-plus"/></svg></summary>
-        <p>Yes. Most good products start as a rough idea. Tell us the problem you want to solve and who it's for, and we'll help you turn it into a clear plan.</p>
-      </details>
-      <details>
-        <summary>How much will my project cost?<svg class="icon"><use href="#i-plus"/></svg></summary>
-        <p>It depends on what you need. Once we understand your requirements, we'll send you a clear estimate with the scope and timeline before any work starts, so there are no surprises.</p>
-      </details>
-      <details>
-        <summary>How long does it take to build?<svg class="icon"><use href="#i-plus"/></svg></summary>
-        <p>It depends on the size. A focused first version can be ready much sooner than a large platform. We'll give you a realistic timeline once we understand what you need, and we'll tell you honestly if something can't be done by your date.</p>
-      </details>
-      <details>
-        <summary>What happens after I send the form?<svg class="icon"><use href="#i-plus"/></svg></summary>
-        <p>We read your brief and reply within 24 hours, usually with a few questions or a time for a quick call. After that, you get a plan covering scope, timeline and cost.</p>
-      </details>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FINAL CTA ============ -->
-<section class="closing">
-  <div class="sky sky-closing reveal">
-    <div class="sky-art" aria-hidden="true">
-      <svg class="w w2"><use href="#w-mark"/></svg>
-      <svg class="w w3"><use href="#w-mark"/></svg>
-      <svg class="w w1"><use href="#w-mark"/></svg>
-    </div>
-    <div class="hero-inner">
-      <h2>Ready when you are.</h2>
-      <form class="ask" data-ask novalidate>
-        <label class="sr-only" for="ask-closing">Describe what you want to build</label>
-        <textarea id="ask-closing" rows="2" maxlength="1500" placeholder="I want to build…" enterkeyhint="send"></textarea>
-        <button class="ask-send" type="submit" aria-label="Continue to the project form"><svg class="icon"><use href="#i-arrow-up"/></svg></button>
-      </form>
     </div>
   </div>
 </section>
@@ -552,30 +756,66 @@
 </main>
 
 <!-- ============ FOOTER ============ -->
-<footer class="footer">
-  <div class="wrap footer-grid">
-    <div class="footer-brand">
-      <img src="assets/logo.svg" alt="Welsolved" width="189" height="22">
-      <p>SaaS products and custom software for startups and growing businesses.</p>
+<footer class="ft">
+  <div class="ft-inner">
+    <div class="ft-notes">
+      <p>Product pictures on this page are illustrations of the kind of software we build.</p>
+      <p>Timelines are typical ranges. Your exact timeline and cost are agreed in writing before work starts. Welsolved Labs products are in development.</p>
     </div>
-    <nav class="footer-col" aria-label="Footer">
-      <h4>Explore</h4>
-      <a href="#process">How it works</a>
-      <a href="#services">Services</a>
-      <a href="#why">Why us</a>
-      <a href="#products">What's next</a>
-      <a href="#faq">FAQ</a>
+    <nav class="ft-dir" aria-label="Page sections">
+      <div class="ft-col">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#t-custom">Custom software</a></li>
+          <li><a href="#t-mobile">Mobile apps</a></li>
+          <li><a href="#t-ai">AI and automation</a></li>
+          <li><a href="#t-design">UI/UX design</a></li>
+          <li><a href="#t-cloud">Cloud and support</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h3>Work with us</h3>
+        <ul>
+          <li><a href="#process">How we work</a></li>
+          <li><a href="#models">Engagement models</a></li>
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#stack">Technology</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#principles">Principles</a></li>
+          <li><a href="#labs">Welsolved Labs</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h3>Get in touch</h3>
+        <ul>
+          <li><a href="#contact">Start a project</a></li>
+          <li><a href="https://wa.me/919488329318" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:welsolved@gmail.com">Email</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h3>Follow our work</h3>
+        <ul>
+          <li><a href="#contact" data-early>Get early access</a></li>
+          <li><a href="mailto:welsolved@gmail.com?subject=Working%20at%20Welsolved">Careers</a></li>
+        </ul>
+      </div>
     </nav>
-    <div class="footer-col">
-      <h4>Get in touch</h4>
-      <a href="#start">Start a project</a>
-      <a href="mailto:tharun@welsolved.com">tharun@welsolved.com</a>
-      <a href="https://wa.me/919488329318" target="_blank" rel="noopener">WhatsApp +91 94883 29318</a>
+    <p class="ft-more">More ways to reach us: <a href="#contact">send a project brief</a>, <a href="https://wa.me/919488329318" target="_blank" rel="noopener">chat on WhatsApp</a> or call +91 94883 29318.</p>
+    <div class="ft-legal">
+      <p>Copyright © <span data-year>2026</span> Welsolved. All rights reserved.</p>
+      <ul class="ft-legal-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="mailto:welsolved@gmail.com">welsolved@gmail.com</a></li>
+      </ul>
+      <p class="ft-locale">India</p>
     </div>
-  </div>
-  <div class="wrap footer-bottom">
-    <span>&copy; <span id="year">2026</span> Welsolved</span>
-    <span>Just getting started. Glad you're here.</span>
   </div>
 </footer>
 
