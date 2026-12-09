@@ -1,5 +1,5 @@
 /* =========================================================
-   Welsolved — landing page behaviour
+   Welsolved — site behaviour (shared by every page)
    ========================================================= */
 (() => {
   "use strict";
@@ -9,14 +9,18 @@
      --------------------------------------------------------- */
   const CONFIG = {
     // Form submissions are emailed here (via formsubmit.co)…
-    formEmail: "tharun@welsolved.com",
-    // …and a copy goes here. Separate several addresses with commas.
-    formCc: "welsolved@gmail.com",
+    formEmail: "welsolved@gmail.com",
+    // …and a hidden copy goes to each of these. FormSubmit has no BCC option, so
+    // every address gets its own separate email and nobody sees the others.
+    // Each address must click FormSubmit's one-time activation email first.
+    formBcc: ["tharun@welsolved.com", "sarrvesh@welsolved.com"],
     // WhatsApp number: country code + number, digits only.
     whatsapp: "919488329318",
+    // The page and section that hold the project form.
+    formPage: "index.html",
     // Where an unfinished form is remembered in the visitor's browser.
     draftKey: "welsolved-brief-draft",
-    // Example ideas typed into the big box at the top of the page.
+    // Example ideas typed into the "I want to build…" boxes.
     ideas: [
       "a booking app for my clinic",
       "a SaaS tool for small gyms",
@@ -30,23 +34,70 @@
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const scrollMode = reducedMotion ? "auto" : "smooth";
 
-  /* ---------- Navigation ---------- */
-  const nav = $("#nav");
-  const navToggle = $("#nav-toggle");
+  /* ---------- Global nav ---------- */
+  const gn = $("#gn");
+  const gnToggle = $("#gn-toggle");
+  if (gn && gnToggle) {
+    const setMenu = (open) => {
+      gn.classList.toggle("is-open", open);
+      document.documentElement.classList.toggle("menu-open", open);
+      gnToggle.setAttribute("aria-expanded", String(open));
+      gnToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    };
+    gnToggle.addEventListener("click", () => setMenu(!gn.classList.contains("is-open")));
+    $$(".gn-list a", gn).forEach((a) => a.addEventListener("click", () => {
+      setMenu(false);
+      // Close a desktop flyout after a choice, until the pointer leaves the nav.
+      gn.classList.add("is-suppressed");
+      if (document.activeElement) document.activeElement.blur();
+    }));
+    gn.addEventListener("mouseleave", () => gn.classList.remove("is-suppressed"));
+    document.addEventListener("keydown", (e) => {
+      if (e.key !== "Escape") return;
+      setMenu(false);
+      if (gn.contains(document.activeElement)) document.activeElement.blur();
+    });
+    window.matchMedia("(min-width: 834px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
+  }
 
-  const onScroll = () => nav.classList.toggle("is-stuck", window.scrollY > 8);
-  onScroll();
-  window.addEventListener("scroll", onScroll, { passive: true });
+  /* ---------- Highlight the nav link for the section on screen ---------- */
+  const spyLinks = $$('.gn-link[href^="#"]');
+  const spyTargets = spyLinks.map((a) => document.getElementById(a.hash.slice(1))).filter(Boolean);
+  if ("IntersectionObserver" in window && spyTargets.length) {
+    const spy = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        spyLinks.forEach((a) => a.classList.toggle("is-current", a.hash === `#${entry.target.id}`));
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    spyTargets.forEach((t) => spy.observe(t));
+  }
 
-  const setMenu = (open) => {
-    nav.classList.toggle("is-open", open);
-    navToggle.setAttribute("aria-expanded", String(open));
-    navToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-  };
-  navToggle.addEventListener("click", () => setMenu(!nav.classList.contains("is-open")));
-  $$("#nav-links a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
-  document.addEventListener("click", (e) => { if (!nav.contains(e.target)) setMenu(false); });
+  /* ---------- Local nav (inner pages) ---------- */
+  const ln = $("#ln");
+  if (ln) {
+    const lnToggle = $(".ln-toggle", ln);
+    const setLn = (open) => {
+      ln.classList.toggle("is-open", open);
+      lnToggle.setAttribute("aria-expanded", String(open));
+    };
+    lnToggle.addEventListener("click", () => setLn(!ln.classList.contains("is-open")));
+    $$(".ln-links a", ln).forEach((a) => a.addEventListener("click", () => setLn(false)));
+    document.addEventListener("click", (e) => { if (!ln.contains(e.target)) setLn(false); });
+
+    // Highlight the section currently on screen.
+    const links = $$(".ln-links a[href^='#']", ln);
+    const targets = links.map((a) => document.getElementById(a.hash.slice(1))).filter(Boolean);
+    if ("IntersectionObserver" in window && targets.length) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          links.forEach((a) => a.classList.toggle("is-current", a.hash === `#${entry.target.id}`));
+        });
+      }, { rootMargin: "-40% 0px -55% 0px" });
+      targets.forEach((t) => io.observe(t));
+    }
+  }
 
   /* ---------- Reveal on scroll ---------- */
   const revealEls = $$(".reveal");
@@ -57,17 +108,37 @@
         entry.target.classList.add("in");
         io.unobserve(entry.target);
       });
-    }, { threshold: 0.1, rootMargin: "0px 0px -5% 0px" });
+    }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
     revealEls.forEach((el) => io.observe(el));
   } else {
     revealEls.forEach((el) => el.classList.add("in"));
   }
 
   /* ---------- Footer year ---------- */
-  const year = $("#year");
-  if (year) year.textContent = String(new Date().getFullYear());
+  $$("[data-year]").forEach((el) => { el.textContent = String(new Date().getFullYear()); });
 
-  /* ---------- "How it works" tabs: click to pick, or let them play ---------- */
+  /* ---------- Card gallery paddles ---------- */
+  $$("[data-gallery]").forEach((gallery) => {
+    const track = $(".gallery-track", gallery);
+    const prev = $('.paddle[data-dir="-1"]', gallery);
+    const next = $('.paddle[data-dir="1"]', gallery);
+    if (!track || !prev || !next) return;
+    const step = () => {
+      const card = $(".gcard", track);
+      return card ? card.getBoundingClientRect().width + 20 : track.clientWidth * 0.8;
+    };
+    const sync = () => {
+      prev.disabled = track.scrollLeft <= 4;
+      next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+    };
+    prev.addEventListener("click", () => track.scrollBy({ left: -step(), behavior: scrollMode }));
+    next.addEventListener("click", () => track.scrollBy({ left: step(), behavior: scrollMode }));
+    track.addEventListener("scroll", sync, { passive: true });
+    window.addEventListener("resize", sync);
+    sync();
+  });
+
+  /* ---------- "How we work" tabs: click to pick, or let them play ---------- */
   const flow = $("[data-flow]");
   if (flow) {
     const tabs = $$(".flow-tab", flow);
@@ -95,7 +166,6 @@
         if (e.key === "ArrowUp" || e.key === "ArrowLeft") { e.preventDefault(); select(active - 1, true); }
       });
     });
-    // When a tab's progress line fills up, move to the next one.
     flow.addEventListener("animationend", (e) => { if (e.animationName === "fill") select(active + 1); });
     flow.addEventListener("mouseenter", () => { hold.hover = true; syncHold(); });
     flow.addEventListener("mouseleave", () => { hold.hover = false; syncHold(); });
@@ -107,28 +177,94 @@
     if (reducedMotion) flow.classList.add("is-static");
   }
 
-  /* ---------- "Why us" list: one item open at a time ---------- */
-  $$("[data-accordion]").forEach((accordion) => {
-    const items = $$(".acc-item", accordion);
-    items.forEach((item) => {
-      $(".acc-head", item).addEventListener("click", () => {
-        const willOpen = !item.classList.contains("is-open");
-        items.forEach((other) => {
-          const open = other === item && willOpen;
-          other.classList.toggle("is-open", open);
-          $(".acc-head", other).setAttribute("aria-expanded", String(open));
-        });
+  /* ---------- The saved draft (lets other pages hand ideas to the form) ---------- */
+  const readDraft = () => {
+    try {
+      const d = JSON.parse(localStorage.getItem(CONFIG.draftKey) || "null");
+      return d && typeof d === "object" ? d : {};
+    } catch (_) { return {}; }
+  };
+  const writeDraft = (draft) => {
+    try { localStorage.setItem(CONFIG.draftKey, JSON.stringify(draft)); } catch (_) { /* storage unavailable */ }
+  };
+  const mergeDraft = ({ text = "", need = "", early = false } = {}) => {
+    const draft = readDraft();
+    if (text) draft.description = text.slice(0, 1500);
+    if (need) {
+      const needs = Array.isArray(draft.needs) ? draft.needs : [];
+      if (!needs.includes(need)) needs.push(need);
+      draft.needs = needs;
+    }
+    if (early) draft.updates = true;
+    writeDraft(draft);
+  };
+  const formUrl = `${CONFIG.formPage}#contact`;
+
+  const form = $("#brief");
+
+  /* ---------- "I want to build…" boxes: typing hints on every page ---------- */
+  const askBoxes = $$("[data-ask]");
+  const askInputs = askBoxes.map((box) => $("textarea", box));
+  const setHint = (text) => askInputs.forEach((el) => { el.placeholder = text; });
+  const lead = "I want to build ";
+  if (askInputs.length) {
+    if (reducedMotion || !CONFIG.ideas.length) {
+      setHint(`${lead}${CONFIG.ideas[0] || ""}…`);
+    } else {
+      let idea = 0;
+      let shown = 0;
+      let erasing = false;
+      const tick = () => {
+        const full = CONFIG.ideas[idea];
+        shown += erasing ? -1 : 1;
+        setHint(`${lead}${full.slice(0, shown)}${shown === full.length ? "…" : ""}`);
+        let wait = erasing ? 24 : 52;
+        if (!erasing && shown === full.length) { erasing = true; wait = 1900; }
+        else if (erasing && shown === 0) { erasing = false; idea = (idea + 1) % CONFIG.ideas.length; wait = 350; }
+        setTimeout(tick, wait);
+      };
+      setHint(lead);
+      setTimeout(tick, 900);
+    }
+  }
+
+  /* ---------- Pages without the form: save the idea, then go to the form ---------- */
+  if (!form) {
+    $$("a[data-need]").forEach((link) => link.addEventListener("click", () => mergeDraft({ need: link.dataset.need })));
+    $$("a[data-early]").forEach((link) => link.addEventListener("click", () => mergeDraft({ early: true })));
+
+    askBoxes.forEach((box) => {
+      const input = $("textarea", box);
+      const sync = () => {
+        box.classList.toggle("has-text", input.value.trim().length > 0);
+        input.style.height = "auto";
+        input.style.height = `${Math.min(input.scrollHeight, 220)}px`;
+      };
+      input.addEventListener("input", sync);
+      input.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); box.requestSubmit(); }
+      });
+      box.addEventListener("submit", (e) => {
+        e.preventDefault();
+        mergeDraft({ text: input.value.trim() });
+        window.location.href = formUrl;
       });
     });
-  });
+
+    $$(".ask-chips button").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        const input = askInputs[0];
+        mergeDraft({ text: input ? input.value.trim() : "", need: chip.dataset.need });
+        window.location.href = formUrl;
+      });
+    });
+    return;
+  }
 
   /* =========================================================
      REQUIREMENTS FORM (3 steps)
      ========================================================= */
-  const form = $("#brief");
-  if (!form) return;
-
-  const startSection = $("#start");
+  const startSection = $("#contact");
   const wizard = $("#wizard");
   const steps = $$(".wz-step", form);
   const stepTabs = $$(".wz-steps li", form);
@@ -147,7 +283,6 @@
   const radios = $$('.pill input[type="radio"]', form);
   let current = 0;
 
-  /* ----- Reading the form ----- */
   const collect = () => {
     const fd = new FormData(form);
     const text = (name) => String(fd.get(name) || "").trim();
@@ -166,21 +301,16 @@
     };
   };
 
-  /* ----- Remember an unfinished form on this device ----- */
   const saveDraft = () => {
-    try {
-      const { honey, ...draft } = collect();
-      localStorage.setItem(CONFIG.draftKey, JSON.stringify(draft));
-    } catch (_) { /* storage unavailable — the form still works */ }
+    const { honey, ...draft } = collect();
+    writeDraft(draft);
   };
   const clearDraft = () => { try { localStorage.removeItem(CONFIG.draftKey); } catch (_) {} };
   const syncRadioState = () => radios.forEach((r) => { r.dataset.on = r.checked ? "1" : "0"; });
   const updateCount = () => { descCount.textContent = `${desc.value.length} / ${desc.maxLength}`; };
 
   const loadDraft = () => {
-    let draft;
-    try { draft = JSON.parse(localStorage.getItem(CONFIG.draftKey) || "null"); } catch (_) { draft = null; }
-    if (!draft || typeof draft !== "object") return;
+    const draft = readDraft();
     needBoxes.forEach((box) => { box.checked = Array.isArray(draft.needs) && draft.needs.includes(box.value); });
     ["stage", "budget", "timeline"].forEach((name) => {
       $$(`input[name="${name}"]`, form).forEach((radio) => { radio.checked = radio.value === draft[name]; });
@@ -191,7 +321,6 @@
     form.elements.updates.checked = draft.updates === true;
   };
 
-  /* ----- Errors ----- */
   const setError = (id, message, field) => {
     const el = document.getElementById(id);
     el.textContent = message || "";
@@ -204,7 +333,6 @@
 
   const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
-  // Each validator returns the first field that needs attention, or null.
   const validators = [
     () => {
       const { description } = collect();
@@ -245,7 +373,6 @@
     return !bad;
   };
 
-  /* ----- Moving between steps ----- */
   const show = (index, { focus = false } = {}) => {
     current = index;
     steps.forEach((step, n) => { step.hidden = n !== index; });
@@ -261,7 +388,6 @@
     live.textContent = `Step ${index + 1} of ${steps.length}: ${steps[index].dataset.title}`;
 
     if (focus) {
-      // Keep the top of the card in view on small screens before moving focus.
       const top = wizard.getBoundingClientRect().top;
       if (top < 72 || top > window.innerHeight * 0.6) {
         wizard.scrollIntoView({ behavior: scrollMode, block: "start" });
@@ -281,7 +407,6 @@
     failBox.hidden = true;
   };
 
-  /* ----- Messages for the WhatsApp / email fallbacks ----- */
   const summary = (d) => [
     "Hi Welsolved! Here are my project requirements.",
     "",
@@ -302,16 +427,14 @@
   const whatsappLink = (text) => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(text)}`;
   const mailLink = (d) => {
     const subject = `Project brief from ${d.name}`;
-    return `mailto:${CONFIG.formEmail}?cc=${encodeURIComponent(CONFIG.formCc)}&subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(summary(d))}`;
+    return `mailto:${CONFIG.formEmail}?bcc=${encodeURIComponent(CONFIG.formBcc.join(","))}&subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(summary(d))}`;
   };
 
-  /* ----- Sending ----- */
   const send = async (d) => {
     const payload = {
       _subject: `New project brief from ${d.name}`,
       _template: "table",
       _captcha: "false",
-      _cc: CONFIG.formCc,
       Name: d.name,
       email: d.email,
       Phone: d.phone || "Not given",
@@ -324,22 +447,32 @@
       "Wants product updates": d.updates ? "Yes" : "No",
     };
 
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 20000);
-    try {
-      const response = await fetch(`https://formsubmit.co/ajax/${CONFIG.formEmail}`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify(payload),
-        signal: controller.signal,
-      });
-      const result = await response.json().catch(() => null);
-      if (!response.ok || !result || String(result.success) !== "true") {
-        throw new Error((result && result.message) || `Form service replied with ${response.status}`);
+    const deliver = async (to) => {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 20000);
+      try {
+        const response = await fetch(`https://formsubmit.co/ajax/${to}`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(payload),
+          signal: controller.signal,
+        });
+        const result = await response.json().catch(() => null);
+        if (!response.ok || !result || String(result.success) !== "true") {
+          throw new Error((result && result.message) || `Form service replied with ${response.status}`);
+        }
+      } finally {
+        clearTimeout(timer);
       }
-    } finally {
-      clearTimeout(timer);
-    }
+    };
+
+    // The main inbox must receive it; the hidden copies are sent alongside and
+    // a failed copy is logged rather than shown to the visitor.
+    const [main, ...copies] = await Promise.allSettled([CONFIG.formEmail, ...CONFIG.formBcc].map(deliver));
+    copies.forEach((r, i) => {
+      if (r.status === "rejected") console.warn(`Welsolved form: copy to ${CONFIG.formBcc[i]} failed.`, r.reason);
+    });
+    if (main.status === "rejected") throw main.reason;
   };
 
   const setLoading = (loading) => {
@@ -407,8 +540,6 @@
 
   $("#wz-again").addEventListener("click", () => { backToForm(); show(0, { focus: true }); });
 
-  /* ----- Small comforts ----- */
-  // Clear an error as soon as the visitor starts fixing it.
   form.addEventListener("input", (event) => {
     const target = event.target;
     if (target === desc) { updateCount(); if (desc.value.trim().length >= 20) setError("err-desc", "", desc); }
@@ -433,7 +564,7 @@
     });
   });
 
-  /* ----- Carrying an idea from elsewhere on the page into the form ----- */
+  /* ----- Carrying an idea from elsewhere on this page into the form ----- */
   const prefill = ({ text = "", need = "", early = false } = {}) => {
     backToForm();
     if (text) {
@@ -450,19 +581,15 @@
     show(0);
   };
 
-  // Arrow buttons on the service cards and the "early access" button are plain
-  // links to the form; they just tick the matching option on the way.
-  $$("a[data-need]").forEach((link) => link.addEventListener("click", () => prefill({ need: link.dataset.need })));
-  $$("a[data-early]").forEach((link) => link.addEventListener("click", () => prefill({ early: true })));
-
-  // The big "I want to build…" boxes hand their text to step 1 of the form.
   const goToForm = () => {
     startSection.scrollIntoView({ behavior: scrollMode, block: "start" });
     desc.focus({ preventScroll: true });
     desc.setSelectionRange(desc.value.length, desc.value.length);
   };
 
-  const askBoxes = $$("[data-ask]");
+  $$("a[data-need]").forEach((link) => link.addEventListener("click", () => prefill({ need: link.dataset.need })));
+  $$("a[data-early]").forEach((link) => link.addEventListener("click", () => prefill({ early: true })));
+
   askBoxes.forEach((box) => {
     const input = $("textarea", box);
     const sync = () => {
@@ -483,42 +610,9 @@
     });
   });
 
-  const heroInput = $("#ask-hero");
-  $$(".ask-chips button").forEach((chip) => {
-    chip.addEventListener("click", () => {
-      prefill({ text: heroInput.value.trim(), need: chip.dataset.need });
-      heroInput.value = "";
-      heroInput.dispatchEvent(new Event("input"));
-      goToForm();
-    });
-  });
-
-  // Type example ideas into the empty boxes.
-  const inputs = askBoxes.map((box) => $("textarea", box));
-  const setHint = (text) => inputs.forEach((el) => { el.placeholder = text; });
-  const lead = "I want to build ";
-  if (reducedMotion || !CONFIG.ideas.length) {
-    setHint(`${lead}${CONFIG.ideas[0] || ""}…`);
-  } else {
-    let idea = 0;
-    let shown = 0;
-    let erasing = false;
-    const tick = () => {
-      const full = CONFIG.ideas[idea];
-      shown += erasing ? -1 : 1;
-      setHint(`${lead}${full.slice(0, shown)}${shown === full.length ? "…" : ""}`);
-      let wait = erasing ? 24 : 52;
-      if (!erasing && shown === full.length) { erasing = true; wait = 1900; }
-      else if (erasing && shown === 0) { erasing = false; idea = (idea + 1) % CONFIG.ideas.length; wait = 350; }
-      setTimeout(tick, wait);
-    };
-    setHint(lead);
-    setTimeout(tick, 900);
-  }
-
   /* ---------- Hide the WhatsApp bubble while the form is on screen ---------- */
   const fab = $(".fab");
-  if (fab && "IntersectionObserver" in window) {
+  if (fab && startSection && "IntersectionObserver" in window) {
     new IntersectionObserver(([entry]) => {
       fab.classList.toggle("is-hidden", entry.isIntersecting);
     }, { threshold: 0.15 }).observe(startSection);
