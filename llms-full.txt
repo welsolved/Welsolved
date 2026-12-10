@@ -363,7 +363,7 @@ Services
 
 Software designed around the way your business works, built by the small team you talk to.
 
-[Start a project](https://welsolved.com/contact)
+[Start a project](https://welsolved.com/contact#contact)
 How it works
 
 ### What is custom software development?
@@ -524,7 +524,7 @@ We are based in India and work with clients across India and remotely around the
 
 Send a few lines about your idea. We reply to every brief within 24 hours.
 
-[Start a project](https://welsolved.com/contact)
+[Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20custom%20software.)
 
 ---
@@ -539,7 +539,7 @@ Services
 
 Apps your customers and team will actually use, planned clearly and built by the people you talk to.
 
-[Start a project](https://welsolved.com/contact)
+[Start a project](https://welsolved.com/contact#contact)
 How it works
 
 ### What is mobile app development?
@@ -696,7 +696,7 @@ Often, yes. We begin by reviewing what exists and then tell you honestly whether
 
 Send a few lines about your idea. We reply to every brief within 24 hours.
 
-[Start a project](https://welsolved.com/contact)
+[Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20mobile%20apps.)
 
 ---
@@ -711,7 +711,7 @@ Services
 
 Busywork that runs itself, with people kept in charge of the decisions that matter.
 
-[Start a project](https://welsolved.com/contact)
+[Start a project](https://welsolved.com/contact#contact)
 How it works
 
 ### What is AI automation for business?
@@ -866,7 +866,7 @@ With one workflow that is repetitive, frequent and well understood. It keeps the
 
 Send a few lines about your idea. We reply to every brief within 24 hours.
 
-[Start a project](https://welsolved.com/contact)
+[Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20ai%20and%20automation.)
 
 ---
@@ -881,7 +881,7 @@ Services
 
 Designed and tested before we write code, so you build the right thing once.
 
-[Start a project](https://welsolved.com/contact)
+[Start a project](https://welsolved.com/contact#contact)
 How it works
 
 ### What is UI/UX design?
@@ -1035,7 +1035,7 @@ Yes. We begin by reviewing how it works today and where people struggle, then pr
 
 Send a few lines about your idea. We reply to every brief within 24 hours.
 
-[Start a project](https://welsolved.com/contact)
+[Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20ui/ux%20design.)
 
 ---
@@ -1050,7 +1050,7 @@ Services
 
 Looked after long after launch day.
 
-[Start a project](https://welsolved.com/contact)
+[Start a project](https://welsolved.com/contact#contact)
 How it works
 
 ### What is software maintenance and cloud support?
@@ -1199,7 +1199,7 @@ Monitoring is designed to alert us early, and we work to restore service and exp
 
 Send a few lines about your idea. We reply to every brief within 24 hours.
 
-[Start a project](https://welsolved.com/contact)
+[Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20cloud%20and%20support.)
 
 ---
@@ -1214,7 +1214,7 @@ Services
 
 A focused first version, to test your idea with real users.
 
-[Start a project](https://welsolved.com/contact)
+[Start a project](https://welsolved.com/contact#contact)
 How it works
 
 ### What is MVP development?
@@ -1367,7 +1367,7 @@ Yes. Most good products start as a rough idea. Tell us the problem and who it is
 
 Send a few lines about your idea. We reply to every brief within 24 hours.
 
-[Start a project](https://welsolved.com/contact)
+[Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20mvp%20development.)
 
 ---
@@ -1382,7 +1382,7 @@ About
 
 A small software team in India, building software with care for startups and growing businesses.
 
-[Start a project](https://welsolved.com/contact)
+[Start a project](https://welsolved.com/contact#contact)
 [See our services](https://welsolved.com/#services)
 
 ### Who is Welsolved?
@@ -1482,7 +1482,7 @@ The client does. The code lives in a repository the client owns, products run on
 
 Send a few lines about your idea. We reply to every brief within 24 hours.
 
-[Start a project](https://welsolved.com/contact)
+[Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved!%20I%27d%20like%20to%20talk%20about%20a%20project.)
 
 ---
