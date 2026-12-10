@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" role="img" aria-labelledby="t d" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">The monthly cycle of software support</title>
+<desc id="d">A loop of four activities: monitor hosting, fix and update, improve with new features, and release. At the centre, month-to-month support that you can cancel at any time.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1.5 L8.5 5 L1 8.5" fill="none" stroke="#7d84ad" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="800" height="380" fill="#f5f5f7"/>
+<text x="400" y="34" text-anchor="middle" font-size="17" font-weight="600" fill="#0b0d1f">How ongoing support keeps a product healthy</text>
+<rect x="300" y="150" width="200" height="96" rx="14" fill="#0b0c17" stroke="none" stroke-width="1.5"/>
+<text x="400.0" y="180.3" text-anchor="middle" font-size="17" font-weight="600" fill="#f5f5f7">Your product</text>
+<text x="400.0" y="206.8" text-anchor="middle" font-size="15" fill="#dfe4ff">Month to month. Cancel</text>
+<text x="400.0" y="228.2" text-anchor="middle" font-size="15" fill="#dfe4ff">any time.</text>
+<rect x="300" y="60" width="200" height="64" rx="14" fill="#ffffff" stroke="#c9cde4" stroke-width="1.5"/>
+<text x="400.0" y="85.7" text-anchor="middle" font-size="15" font-weight="500" fill="#0b0d1f">Host and monitor</text>
+<text x="400.0" y="109.5" text-anchor="middle" font-size="13" fill="#5a5d73">Hosting, uptime, backups</text>
+<rect x="590" y="156" width="190" height="84" rx="14" fill="#ffffff" stroke="#c9cde4" stroke-width="1.5"/>
+<text x="685.0" y="182.3" text-anchor="middle" font-size="15" font-weight="500" fill="#0b0d1f">Fix and update</text>
+<text x="685.0" y="206.1" text-anchor="middle" font-size="13" fill="#5a5d73">Bugs, security and</text>
+<text x="685.0" y="224.9" text-anchor="middle" font-size="13" fill="#5a5d73">dependencies</text>
+<rect x="300" y="272" width="200" height="64" rx="14" fill="#0a2cf7" stroke="none" stroke-width="1.5"/>
+<text x="400.0" y="297.7" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Improve</text>
+<text x="400.0" y="321.5" text-anchor="middle" font-size="13" fill="#dfe4ff">New features each month</text>
+<rect x="20" y="156" width="190" height="84" rx="14" fill="#ffffff" stroke="#c9cde4" stroke-width="1.5"/>
+<text x="115.0" y="191.7" text-anchor="middle" font-size="15" font-weight="500" fill="#0b0d1f">Release</text>
+<text x="115.0" y="215.5" text-anchor="middle" font-size="13" fill="#5a5d73">Ship changes safely</text>
+<line x1="500" y1="92" x2="640" y2="150" stroke="#7d84ad" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="640" y1="240" x2="500" y2="304" stroke="#7d84ad" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="300" y1="304" x2="160" y2="246" stroke="#7d84ad" stroke-width="1.8" marker-end="url(#ah)"/>
+<line x1="160" y1="150" x2="300" y2="92" stroke="#7d84ad" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="400" y="362" text-anchor="middle" font-size="13" font-weight="400" fill="#5a5d73">Cloud hosting is billed by the provider to your own account.</text>
+</svg>
