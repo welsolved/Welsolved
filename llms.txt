@@ -21,8 +21,21 @@ Welsolved is a small team: the designers and engineers you talk to are the peopl
 - [Privacy Policy](https://welsolved.com/privacy): How Welsolved handles the information you share through this website.
 - [AI Use Policy](https://welsolved.com/ai-use-policy): How the Welsolved website treats search engines, AI search tools and AI assistants: which crawlers are allowed, how to quote us and how to report errors.
 
+## Blog
+
+- [Blog: Guides to Planning and Building Software](https://welsolved.com/blog): Plain-language guides from Welsolved on choosing, scoping, designing, building and maintaining software for startups and growing businesses.
+- [Custom Software vs Off-the-Shelf: How to Decide](https://welsolved.com/blog/custom-software-vs-off-the-shelf): Not sure whether to build custom software or buy a ready-made tool? A plain-language guide to the trade-offs, with questions to ask before you decide.
+- [Flutter vs React Native vs Native: Which to Choose](https://welsolved.com/blog/flutter-vs-react-native-vs-native): Comparing Flutter, React Native and native iOS/Android development: what each is good at, where each struggles, and how to choose for your app.
+- [What Drives Software Project Cost and Timeline](https://welsolved.com/blog/software-project-cost-and-timeline-factors): What really drives the cost and timeline of a software project: scope, design, integrations, team and more, plus how to get an estimate you can trust.
+- [How to Scope an MVP: What to Build First](https://welsolved.com/blog/how-to-scope-an-mvp): A practical guide to scoping an MVP for your startup: pick one problem, cut features ruthlessly, and launch something real users can test.
+- [Business Process Automation: Where to Start](https://welsolved.com/blog/business-process-automation-where-to-start): Which repetitive tasks to automate first, when AI helps and when plain rules are enough, and how to start small without breaking your process.
+- [WhatsApp Automation for Business: What to Check](https://welsolved.com/blog/whatsapp-automation-for-business): What WhatsApp automation can do for a business, how the official Business Platform works, and what to check before you build.
+- [Why Design Comes Before Development](https://welsolved.com/blog/why-design-before-development): What a UI/UX design stage produces (research, flows, wireframes, prototypes) and how it prevents expensive rework once development starts.
+- [What Software Maintenance and Cloud Support Include](https://welsolved.com/blog/what-software-maintenance-includes): After launch, software still needs care. Here is what maintenance and cloud support cover: fixes, updates, monitoring, backups and small improvements.
+
 ## Optional
 
-- [Full text of the main pages](https://welsolved.com/llms-full.txt): the same information in one Markdown file
+- [Full text of the main pages and blog posts](https://welsolved.com/llms-full.txt): the same information in one Markdown file
+- [Blog feed](https://welsolved.com/feed.xml): RSS feed of new posts
 - [Site map](https://welsolved.com/site-map): every page, for people
 - [XML sitemap](https://welsolved.com/sitemap.xml): every page, for search engines

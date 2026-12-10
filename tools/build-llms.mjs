@@ -180,23 +180,28 @@ ${all.filter((p) => p.group === "services").map(link).join("\n")}
 
 ${company.map(link).join("\n")}
 
+## Blog
+
+${all.filter((p) => p.group === "blog").map(link).join("\n")}
+
 ## Optional
 
-- [Full text of the main pages](${SITE}/llms-full.txt): the same information in one Markdown file
+- [Full text of the main pages and blog posts](${SITE}/llms-full.txt): the same information in one Markdown file
+- [Blog feed](${SITE}/feed.xml): RSS feed of new posts
 - [Site map](${SITE}/site-map): every page, for people
 - [XML sitemap](${SITE}/sitemap.xml): every page, for search engines
 `;
 writeFileSync(join(ROOT, "llms.txt"), llms, "utf8");
 
 // ---------- llms-full.txt ----------
-const fullOrder = ["/", ...all.filter((p) => p.group === "services").map((p) => p.path), "/about", "/contact", "/ai-use-policy", "/privacy"];
+const fullOrder = ["/", ...all.filter((p) => p.group === "services").map((p) => p.path), "/about", "/contact", "/ai-use-policy", "/privacy", ...all.filter((p) => p.group === "blog").map((p) => p.path)];
 const sections = fullOrder.map(byPath).filter(Boolean).map((p) =>
   `# ${p.title}\n\nSource: ${SITE}${p.path}\n\n${toMarkdown(p.main)}`);
-const full = `# Welsolved: full text of the main pages
+const full = `# Welsolved: full text of the main pages and blog posts
 
 > ${SUMMARY}
 
-This file collects the text of the main pages of ${SITE} in one place, as Markdown. The pages themselves are the source of truth. Contact: ${org.email}, ${org.telephone}.
+This file collects the text of the main pages and blog posts of ${SITE} in one place, as Markdown. The pages themselves are the source of truth. Contact: ${org.email}, ${org.telephone}.
 
 ---
 

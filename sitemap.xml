@@ -8,4 +8,8 @@
     <loc>https://welsolved.com/sitemaps/services.xml</loc>
     <lastmod>2026-12-10</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://welsolved.com/sitemaps/blog.xml</loc>
+    <lastmod>2026-12-10</lastmod>
+  </sitemap>
 </sitemapindex>
