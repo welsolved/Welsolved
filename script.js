@@ -17,7 +17,7 @@
     // WhatsApp number: country code + number, digits only.
     whatsapp: "919488329318",
     // The page and section that hold the project form.
-    formPage: "index.html",
+    formPage: "/",
     // Where an unfinished form is remembered in the visitor's browser.
     draftKey: "welsolved-brief-draft",
     // Example ideas typed into the "I want to build…" boxes.
