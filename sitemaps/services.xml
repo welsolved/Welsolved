@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://welsolved.com/services/custom-software-development</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://welsolved.com/assets/diagrams/custom-software-development.svg</image:loc>
+      <image:title>Three questions that help decide between a standard tool and custom software.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://welsolved.com/services/mobile-app-development</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://welsolved.com/assets/diagrams/mobile-app-development.svg</image:loc>
+      <image:title>How the needs of an app point to a way of building it.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://welsolved.com/services/ai-automation</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://welsolved.com/assets/diagrams/ai-automation.svg</image:loc>
+      <image:title>Where rules, AI and people fit in an automated workflow.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://welsolved.com/services/ui-ux-design</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://welsolved.com/assets/diagrams/ui-ux-design.svg</image:loc>
+      <image:title>How a design takes shape before any code is written.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://welsolved.com/services/cloud-support</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://welsolved.com/assets/diagrams/cloud-support.svg</image:loc>
+      <image:title>The monthly cycle that keeps a product healthy.</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://welsolved.com/services/mvp-development</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://welsolved.com/assets/diagrams/mvp-development.svg</image:loc>
+      <image:title>How an MVP gets from idea to real users.</image:title>
+    </image:image>
+  </url>
+</urlset>

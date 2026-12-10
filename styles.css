@@ -1218,3 +1218,91 @@ h1, h2, h3, h4 { margin: 0; font-family: var(--display); font-weight: 600; color
   .js .reveal, .gn-item { opacity: 1; transform: none; }
   .flow-tab.is-active .flow-bar i { transform: none; }
 }
+
+/* =========================================================
+   SERVICE PAGES (/services/*) and other long-form pages
+   ========================================================= */
+html.has-subnav { scroll-padding-top: calc(var(--gn-h) + var(--ln-h) + 16px); }
+.ln.ln-sub { top: var(--gn-h); z-index: 190; }
+
+.sp-hero { padding: 88px 0 56px; text-align: center; }
+.sp-hero .eyebrow { margin-bottom: 12px; }
+.sp-hero .h-1 { max-width: 880px; margin-inline: auto; }
+.sp-hero .sub-2 { max-width: 700px; margin: 20px auto 0; color: var(--ink-2); }
+.sp-hero .ctas { margin-top: 30px; }
+
+.sp { width: min(760px, 87.5%); margin-inline: auto; padding: 24px 0 96px; }
+.sp section { padding-top: 56px; }
+.sp h2 { font: 600 32px/1.14 var(--display); letter-spacing: -.014em; }
+.sp h3 { margin-top: 26px; font: 600 19px/1.25 var(--display); letter-spacing: -.008em; }
+.sp p, .sp li { margin-top: 14px; font-size: 17px; line-height: 1.55; color: var(--ink-2); }
+.sp ul, .sp ol { padding-left: 22px; }
+.sp ul { list-style: disc; }
+.sp ol { list-style: decimal; }
+.sp li { margin-top: 9px; padding-left: 2px; }
+.sp li::marker { color: var(--ink-3); }
+.sp strong { font-weight: 600; color: var(--ink); }
+.sp a { color: var(--blue); text-decoration: none; }
+.sp a:hover { text-decoration: underline; }
+.sp .answer { margin-top: 18px; padding: 22px 26px; border-radius: var(--r-lg); background: var(--page); font-size: 19px; line-height: 1.5; color: var(--ink); }
+.sp .answer strong { color: var(--ink); }
+.sp .note { font-size: 14px; color: var(--ink-3); }
+
+.sp-fig { margin: 30px 0 0; }
+.sp-fig-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: var(--r-lg); }
+.sp-fig img { display: block; width: 100%; min-width: 680px; height: auto; background: var(--page); }
+.sp-fig figcaption { margin-top: 10px; font-size: 13px; line-height: 1.4; color: var(--ink-3); }
+
+.sp-table-wrap { margin-top: 22px; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--hair); border-radius: var(--r-md); }
+.sp-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+.sp-table caption { padding: 14px 16px 0; text-align: left; font-size: 13px; color: var(--ink-3); caption-side: bottom; padding-bottom: 12px; }
+.sp-table th, .sp-table td { padding: 13px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--hair); }
+.sp-table thead th { background: var(--page); font-weight: 600; color: var(--ink); white-space: nowrap; }
+.sp-table tbody th { font-weight: 600; color: var(--ink); width: 24%; }
+.sp-table td { color: var(--ink-2); }
+.sp-table tbody tr:last-child th, .sp-table tbody tr:last-child td { border-bottom: 0; }
+
+.sp ol.sp-steps { margin-top: 8px; counter-reset: step; list-style: none; padding-left: 0; }
+.sp ol.sp-steps li { position: relative; margin-top: 16px; padding-left: 46px; counter-increment: step; }
+.sp ol.sp-steps li::before { content: counter(step); position: absolute; left: 0; top: 1px; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--page); font: 600 14px/1 var(--display); color: var(--blue); }
+
+.sp ul.sp-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; padding: 0; list-style: none; }
+.sp ul.sp-tags li { margin: 0; padding: 6px 13px; border-radius: 99px; background: var(--page); font-size: 14px; line-height: 1.3; color: var(--ink-2); }
+
+.sp-ways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 22px; }
+.sp-way { padding: 20px 20px 18px; border-radius: var(--r-lg); background: var(--page); }
+.sp-way h3 { margin: 0; font-size: 18px; }
+.sp-way .when { margin-top: 4px; font-size: 13px; color: var(--ink-3); }
+.sp-way p { margin-top: 10px; font-size: 15px; line-height: 1.45; }
+
+.sp .faq-list { margin-top: 22px; }
+.sp .faq-list details p { margin-top: -6px; font-size: 16px; }
+
+.sp ul.sp-related { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 20px; padding: 0; list-style: none; }
+.sp ul.sp-related li { margin: 0; }
+.sp-related a { display: block; height: 100%; padding: 16px 18px; border-radius: var(--r-md); background: var(--page); text-decoration: none; color: var(--ink); font-weight: 600; font-size: 16px; line-height: 1.3; }
+.sp-related a:hover { background: #ececf1; text-decoration: none; }
+.sp-related a span { display: block; margin-top: 4px; font-weight: 400; font-size: 14px; color: var(--ink-3); }
+
+.sp-cta { margin-top: 64px; padding: 44px 32px; border-radius: var(--r-xl); background: var(--night); color: var(--on-dark); text-align: center; }
+.sp-cta h2 { color: var(--on-dark); }
+.sp-cta p { max-width: 520px; margin-inline: auto; color: var(--on-dark-2); }
+.sp-cta .ctas { margin-top: 24px; }
+.sp-cta a.btn-primary { color: #fff; text-decoration: none; }
+.sp-cta a.btn-primary:hover { text-decoration: none; }
+
+@media (max-width: 734px) {
+  .sp-hero { padding: 56px 0 36px; }
+  .sp h2 { font-size: 27px; }
+  .sp-ways, .sp-related { grid-template-columns: minmax(0, 1fr); }
+  .sp-cta { padding: 36px 22px; }
+}
+
+.crumbs { margin-bottom: 26px; }
+.crumbs ol { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 8px; padding: 0; list-style: none; font-size: 13px; color: var(--ink-3); }
+.crumbs li + li::before { content: "/"; margin-right: 8px; color: var(--hair-2); }
+.crumbs a { color: var(--ink-3); text-decoration: none; }
+.crumbs a:hover { color: var(--ink); }
+.ln-sub .ln-toggle .icon { transform: rotate(90deg); }
+.ln-sub.is-open .ln-toggle .icon { transform: rotate(270deg); }
+.ln-sub .ln-links a { display: block; }

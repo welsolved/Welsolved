@@ -17,7 +17,7 @@
     // WhatsApp number: country code + number, digits only.
     whatsapp: "919488329318",
     // The page and section that hold the project form.
-    formPage: "/",
+    formPage: "/contact",
     // Where an unfinished form is remembered in the visitor's browser.
     draftKey: "welsolved-brief-draft",
     // Example ideas typed into the "I want to build…" boxes.
@@ -87,7 +87,8 @@
 
     // Highlight the section currently on screen.
     const links = $$(".ln-links a[href^='#']", ln);
-    const targets = links.map((a) => document.getElementById(a.hash.slice(1))).filter(Boolean);
+    // Watch every section of the page (not only the linked ones), so the highlight clears when none applies.
+    const targets = [...new Set([...links.map((a) => document.getElementById(a.hash.slice(1))).filter(Boolean), ...$$("article.sp > section[id]")])];
     if ("IntersectionObserver" in window && targets.length) {
       const io = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {

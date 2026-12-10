@@ -11,26 +11,15 @@
  *   canonical and not be marked noindex. The build stops if any check fails.
  * - Google ignores <priority> and <changefreq>, so they are not written.
  * - Only groups that contain pages are written. To add a group (blog, industries,
- *   case studies...), add an entry to GROUPS below when those pages exist.
+ *   case studies...), add an entry to GROUPS in tools/pages.mjs when those pages exist.
  */
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, unlinkSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { GROUPS, SITE } from "./pages.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const SITE = "https://welsolved.com";
-
-/**
- * group name -> pages. `file` is the HTML source, `path` the public URL path.
- * `images` (optional) are listed with Google's image sitemap extension.
- */
-const GROUPS = {
-  pages: [
-    { path: "/", file: "index.html" },
-    { path: "/privacy", file: "privacy.html" },
-  ],
-};
 
 const git = (...args) => {
   try {
