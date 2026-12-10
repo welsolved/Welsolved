@@ -1306,3 +1306,13 @@ html.has-subnav { scroll-padding-top: calc(var(--gn-h) + var(--ln-h) + 16px); }
 .ln-sub .ln-toggle .icon { transform: rotate(90deg); }
 .ln-sub.is-open .ln-toggle .icon { transform: rotate(270deg); }
 .ln-sub .ln-links a { display: block; }
+
+/* blog */
+.sp-hero .byline { margin-top: 18px; font-size: 14px; line-height: 1.4; color: var(--ink-3); }
+.sp ul.bl-list { display: grid; gap: 14px; margin-top: 22px; padding: 0; list-style: none; }
+.sp ul.bl-list li { margin: 0; padding: 0; }
+.sp .bl-card { display: block; padding: 22px 24px; border-radius: var(--r-lg); background: var(--page); color: var(--ink); text-decoration: none; }
+.sp .bl-card:hover { background: #ececf1; text-decoration: none; }
+.sp .bl-card h3 { margin: 0; font: 600 21px/1.25 var(--display); letter-spacing: -.01em; color: var(--ink); }
+.sp .bl-card p { margin-top: 8px; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
+.sp .bl-meta { display: block; margin-top: 12px; font-size: 13px; color: var(--ink-3); }

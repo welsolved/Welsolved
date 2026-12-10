@@ -31,4 +31,15 @@ export const GROUPS = {
     { path: "/services/mvp-development", file: "services/mvp-development.html",
       images: [{ path: "/assets/diagrams/mvp-development.svg", title: "How an MVP gets from idea to real users." }] },
   ],
+  blog: [
+    { path: "/blog", file: "blog/index.html" },
+    { path: "/blog/custom-software-vs-off-the-shelf", file: "blog/custom-software-vs-off-the-shelf.html" },
+    { path: "/blog/flutter-vs-react-native-vs-native", file: "blog/flutter-vs-react-native-vs-native.html" },
+    { path: "/blog/software-project-cost-and-timeline-factors", file: "blog/software-project-cost-and-timeline-factors.html" },
+    { path: "/blog/how-to-scope-an-mvp", file: "blog/how-to-scope-an-mvp.html" },
+    { path: "/blog/business-process-automation-where-to-start", file: "blog/business-process-automation-where-to-start.html" },
+    { path: "/blog/whatsapp-automation-for-business", file: "blog/whatsapp-automation-for-business.html" },
+    { path: "/blog/why-design-before-development", file: "blog/why-design-before-development.html" },
+    { path: "/blog/what-software-maintenance-includes", file: "blog/what-software-maintenance-includes.html" },
+  ],
 };
