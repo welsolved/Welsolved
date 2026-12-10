@@ -1692,7 +1692,7 @@ Blog
 
 ## Guides to planning and building software
 
-Plain-language answers to the questions we hear most from startups and growing businesses.
+Plain-language answers to common questions about planning, building and running software.
 
 ### All guides
 
@@ -1702,60 +1702,60 @@ Plain-language answers to the questions we hear most from startups and growing b
 
 Not sure whether to build custom software or buy a ready-made tool? A plain-language guide to the trade-offs, with questions to ask before you decide.
 
-10 December 2026 &middot; 5 min read](https://welsolved.com/blog/custom-software-vs-off-the-shelf)
+10 December 2026 · 5 min read](https://welsolved.com/blog/custom-software-vs-off-the-shelf)
 - [
 
 #### Flutter vs React Native vs native: which should you build your app with?
 
 Comparing Flutter, React Native and native iOS/Android development: what each is good at, where each struggles, and how to choose for your app.
 
-10 December 2026 &middot; 4 min read](https://welsolved.com/blog/flutter-vs-react-native-vs-native)
+10 December 2026 · 4 min read](https://welsolved.com/blog/flutter-vs-react-native-vs-native)
 - [
 
 #### What decides the cost and timeline of a software project
 
 What really drives the cost and timeline of a software project: scope, design, integrations, team and more, plus how to get an estimate you can trust.
 
-10 December 2026 &middot; 5 min read](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
+10 December 2026 · 5 min read](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
 - [
 
 #### How to scope an MVP: what to build first and what to leave out
 
 A practical guide to scoping an MVP for your startup: pick one problem, cut features ruthlessly, and launch something real users can test.
 
-10 December 2026 &middot; 4 min read](https://welsolved.com/blog/how-to-scope-an-mvp)
+10 December 2026 · 4 min read](https://welsolved.com/blog/how-to-scope-an-mvp)
 - [
 
 #### Business process automation: where small teams should start
 
 Which repetitive tasks to automate first, when AI helps and when plain rules are enough, and how to start small without breaking your process.
 
-10 December 2026 &middot; 4 min read](https://welsolved.com/blog/business-process-automation-where-to-start)
+10 December 2026 · 4 min read](https://welsolved.com/blog/business-process-automation-where-to-start)
 - [
 
 #### WhatsApp automation for business: what is possible and what to check first
 
 What WhatsApp automation can do for a business, how the official Business Platform works, and what to check before you build.
 
-10 December 2026 &middot; 4 min read](https://welsolved.com/blog/whatsapp-automation-for-business)
+10 December 2026 · 4 min read](https://welsolved.com/blog/whatsapp-automation-for-business)
 - [
 
 #### Why design comes before development: what a UI/UX stage delivers
 
 What a UI/UX design stage produces (research, flows, wireframes, prototypes) and how it prevents expensive rework once development starts.
 
-10 December 2026 &middot; 3 min read](https://welsolved.com/blog/why-design-before-development)
+10 December 2026 · 3 min read](https://welsolved.com/blog/why-design-before-development)
 - [
 
 #### What software maintenance and cloud support actually include
 
 After launch, software still needs care. Here is what maintenance and cloud support cover: fixes, updates, monitoring, backups and small improvements.
 
-10 December 2026 &middot; 3 min read](https://welsolved.com/blog/what-software-maintenance-includes)
+10 December 2026 · 3 min read](https://welsolved.com/blog/what-software-maintenance-includes)
 
 ### Tell us what you want to build.
 
-Send a few lines about your idea. We reply to every brief within 24 hours.
+Send a few lines about your idea. We reply within 24 hours.
 
 [Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved!%20I%27d%20like%20to%20talk%20about%20a%20project.)
@@ -1772,7 +1772,7 @@ Blog
 
 A plain-language guide to choosing between a ready-made tool and software built for you.
 
-By the Welsolved team &middot; 10 December 2026 &middot; 5 min read
+By the Welsolved team · 10 December 2026 · 5 min read
 
 ### Should you buy a tool or build custom software?
 
@@ -1874,7 +1874,7 @@ It depends on the scope. Our guide to [what decides the cost and timeline of a s
 
 ### Tell us what you want to build.
 
-Send a few lines about your idea. We reply to every brief within 24 hours.
+Send a few lines about your idea. We reply within 24 hours.
 
 [Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20custom%20software.)
@@ -1891,7 +1891,7 @@ Blog
 
 What each approach is good at, where each struggles, and how to choose for your app.
 
-By the Welsolved team &middot; 10 December 2026 &middot; 4 min read
+By the Welsolved team · 10 December 2026 · 4 min read
 
 ### Which should you build your mobile app with?
 
@@ -1974,7 +1974,7 @@ Not always. A mobile app makes sense when people use something often, on the mov
 
 ### Tell us what you want to build.
 
-Send a few lines about your idea. We reply to every brief within 24 hours.
+Send a few lines about your idea. We reply within 24 hours.
 
 [Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20a%20mobile%20app.)
@@ -1991,7 +1991,7 @@ Blog
 
 The factors that matter most, and how to get an estimate you can trust.
 
-By the Welsolved team &middot; 10 December 2026 &middot; 5 min read
+By the Welsolved team · 10 December 2026 · 5 min read
 
 ### What decides the cost and timeline of a software project?
 
@@ -2101,7 +2101,7 @@ It should. Always ask whether design, testing and release preparation are inside
 
 ### Tell us what you want to build.
 
-Send a few lines about your idea. We reply to every brief within 24 hours.
+Send a few lines about your idea. We reply within 24 hours.
 
 [Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20custom%20software.)
@@ -2118,7 +2118,7 @@ Blog
 
 A practical way to decide what goes into the first version of your product.
 
-By the Welsolved team &middot; 10 December 2026 &middot; 4 min read
+By the Welsolved team · 10 December 2026 · 4 min read
 
 ### How do you scope an MVP?
 
@@ -2211,7 +2211,7 @@ It should not. At Welsolved we build the first version as clean, documented code
 
 ### Tell us what you want to build.
 
-Send a few lines about your idea. We reply to every brief within 24 hours.
+Send a few lines about your idea. We reply within 24 hours.
 
 [Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20mvp%20development.)
@@ -2228,7 +2228,7 @@ Blog
 
 How to pick the first task to automate, and when AI helps and when it does not.
 
-By the Welsolved team &middot; 10 December 2026 &middot; 4 min read
+By the Welsolved team · 10 December 2026 · 4 min read
 
 ### Where should a small team start with automation?
 
@@ -2314,7 +2314,7 @@ Plan for it. Keep a person in the loop where mistakes would matter, keep a log o
 
 ### Tell us what you want to build.
 
-Send a few lines about your idea. We reply to every brief within 24 hours.
+Send a few lines about your idea. We reply within 24 hours.
 
 [Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20AI%20and%20automation.)
@@ -2331,7 +2331,7 @@ Blog
 
 What automation can do on WhatsApp, and the rules to check before you build it.
 
-By the Welsolved team &middot; 10 December 2026 &middot; 4 min read
+By the Welsolved team · 10 December 2026 · 4 min read
 
 ### What can WhatsApp automation do for a business?
 
@@ -2406,7 +2406,7 @@ In Meta's [WhatsApp Business policy](https://whatsappbusiness.com/policy/) and i
 
 ### Tell us what you want to build.
 
-Send a few lines about your idea. We reply to every brief within 24 hours.
+Send a few lines about your idea. We reply within 24 hours.
 
 [Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20AI%20and%20automation.)
@@ -2423,7 +2423,7 @@ Blog
 
 What a design stage produces, and how it saves rework once building starts.
 
-By the Welsolved team &middot; 10 December 2026 &middot; 3 min read
+By the Welsolved team · 10 December 2026 · 3 min read
 
 ### Why does design come before development?
 
@@ -2493,7 +2493,7 @@ It adds a stage at the start, but it usually saves more time than it costs by fi
 
 ### Tell us what you want to build.
 
-Send a few lines about your idea. We reply to every brief within 24 hours.
+Send a few lines about your idea. We reply within 24 hours.
 
 [Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20UI%2FUX%20design.)
@@ -2510,7 +2510,7 @@ Blog
 
 What happens after launch, and what you should expect from ongoing support.
 
-By the Welsolved team &middot; 10 December 2026 &middot; 3 min read
+By the Welsolved team · 10 December 2026 · 3 min read
 
 ### What does software maintenance include?
 
@@ -2540,7 +2540,7 @@ Software is never finished. Phones, browsers, operating systems and the librarie
 - **Deployments.** New versions are released in a controlled way.
 - **Capacity and cost.** The infrastructure is sized for real use, and you can see what it costs.
 
-Hosting accounts should be in your name, with the cloud provider billing you directly for the resources used.
+With Welsolved, hosting runs through accounts in your name, and you pay the provider directly. Our support fees are separate from the provider's charges.
 
 ### What should a maintenance agreement state?
 
@@ -2592,7 +2592,7 @@ It tends to become slower, less secure and harder to change, and the cost of cat
 
 ### Tell us what you want to build.
 
-Send a few lines about your idea. We reply to every brief within 24 hours.
+Send a few lines about your idea. We reply within 24 hours.
 
 [Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20software%20support.)
