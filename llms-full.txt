@@ -519,6 +519,9 @@ We are based in India and work with clients across India and remotely around the
 
 - [Custom software vs off-the-shelf: how to decideA plain-language guide to choosing between a ready-made tool and software built for you.](https://welsolved.com/blog/custom-software-vs-off-the-shelf)
 - [What decides the cost and timeline of a software projectThe factors that matter most, and how to get an estimate you can trust.](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
+- [How to choose a software development company: what to check before you signA practical checklist for comparing software teams, and the questions that reveal the most.](https://welsolved.com/blog/how-to-choose-a-software-development-company)
+- [How to write a software requirements document, with a simple templateWhat to put in a requirements document, how to word it clearly, and a template you can copy.](https://welsolved.com/blog/software-requirements-document-guide)
+- [More guides on this topicSee every guide in this section of the blog.](https://welsolved.com/blog#t-custom)
 
 ### Related services
 
@@ -695,7 +698,8 @@ Often, yes. We begin by reviewing what exists and then tell you honestly whether
 ### Related guides
 
 - [Flutter vs React Native vs native: which should you build your app with?What each approach is good at, where each struggles, and how to choose for your app.](https://welsolved.com/blog/flutter-vs-react-native-vs-native)
-- [What decides the cost and timeline of a software projectThe factors that matter most, and how to get an estimate you can trust.](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
+- [Android vs iOS: which app should your startup build first?The questions that decide which platform to start with, and when to skip the choice.](https://welsolved.com/blog/android-vs-ios-which-to-build-first)
+- [A mobile app launch checklist: what to do before, during and after releaseA step-by-step checklist to take an app from finished build to published, and keep it healthy afterwards.](https://welsolved.com/blog/mobile-app-launch-checklist)
 
 ### Related services
 
@@ -871,6 +875,9 @@ With one workflow that is repetitive, frequent and well understood. It keeps the
 
 - [Business process automation: where small teams should startHow to pick the first task to automate, and when AI helps and when it does not.](https://welsolved.com/blog/business-process-automation-where-to-start)
 - [WhatsApp automation for business: what is possible and what to check firstWhat automation can do on WhatsApp, and the rules to check before you build it.](https://welsolved.com/blog/whatsapp-automation-for-business)
+- [How does an AI-powered application work? A plain-language look under the hoodThe parts of an AI application, what each one does, and where things can go wrong.](https://welsolved.com/blog/how-ai-powered-applications-work)
+- [AI chatbot vs AI agent: what is the difference, and which does your business need?Three terms that are often mixed up, how they differ, and when each makes sense.](https://welsolved.com/blog/ai-chatbot-vs-ai-agent)
+- [More guides on this topicSee every guide in this section of the blog.](https://welsolved.com/blog#t-ai)
 
 ### Related services
 
@@ -1044,7 +1051,9 @@ Yes. We begin by reviewing how it works today and where people struggle, then pr
 ### Related guides
 
 - [Why design comes before development: what a UI/UX stage deliversWhat a design stage produces, and how it saves rework once building starts.](https://welsolved.com/blog/why-design-before-development)
-- [How to scope an MVP: what to build first and what to leave outA practical way to decide what goes into the first version of your product.](https://welsolved.com/blog/how-to-scope-an-mvp)
+- [Wireframe vs prototype vs UI design: what each one is forThe design deliverables people confuse, and the order in which they usually appear.](https://welsolved.com/blog/wireframe-vs-prototype-vs-ui-design)
+- [12 UX mistakes that make people give up on your app or website, and how to fix themCommon design problems that send users away, and what to do about each one.](https://welsolved.com/blog/ux-mistakes-that-make-people-give-up)
+- [How to design a SaaS dashboard that people actually understandStart from the questions users ask, not from the data you happen to have.](https://welsolved.com/blog/saas-dashboard-design-principles)
 
 ### Related services
 
@@ -1213,7 +1222,9 @@ Monitoring is designed to alert us early, and we work to restore service and exp
 ### Related guides
 
 - [What software maintenance and cloud support actually includeWhat happens after launch, and what you should expect from ongoing support.](https://welsolved.com/blog/what-software-maintenance-includes)
-- [What decides the cost and timeline of a software projectThe factors that matter most, and how to get an estimate you can trust.](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
+- [Cloud hosting vs VPS vs serverless: which should a startup choose?The main ways to run an application, and how to choose without over-engineering.](https://welsolved.com/blog/cloud-hosting-vs-vps-vs-serverless)
+- [An application deployment checklist: 10 things to check before you go liveWhat to check before, during and right after you release to real users.](https://welsolved.com/blog/application-deployment-checklist)
+- [What to do when your production application goes downA plan to follow when everything is on fire, written for the people who must decide quickly.](https://welsolved.com/blog/what-to-do-when-production-goes-down)
 
 ### Related services
 
@@ -1386,7 +1397,9 @@ Yes. Most good products start as a rough idea. Tell us the problem and who it is
 ### Related guides
 
 - [How to scope an MVP: what to build first and what to leave outA practical way to decide what goes into the first version of your product.](https://welsolved.com/blog/how-to-scope-an-mvp)
-- [Why design comes before development: what a UI/UX stage deliversWhat a design stage produces, and how it saves rework once building starts.](https://welsolved.com/blog/why-design-before-development)
+- [How to validate a startup idea before you spend money building itCheap ways to find out whether your idea solves a real problem, before you write any code.](https://welsolved.com/blog/how-to-validate-a-startup-idea)
+- [MVP vs prototype vs proof of concept: what is the difference?Three terms people mix up, what each is for, and how to pick the right one.](https://welsolved.com/blog/mvp-vs-prototype-vs-proof-of-concept)
+- [10 features to leave out of your first MVP (and the few you cannot skip)What to postpone so you can launch sooner, and what must still be there on day one.](https://welsolved.com/blog/mvp-features-to-leave-out)
 
 ### Related services
 
@@ -1694,7 +1707,9 @@ Blog
 
 Plain-language answers to common questions about planning, building and running software.
 
-### All guides
+### Custom software
+
+Choosing, planning and budgeting software built for your business. Related service: [Custom software development](https://welsolved.com/services/custom-software-development).
 
 - [
 
@@ -1705,13 +1720,6 @@ Not sure whether to build custom software or buy a ready-made tool? A plain-lang
 10 December 2026 · 5 min read](https://welsolved.com/blog/custom-software-vs-off-the-shelf)
 - [
 
-#### Flutter vs React Native vs native: which should you build your app with?
-
-Comparing Flutter, React Native and native iOS/Android development: what each is good at, where each struggles, and how to choose for your app.
-
-10 December 2026 · 4 min read](https://welsolved.com/blog/flutter-vs-react-native-vs-native)
-- [
-
 #### What decides the cost and timeline of a software project
 
 What really drives the cost and timeline of a software project: scope, design, integrations, team and more, plus how to get an estimate you can trust.
@@ -1719,11 +1727,96 @@ What really drives the cost and timeline of a software project: scope, design, i
 10 December 2026 · 5 min read](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
 - [
 
+#### How to choose a software development company: what to check before you sign
+
+A practical checklist for choosing a software development company: what to ask, what a good proposal contains, how to compare quotes and red flags to avoid.
+
+10 December 2026 · 5 min read](https://welsolved.com/blog/how-to-choose-a-software-development-company)
+- [
+
+#### How to write a software requirements document, with a simple template
+
+How to write a software requirements document that developers can actually build from: what to include, how to word requirements, and a simple template.
+
+10 December 2026 · 5 min read](https://welsolved.com/blog/software-requirements-document-guide)
+- [
+
+#### What is SaaS? A plain-language guide for business owners
+
+What SaaS (software as a service) means, how it differs from PaaS and IaaS, how it is priced, and what building your own SaaS product involves.
+
+10 December 2026 · 4 min read](https://welsolved.com/blog/what-is-saas-guide-for-business-owners)
+- [
+
+#### What is an API, and why does your business need one?
+
+What an API is in plain language, how businesses use APIs to connect software, what to check before relying on one and how to keep it secure.
+
+10 December 2026 · 4 min read](https://welsolved.com/blog/what-is-an-api-guide)
+
+### MVP and startups
+
+Testing ideas and building a first version without wasting money. Related service: [MVP development for startups](https://welsolved.com/services/mvp-development).
+
+- [
+
 #### How to scope an MVP: what to build first and what to leave out
 
 A practical guide to scoping an MVP for your startup: pick one problem, cut features ruthlessly, and launch something real users can test.
 
 10 December 2026 · 4 min read](https://welsolved.com/blog/how-to-scope-an-mvp)
+- [
+
+#### How to validate a startup idea before you spend money building it
+
+Test whether people want your product before you build it: talk to the right people, run cheap experiments and decide what evidence counts as proof.
+
+10 December 2026 · 4 min read](https://welsolved.com/blog/how-to-validate-a-startup-idea)
+- [
+
+#### MVP vs prototype vs proof of concept: what is the difference?
+
+MVP, prototype and proof of concept are often confused. A clear comparison of what each is for, who it is for, and which one your project needs first.
+
+10 December 2026 · 4 min read](https://welsolved.com/blog/mvp-vs-prototype-vs-proof-of-concept)
+- [
+
+#### 10 features to leave out of your first MVP (and the few you cannot skip)
+
+Which features can wait when you build your first MVP, why they can wait, and which unglamorous parts, such as security and backups, you should not skip.
+
+10 December 2026 · 4 min read](https://welsolved.com/blog/mvp-features-to-leave-out)
+
+### Mobile apps
+
+Platforms, frameworks and launching an app. Related service: [Mobile app development](https://welsolved.com/services/mobile-app-development).
+
+- [
+
+#### Flutter vs React Native vs native: which should you build your app with?
+
+Comparing Flutter, React Native and native iOS/Android development: what each is good at, where each struggles, and how to choose for your app.
+
+10 December 2026 · 4 min read](https://welsolved.com/blog/flutter-vs-react-native-vs-native)
+- [
+
+#### Android vs iOS: which app should your startup build first?
+
+Android or iOS first? The questions that decide it, how the platforms differ for builders, and when a cross-platform or web app suits you better.
+
+10 December 2026 · 4 min read](https://welsolved.com/blog/android-vs-ios-which-to-build-first)
+- [
+
+#### A mobile app launch checklist: what to do before, during and after release
+
+A practical mobile app launch checklist: accounts, store listing, testing, privacy, backend readiness, store review and the first weeks after release.
+
+10 December 2026 · 4 min read](https://welsolved.com/blog/mobile-app-launch-checklist)
+
+### AI and automation
+
+Where automation helps, how AI applications work and the rules to follow. Related service: [AI and business automation](https://welsolved.com/services/ai-automation).
+
 - [
 
 #### Business process automation: where small teams should start
@@ -1740,6 +1833,32 @@ What WhatsApp automation can do for a business, how the official Business Platfo
 10 December 2026 · 4 min read](https://welsolved.com/blog/whatsapp-automation-for-business)
 - [
 
+#### How does an AI-powered application work? A plain-language look under the hood
+
+What is inside an AI-powered business application: the model, your data, search, actions and safeguards, explained simply, with the limits to plan for.
+
+10 December 2026 · 4 min read](https://welsolved.com/blog/how-ai-powered-applications-work)
+- [
+
+#### AI chatbot vs AI agent: what is the difference, and which does your business need?
+
+Rule-based chatbot, AI chatbot or AI agent? What each can do, where each fits in a business, and the safeguards an agent needs before it acts for you.
+
+10 December 2026 · 4 min read](https://welsolved.com/blog/ai-chatbot-vs-ai-agent)
+- [
+
+#### How to automate customer enquiries and follow-ups without losing the personal touch
+
+A step-by-step way to automate customer enquiries and follow-ups: capture, acknowledge, route, reply, follow up and record, with a person in charge.
+
+10 December 2026 · 4 min read](https://welsolved.com/blog/automate-customer-enquiries-and-follow-ups)
+
+### UI/UX design
+
+Design deliverables, usability and product screens. Related service: [UI/UX design](https://welsolved.com/services/ui-ux-design).
+
+- [
+
 #### Why design comes before development: what a UI/UX stage delivers
 
 What a UI/UX design stage produces (research, flows, wireframes, prototypes) and how it prevents expensive rework once development starts.
@@ -1747,11 +1866,58 @@ What a UI/UX design stage produces (research, flows, wireframes, prototypes) and
 10 December 2026 · 3 min read](https://welsolved.com/blog/why-design-before-development)
 - [
 
+#### Wireframe vs prototype vs UI design: what each one is for
+
+Wireframes, prototypes, mockups and UI designs explained: what each is for, who should review it, and how they fit together in a design process.
+
+10 December 2026 · 3 min read](https://welsolved.com/blog/wireframe-vs-prototype-vs-ui-design)
+- [
+
+#### 12 UX mistakes that make people give up on your app or website, and how to fix them
+
+Twelve common UX mistakes, from unclear first screens to hidden errors, with simple fixes and the usability heuristics and accessibility guidance behind them.
+
+10 December 2026 · 4 min read](https://welsolved.com/blog/ux-mistakes-that-make-people-give-up)
+- [
+
+#### How to design a SaaS dashboard that people actually understand
+
+Principles for designing a SaaS dashboard: start with user questions, put key numbers first, pick the right chart and design empty, loading and error states.
+
+10 December 2026 · 4 min read](https://welsolved.com/blog/saas-dashboard-design-principles)
+
+### Cloud and maintenance
+
+Hosting, releasing and keeping software healthy after launch. Related service: [Software maintenance and cloud support](https://welsolved.com/services/cloud-support).
+
+- [
+
 #### What software maintenance and cloud support actually include
 
 After launch, software still needs care. Here is what maintenance and cloud support cover: fixes, updates, monitoring, backups and small improvements.
 
 10 December 2026 · 3 min read](https://welsolved.com/blog/what-software-maintenance-includes)
+- [
+
+#### Cloud hosting vs VPS vs serverless: which should a startup choose?
+
+Managed platforms, cloud servers, VPS and serverless compared: how much you control, how much you manage and how each scales, plus questions to help you pick.
+
+10 December 2026 · 4 min read](https://welsolved.com/blog/cloud-hosting-vs-vps-vs-serverless)
+- [
+
+#### An application deployment checklist: 10 things to check before you go live
+
+A practical checklist for deploying an app to production: configuration, security, data, monitoring, rollback and the first hours after release.
+
+10 December 2026 · 4 min read](https://welsolved.com/blog/application-deployment-checklist)
+- [
+
+#### What to do when your production application goes down
+
+A calm plan for an outage: confirm it, tell people, undo the last change, restore service, protect your data and learn afterwards, plus common first checks.
+
+10 December 2026 · 4 min read](https://welsolved.com/blog/what-to-do-when-production-goes-down)
 
 ### Tell us what you want to build.
 
@@ -1759,6 +1925,600 @@ Send a few lines about your idea. We reply within 24 hours.
 
 [Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved!%20I%27d%20like%20to%20talk%20about%20a%20project.)
+
+---
+
+# AI Chatbot vs AI Agent: What Is the Difference?
+
+Source: https://welsolved.com/blog/ai-chatbot-vs-ai-agent
+
+Blog
+
+## AI chatbot vs AI agent: what is the difference, and which does your business need?
+
+Three terms that are often mixed up, how they differ, and when each makes sense.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### What is the difference between a chatbot and an AI agent?
+
+**A chatbot talks: it answers questions in a conversation. An AI agent acts: it works towards a goal by choosing steps and using tools, such as looking up an order or creating a booking.** An agent can include a chatbot, but it can also do work without any conversation at all.
+
+These words are used loosely. Vendors apply them differently, so judge a product by what it can do and what it is allowed to do, not by its label.
+
+### What are the three types?
+
+#### 1. Rule-based chatbot
+
+Follows a script: buttons, menus and fixed paths. It is predictable and cheap to run, and it cannot handle what it was not built for.
+
+#### 2. AI chatbot
+
+Uses a language model to understand free-form questions and reply in natural language, often using your own documents for answers. It can handle varied wording, and it can be wrong if it is not grounded in good information.
+
+#### 3. AI agent
+
+Uses a language model to decide what to do next and can call tools, such as search, a calendar, a CRM or a payment system, to carry out a task. It can take several steps on its own, which is useful and also where the risk lies.
+
+### How do they compare?
+
+*A general comparison.*
+
+| Aspect | Rule-based chatbot | AI chatbot | AI agent |
+| --- | --- | --- | --- |
+| Main job | Guide people through fixed options | Answer questions in natural language | Complete tasks across systems |
+| Handles unexpected input | Poorly | Well, within what it knows | Well, and can try different steps |
+| Takes actions | Only those built in | Usually none, or very few | Yes, through connected tools |
+| Predictability | High | Medium | Lower, so it needs limits |
+| Main risk | Frustrating dead ends | Confident wrong answers | Wrong actions with real effects |
+
+### Which one should you use?
+
+- **Use a rule-based bot** for a small number of predictable requests, such as opening hours or booking a slot from a fixed list.
+- **Use an AI chatbot** when people ask many different questions that your documents can answer, such as product details or policies.
+- **Use an agent** when a task has several steps across systems, such as qualifying an enquiry, checking stock, creating a quote and scheduling a follow-up, and the steps can be safely limited.
+- **Use a person** for anything sensitive, unusual or high-stakes, with the software preparing the ground.
+
+Start with the simplest thing that solves the problem. You can add capability later, once the first version has proved itself.
+
+### What safeguards should an agent have?
+
+- **Narrow permissions.** Give it access only to the systems and data the task needs.
+- **Approval for important actions.** A person confirms anything that spends money, sends something to a customer or changes records.
+- **Clear limits.** Fixed rules about what it may never do, regardless of what it is asked.
+- **Logs.** A record of every step and decision, so that you can review and correct it.
+- **An easy way to stop it,** and an easy hand-off to a person.
+- **Testing on real examples** before it runs on its own, and regular checks afterwards.
+
+On messaging platforms, the platform's own rules apply too. See our guide to [WhatsApp automation for business](https://welsolved.com/blog/whatsapp-automation-for-business).
+
+### How does Welsolved approach this?
+
+We keep people in charge of the decisions that matter, and we build automations in small steps you can watch working. Logs show what the automation did. Messaging platforms have their own rules on opt-in and message templates, and we design within them. See our [AI and business automation](https://welsolved.com/services/ai-automation) page.
+
+### Frequently asked questions
+
+**Is an AI agent just a smarter chatbot?**
+
+Not exactly. A chatbot's job is conversation. An agent's job is getting a task done, which may involve conversation but also involves choosing steps and using tools. The difference is the ability to act.
+
+**Are AI agents safe for business use?**
+
+They can be, with safeguards: narrow permissions, approval for important actions, logs and the ability to stop them. Without those, the risk is higher, so start with small, low-risk tasks.
+
+**Do I need an agent to automate my business?**
+
+Often not. Many valuable automations are plain rules, such as sending reminders or copying data between tools. Use AI where a task needs language understanding or judgement.
+
+**Can a chatbot become an agent later?**
+
+Yes, if it is designed with that in mind. A chatbot that already reads your documents can later be given limited, carefully reviewed actions.
+
+### Keep reading
+
+- [How does an AI-powered application work? A plain-language look under the hoodThe parts of an AI application, what each one does, and where things can go wrong.](https://welsolved.com/blog/how-ai-powered-applications-work)
+- [Business process automation: where small teams should startHow to pick the first task to automate, and when AI helps and when it does not.](https://welsolved.com/blog/business-process-automation-where-to-start)
+- [WhatsApp automation for business: what is possible and what to check firstWhat automation can do on WhatsApp, and the rules to check before you build it.](https://welsolved.com/blog/whatsapp-automation-for-business)
+- [AI and business automationBusywork that runs itself, with people kept in charge of the decisions that matter.](https://welsolved.com/services/ai-automation)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20AI%20and%20automation.)
+
+---
+
+# Android vs iOS: Which App Should You Build First?
+
+Source: https://welsolved.com/blog/android-vs-ios-which-to-build-first
+
+Blog
+
+## Android vs iOS: which app should your startup build first?
+
+The questions that decide which platform to start with, and when to skip the choice.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### Should you build the Android app or the iOS app first?
+
+**Build first for the platform your first users actually use.** There is no universally right answer. Check what devices your target customers have, then weigh your launch speed, budget and the features you need. If you need both from the start, a cross-platform approach can cover both from one codebase.
+
+Be wary of general claims about which platform is better for startups. Audiences differ by country, age, industry and price point, so your own audience matters more than averages.
+
+### Which questions decide it?
+
+1. **What do your first users carry?** Ask them. Look at your website's analytics for the devices people use, and ask in interviews.
+2. **Where are you launching?** The mix of devices varies between countries and communities, so use local evidence.
+3. **Who pays?** If you plan paid features or subscriptions, find out what your audience is already willing to pay for on each platform.
+4. **What does the app need from the phone?** Notifications, camera, location and Bluetooth are available on both, but some features behave differently.
+5. **How fast do you need to launch?** One platform is quicker than two native apps.
+6. **Do you need the app at all yet?** A responsive web app may be enough for a first test.
+
+### How do the platforms differ for you as a builder?
+
+*A general comparison of things founders usually notice.*
+
+| Topic | iOS | Android |
+| --- | --- | --- |
+| Devices | Apple devices only | Many manufacturers, with many screen sizes and versions to test on |
+| Where you publish | The App Store, through the Apple Developer Program | Google Play, through Google Play Console |
+| Review | Apple states that every app on the App Store is reviewed | Apps must follow Google Play's developer policies |
+| Design guidance | Apple publishes Human Interface Guidelines | Android has its own design guidance and conventions |
+| Languages for native apps | Swift | Kotlin |
+
+For the official rules, read Apple's [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) and Google's [Developer Policy Center](https://play.google/developer-content-policy/). Apple's [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) cover design on its platforms, and [Google Play Console](https://developer.android.com/distribute/console) is where Android apps are published.
+
+### What are your options if you cannot decide?
+
+- **Start with one platform, native.** Best when your first users are clearly on one platform and you want the closest fit with it.
+- **Use a cross-platform framework.** Flutter and React Native let you build for both from one shared codebase. See [Flutter vs React Native vs native](https://welsolved.com/blog/flutter-vs-react-native-vs-native).
+- **Start with a responsive web app.** It works on both and needs no store approval. It may serve you better and cost less if people use the product only now and then.
+
+Whichever you pick, design the backend so it can serve more than one front end. Switching or adding a platform later is much easier when the backend is separate.
+
+### How does Welsolved approach this?
+
+We help you choose the right approach for your needs, building natively or cross-platform depending on what the app requires. When it is cross-platform, we use Flutter or React Native, and sometimes a web app serves you better and costs less. We prepare and submit the app using developer accounts registered in your name, so that you own the listing. Read more on our [mobile app development](https://welsolved.com/services/mobile-app-development) page.
+
+### Frequently asked questions
+
+**Is it more expensive to build for iOS or Android?**
+
+It depends on the app and the team, so there is no general rule. Android's range of devices can mean more testing, while iOS can mean following Apple's review rules closely. Building two native apps costs more than building one, and a cross-platform approach can reduce the duplicated work.
+
+**Can I launch on both platforms at once?**
+
+Yes, especially with a cross-platform framework. Launching on both takes more testing and store preparation, so many startups launch on one first and add the other once the product is proven.
+
+**Do I need a developer account to publish?**
+
+Yes. Apps are published through each platform's program, and we recommend that the accounts are registered in your name so you own the listing.
+
+**Which is easier to get approved?**
+
+Neither is guaranteed. Both platforms publish rules, and the stores make the final decision on every app. Read the guidelines early and design to them.
+
+### Keep reading
+
+- [Flutter vs React Native vs native: which should you build your app with?What each approach is good at, where each struggles, and how to choose for your app.](https://welsolved.com/blog/flutter-vs-react-native-vs-native)
+- [A mobile app launch checklist: what to do before, during and after releaseA step-by-step checklist to take an app from finished build to published, and keep it healthy afterwards.](https://welsolved.com/blog/mobile-app-launch-checklist)
+- [How to scope an MVP: what to build first and what to leave outA practical way to decide what goes into the first version of your product.](https://welsolved.com/blog/how-to-scope-an-mvp)
+- [Mobile app developmentApps your customers and team will actually use, planned clearly and built by the people you talk to.](https://welsolved.com/services/mobile-app-development)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20a%20mobile%20app.)
+
+---
+
+# Application Deployment Checklist: Before You Go Live
+
+Source: https://welsolved.com/blog/application-deployment-checklist
+
+Blog
+
+## An application deployment checklist: 10 things to check before you go live
+
+What to check before, during and right after you release to real users.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### What should you check before deploying an application?
+
+**Before you deploy, confirm that tests pass, configuration and secrets are kept out of the code, the database changes have been rehearsed, backups work, monitoring and alerts are on, and you have a way to roll back.** After release, watch closely for the first hours.
+
+Use the checklist below as a starting point and adapt it to your system. A short checklist that your team actually follows beats a long one that is ignored.
+
+### What should be ready in the code and the environment?
+
+- ☐ **Tests pass** on the exact version you will release.
+- ☐ **Separate environments** for development, testing and production, so that tests never touch real data.
+- ☐ **Configuration is outside the code,** in environment settings you can change without rebuilding.
+- ☐ **Packaging is repeatable.** The same build runs in each environment, for example by using containers such as Docker.
+- ☐ **A rollback plan.** You know how to return to the previous version quickly, and have tried it.
+- ☐ **Third-party services** are configured for production: keys, limits, webhooks and sender domains.
+
+### What security checks matter most?
+
+- ☐ **HTTPS everywhere,** with certificates that renew automatically.
+- ☐ **Secrets are stored securely,** never in the repository or in front-end code.
+- ☐ **Access is limited.** Each person and service has only the permissions it needs, and former team members no longer have access.
+- ☐ **Dependencies are up to date,** and known vulnerabilities are reviewed.
+- ☐ **Sign-in is protected,** with sensible password handling, limits on repeated attempts and extra verification where appropriate.
+- ☐ **Known risks are reviewed.** The [OWASP Top 10](https://owasp.org/www-project-top-ten/) is a standard awareness document for web application security and a good checklist source.
+
+### How do you protect your data?
+
+- ☐ **Backups are running,** automatically and stored separately from the system they protect.
+- ☐ **A restore has been tested.** A backup you have never restored is only a hope.
+- ☐ **Database changes are rehearsed** on a copy of realistic data before they run in production.
+- ☐ **Personal data is handled on purpose:** you know what you store, who can see it and how long you keep it.
+
+### What monitoring do you need on day one?
+
+- ☐ **Uptime checks** that tell you when the product stops responding.
+- ☐ **Error tracking** that records failures with enough detail to fix them.
+- ☐ **Logs** you can search, with sensitive data kept out of them.
+- ☐ **Alerts** that reach a real person, with a clear owner and a backup.
+- ☐ **Basic resource watching:** storage, memory, processing and database connections.
+- ☐ **Cost alerts,** so that a runaway process does not become a surprise bill.
+
+### How should the release itself go?
+
+1. **Choose a calm time.** Avoid peak hours and the end of the working day, and make sure the right people are available.
+2. **Tell people.** Let your team and, if needed, your customers know about the release and any brief interruption.
+3. **Release in a controlled way.** If you can, release to a small share of users first.
+4. **Run quick checks.** Sign in, perform the main task, and confirm that payments and messages work.
+5. **Watch for a while.** Keep an eye on errors and performance for the first hours, and be ready to roll back.
+6. **Review.** Note what went well and what to improve next time.
+
+### How does Welsolved support deployment?
+
+We use Docker for consistent deployments, host and monitor products on AWS, Google Cloud and Vercel, and plan backups and recovery. If a product was built by someone else, we begin with a review of the code and hosting, then tell you honestly what shape it is in. Read more on our [software maintenance and cloud support](https://welsolved.com/services/cloud-support) page.
+
+### Frequently asked questions
+
+**How often should I deploy?**
+
+As often as you can do so safely. Small, frequent releases are usually easier to test and to undo than rare, large ones, provided you have tests and monitoring in place.
+
+**What is a rollback?**
+
+Returning the system to the previous working version when a release causes problems. It works best when you have practised it and your database changes can also be undone or handled safely.
+
+**Do I need a staging environment?**
+
+Strongly recommended. A copy of production, with test data, where you can try a release before real users see it, catches many problems cheaply.
+
+**Who should be on call after a release?**
+
+Someone who can both see an alert and act on it, with a named backup. Decide this before you release, not during an incident.
+
+### Keep reading
+
+- [Cloud hosting vs VPS vs serverless: which should a startup choose?The main ways to run an application, and how to choose without over-engineering.](https://welsolved.com/blog/cloud-hosting-vs-vps-vs-serverless)
+- [What to do when your production application goes downA plan to follow when everything is on fire, written for the people who must decide quickly.](https://welsolved.com/blog/what-to-do-when-production-goes-down)
+- [A mobile app launch checklist: what to do before, during and after releaseA step-by-step checklist to take an app from finished build to published, and keep it healthy afterwards.](https://welsolved.com/blog/mobile-app-launch-checklist)
+- [Software maintenance and cloud supportLooked after long after launch day.](https://welsolved.com/services/cloud-support)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20software%20support.)
+
+---
+
+# How to Automate Customer Enquiries and Follow-Ups
+
+Source: https://welsolved.com/blog/automate-customer-enquiries-and-follow-ups
+
+Blog
+
+## How to automate customer enquiries and follow-ups without losing the personal touch
+
+A practical workflow for handling enquiries faster, with the human parts kept human.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### How can you automate customer enquiries and follow-ups?
+
+**Capture every enquiry in one place, acknowledge it straight away, route it to the right person, let software draft or send routine replies, and schedule reminders so that no enquiry goes quiet.** Keep a person responsible for anything that needs judgement, a promise or a price.
+
+The goal is that nobody is left waiting and nobody on your team spends the day copying and pasting.
+
+### What does the workflow look like?
+
+1. **Capture.** Enquiries arrive from your website form, email, WhatsApp, calls and social messages. Bring them into one list, with the source recorded.
+2. **Acknowledge.** Send an immediate confirmation that says what happens next and when they will hear back.
+3. **Sort and route.** Decide the type of enquiry, such as sales, support or other, and assign it to a person or a team. Simple rules can do this, and an AI step can help with free-text messages.
+4. **Reply.** Answer common questions with prepared replies. For others, software can draft a reply for a person to review and send.
+5. **Follow up.** Schedule reminders for you and, where appropriate, for the customer.
+6. **Record.** Save the conversation and outcome in your CRM or spreadsheet so that the history is never lost.
+
+### What should be automatic, and what should stay human?
+
+*A starting point. Adjust it to your business.*
+
+| Task | Suggested approach |
+| --- | --- |
+| Confirming receipt | Automatic |
+| Answering opening hours, location, how to book | Automatic, from approved text |
+| Sorting by topic and urgency | Automatic, with a person able to correct it |
+| Drafting a reply to a unique question | Software drafts, a person approves |
+| Quoting, negotiating, handling complaints | A person |
+| Reminders to your own team | Automatic |
+
+### How do you write good follow-up rules?
+
+- **Be specific.** For example: "if a quote has had no reply after a set number of days, remind the owner to check in".
+- **Stop when they reply.** Make sure a reminder does not go out to someone who has just answered.
+- **Keep it relevant.** Say what the follow-up is about, and offer an easy way to say "not now".
+- **Limit the number.** A few useful reminders are better than a stream of messages.
+- **Respect permission.** Only message people through channels they have agreed to, and honour opt-outs.
+
+### How do you know it is working?
+
+Measure your own numbers before and after, using what you already record:
+
+- how long it takes to send the first reply
+- how many enquiries get no reply at all
+- how much time your team spends on copying and sorting
+- how many enquiries turn into the next step you care about
+
+Use these to decide what to improve next, not to compare with other businesses.
+
+### What rules apply on messaging channels?
+
+Messaging platforms have their own rules on opt-in, templates and how a person can take over. WhatsApp's are set out in Meta's policy, and we summarise the main points in our guide to [WhatsApp automation for business](https://welsolved.com/blog/whatsapp-automation-for-business). Email and SMS also have their own rules in each country, so check the ones that apply to you.
+
+### How does Welsolved help?
+
+We start with one workflow that costs you time, map it, decide where automation helps and where a person should stay involved, and build it in small steps you can watch working. We design within messaging platforms' rules on opt-in and templates. See our [AI and business automation](https://welsolved.com/services/ai-automation) page, or [send us a brief](https://welsolved.com/contact#contact) describing the workflow.
+
+### Frequently asked questions
+
+**Will automated replies feel impersonal?**
+
+They can if they are generic. Keep them short, specific and honest about what happens next, and make it easy to reach a person. Often a quick acknowledgement feels better than silence.
+
+**Do I need a CRM to start?**
+
+No. A shared spreadsheet can be enough at first. A CRM becomes useful when more people, more enquiries or longer sales cycles make a spreadsheet hard to keep accurate.
+
+**Can AI write the replies?**
+
+It can draft them, especially for varied questions. For anything involving prices, promises or sensitive matters, have a person check before it is sent.
+
+**How quickly can this be set up?**
+
+A focused workflow can be built in small steps, so you see it working early. The timeline depends on the channels and systems involved and is agreed before we start.
+
+### Keep reading
+
+- [Business process automation: where small teams should startHow to pick the first task to automate, and when AI helps and when it does not.](https://welsolved.com/blog/business-process-automation-where-to-start)
+- [WhatsApp automation for business: what is possible and what to check firstWhat automation can do on WhatsApp, and the rules to check before you build it.](https://welsolved.com/blog/whatsapp-automation-for-business)
+- [AI chatbot vs AI agent: what is the difference, and which does your business need?Three terms that are often mixed up, how they differ, and when each makes sense.](https://welsolved.com/blog/ai-chatbot-vs-ai-agent)
+- [AI and business automationBusywork that runs itself, with people kept in charge of the decisions that matter.](https://welsolved.com/services/ai-automation)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20AI%20and%20automation.)
+
+---
+
+# Business Process Automation: Where to Start
+
+Source: https://welsolved.com/blog/business-process-automation-where-to-start
+
+Blog
+
+## Business process automation: where small teams should start
+
+How to pick the first task to automate, and when AI helps and when it does not.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### Where should a small team start with automation?
+
+**Start with a task that is frequent, follows clear rules and is annoying to do by hand, such as copying data between tools, sending reminders or routing requests.** Automate that one first, check the result, then move to the next. Use AI only where a task needs language or judgement, not where simple rules would do.
+
+Starting small keeps the risk low and shows quickly whether automation is paying off.
+
+### What makes a good first task to automate?
+
+Check a task against four points. The more it ticks, the better the candidate.
+
+1. **It happens often.** A task done many times a week saves far more than one done once a month.
+2. **It follows a pattern.** If you can describe the steps and the rules clearly, a computer can follow them.
+3. **It is error-prone or slow by hand.** Re-typing data and chasing reminders are classic examples.
+4. **Nobody enjoys it.** Work people dread is work they will be glad to hand over.
+
+### When do plain rules do the job, and when does AI help?
+
+Business process automation uses software to carry out repetitive tasks without someone doing every step by hand. AI adds language models that can read, classify, summarise and draft text, so it can also handle work that fixed rules cannot.
+
+*A starting point for deciding. Real workflows often combine all three.*
+
+| Type of task | Example | Best approach |
+| --- | --- | --- |
+| Clear and rule-based | Send a reminder the day before an appointment | Plain automation with rules |
+| Needs language understanding | Sort free-text enquiries by topic | An AI step, with checks |
+| A mistake would matter | Replying about a refund or a medical question | A person reviews before it goes out |
+
+### Which workflows do small teams commonly automate?
+
+- **Enquiry handling:** capture a new enquiry, draft a reply for approval and book a follow-up.
+- **Reminders and confirmations:** appointments, payments due, deliveries.
+- **Data entry between tools:** make sure information is typed once and flows to the other systems.
+- **Reports:** gather figures automatically instead of building a spreadsheet by hand each week.
+- **Document handling:** read emails, PDFs and forms and turn them into structured records.
+- **Support triage:** sort and route incoming questions to the right person.
+- **Onboarding:** send the right information to a new customer or team member at the right time.
+
+### How do you prepare before automating?
+
+1. **Write down the steps** as they happen today, in order.
+2. **Mark the decisions.** Where does someone choose between options, and on what basis?
+3. **List the exceptions.** What goes wrong, and what happens then?
+4. **Count the volume.** How often does it happen, and how long does each one take?
+
+This map shows you what is really repetitive and where a person should stay involved.
+
+### Where should people stay in charge?
+
+The aim is not to replace your team. It is to take repetitive work off their plate so they can spend their time on the parts that need judgement and care. A few habits keep it safe:
+
+- Have a person review anything where a mistake would matter, such as money, health or a customer relationship.
+- Keep a log, so you can see what the automation did and why.
+- Make it easy to override or stop an automation.
+- Check the first results against real examples before trusting it at scale.
+
+To judge whether it worked, compare the time or errors before and after, using your own measurements.
+
+### How does Welsolved approach automation?
+
+We start with one workflow that costs you time, map it, decide where automation helps and where a person should stay involved, and then build it in small steps you can watch working on your real examples. See our [AI and business automation](https://welsolved.com/services/ai-automation) page for the kinds of projects we build.
+
+### Frequently asked questions
+
+**Do I need AI to automate a process?**
+
+No. Many valuable automations use plain rules, such as sending reminders or moving data between tools. AI helps when a task involves understanding or writing text, and it should be added where it earns its place.
+
+**Will automation replace my staff?**
+
+The aim is to take repetitive work off their plate so they can focus on the parts that need judgement and care. How a business uses the time it saves is its own decision.
+
+**What if the automation makes a mistake?**
+
+Plan for it. Keep a person in the loop where mistakes would matter, keep a log of what happened, and test on real examples before relying on it. Start small so any problem stays small.
+
+### Keep reading
+
+- [WhatsApp automation for business: what is possible and what to check firstWhat automation can do on WhatsApp, and the rules to check before you build it.](https://welsolved.com/blog/whatsapp-automation-for-business)
+- [How to automate customer enquiries and follow-ups without losing the personal touchA practical workflow for handling enquiries faster, with the human parts kept human.](https://welsolved.com/blog/automate-customer-enquiries-and-follow-ups)
+- [AI chatbot vs AI agent: what is the difference, and which does your business need?Three terms that are often mixed up, how they differ, and when each makes sense.](https://welsolved.com/blog/ai-chatbot-vs-ai-agent)
+- [How does an AI-powered application work? A plain-language look under the hoodThe parts of an AI application, what each one does, and where things can go wrong.](https://welsolved.com/blog/how-ai-powered-applications-work)
+- [AI and business automationBusywork that runs itself, with people kept in charge of the decisions that matter.](https://welsolved.com/services/ai-automation)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20AI%20and%20automation.)
+
+---
+
+# Cloud Hosting vs VPS vs Serverless for Startups
+
+Source: https://welsolved.com/blog/cloud-hosting-vs-vps-vs-serverless
+
+Blog
+
+## Cloud hosting vs VPS vs serverless: which should a startup choose?
+
+The main ways to run an application, and how to choose without over-engineering.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### Which hosting option should a startup choose?
+
+**Most early products do best on a managed platform or a small cloud setup that takes care of servers for them, because that leaves more time for the product.** Choose a VPS when you want a simple, predictable server and can look after it. Choose serverless when work arrives in bursts or you want to pay mainly for use. Avoid complexity you do not need yet.
+
+There is no single best option. The right one depends on your traffic, your team's skills and how much control you need.
+
+### What are the options?
+
+#### Managed platforms
+
+Services where you give them your code and they handle servers, security patches and much of the scaling. Vercel is one example. They are quick to start and need little operations work, with less control over the underlying setup.
+
+#### Cloud servers and containers
+
+Virtual machines and container services from large providers such as AWS or Google Cloud. You choose what runs and how, and the provider supplies the infrastructure and many managed services such as databases. Docker is often used to package the application so that it runs the same way everywhere. You get flexibility, and you take on more design and upkeep.
+
+#### VPS (virtual private server)
+
+A virtual server that you rent and control. It is simple and predictable, and you are responsible for setting it up, updating it, securing it and recovering it.
+
+#### Serverless
+
+You deploy small pieces of code or containers that run when needed, and the provider manages the servers. It can scale up and down automatically and is often billed by use. It suits event-driven or spiky workloads, and it needs different design habits and careful cost monitoring.
+
+### How do they compare?
+
+*A general comparison. Details differ between providers.*
+
+| Aspect | Managed platform | Cloud servers and containers | VPS | Serverless |
+| --- | --- | --- | --- | --- |
+| Control | Lower | High | High | Medium |
+| Operations effort | Low | Medium to high | You do it all | Low to medium |
+| Scaling | Mostly automatic | Configurable | Manual, within the server's limits | Automatic |
+| Cost pattern | Plans or usage | Usage, can grow with complexity | Fixed per server | Usage, can spike with traffic |
+| Suits | Websites, web apps, early products | Products that need custom setup or many services | Simple, steady workloads and small teams comfortable with servers | Bursty, event-driven work |
+
+### Which questions decide it?
+
+1. **Who will look after it?** If nobody on your team enjoys server work, favour managed options.
+2. **How predictable is the traffic?** Steady traffic suits fixed-cost servers. Spiky traffic suits automatic scaling.
+3. **What does it need?** A database, background jobs, file storage and special software may favour a cloud provider's wider toolkit.
+4. **How sensitive is the data?** Check where data is stored and what security and compliance features you need.
+5. **What is the cost at your expected size?** Estimate it, and set budget alerts, whichever option you choose.
+6. **How easily could you move?** Prefer standard tools and packaging, such as containers, to avoid being locked in.
+
+### Can you change later?
+
+Yes, with effort. Keeping the application packaged in a standard way, using widely supported databases and keeping configuration out of the code all make moving easier. Many products start on a managed platform and move parts of the system to a cloud provider as needs grow.
+
+Whichever you choose, the hosting account should be in your name. See [our deployment checklist](https://welsolved.com/blog/application-deployment-checklist) and [what maintenance includes](https://welsolved.com/blog/what-software-maintenance-includes).
+
+### What does Welsolved work with?
+
+We host and support products on AWS, Google Cloud and Vercel, using Docker for consistent deployments, with Node.js and Python backends and PostgreSQL and Redis. You pay the provider directly, through hosting accounts in your name, and our support fees are separate from the provider's charges. Read more on our [software maintenance and cloud support](https://welsolved.com/services/cloud-support) page.
+
+### Frequently asked questions
+
+**Which hosting option is cheapest?**
+
+It depends on your traffic and what you run. A small steady workload can be inexpensive on a simple server, while spiky workloads can suit usage-based billing. Estimate costs at your real expected size, and set alerts.
+
+**Do I need Kubernetes?**
+
+Probably not at the start. It is powerful and also adds complexity. Many early products run well on simpler setups, and you can adopt it later if you grow into the need.
+
+**Is serverless always better because it scales automatically?**
+
+No. It suits certain kinds of work. For steady workloads or code that needs long-running processes, other options can be simpler or cheaper.
+
+**Where should my hosting account be registered?**
+
+In your own name, so that you control access, billing and data. Ask any provider you work with to use your accounts.
+
+### Keep reading
+
+- [An application deployment checklist: 10 things to check before you go liveWhat to check before, during and right after you release to real users.](https://welsolved.com/blog/application-deployment-checklist)
+- [What software maintenance and cloud support actually includeWhat happens after launch, and what you should expect from ongoing support.](https://welsolved.com/blog/what-software-maintenance-includes)
+- [What to do when your production application goes downA plan to follow when everything is on fire, written for the people who must decide quickly.](https://welsolved.com/blog/what-to-do-when-production-goes-down)
+- [Software maintenance and cloud supportLooked after long after launch day.](https://welsolved.com/services/cloud-support)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20software%20support.)
 
 ---
 
@@ -1868,8 +2628,9 @@ It depends on the scope. Our guide to [what decides the cost and timeline of a s
 ### Keep reading
 
 - [What decides the cost and timeline of a software projectThe factors that matter most, and how to get an estimate you can trust.](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
+- [How to choose a software development company: what to check before you signA practical checklist for comparing software teams, and the questions that reveal the most.](https://welsolved.com/blog/how-to-choose-a-software-development-company)
+- [What is SaaS? A plain-language guide for business ownersWhat SaaS means, how it compares with other cloud models, and what it takes to build one.](https://welsolved.com/blog/what-is-saas-guide-for-business-owners)
 - [How to scope an MVP: what to build first and what to leave outA practical way to decide what goes into the first version of your product.](https://welsolved.com/blog/how-to-scope-an-mvp)
-- [Why design comes before development: what a UI/UX stage deliversWhat a design stage produces, and how it saves rework once building starts.](https://welsolved.com/blog/why-design-before-development)
 - [Custom software developmentSoftware designed around the way your business works, built by the small team you talk to.](https://welsolved.com/services/custom-software-development)
 
 ### Tell us what you want to build.
@@ -1967,9 +2728,10 @@ Not always. A mobile app makes sense when people use something often, on the mov
 
 ### Keep reading
 
+- [Android vs iOS: which app should your startup build first?The questions that decide which platform to start with, and when to skip the choice.](https://welsolved.com/blog/android-vs-ios-which-to-build-first)
+- [A mobile app launch checklist: what to do before, during and after releaseA step-by-step checklist to take an app from finished build to published, and keep it healthy afterwards.](https://welsolved.com/blog/mobile-app-launch-checklist)
 - [What decides the cost and timeline of a software projectThe factors that matter most, and how to get an estimate you can trust.](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
 - [How to scope an MVP: what to build first and what to leave outA practical way to decide what goes into the first version of your product.](https://welsolved.com/blog/how-to-scope-an-mvp)
-- [Why design comes before development: what a UI/UX stage deliversWhat a design stage produces, and how it saves rework once building starts.](https://welsolved.com/blog/why-design-before-development)
 - [Mobile app developmentApps your customers and team will actually use, planned clearly and built by the people you talk to.](https://welsolved.com/services/mobile-app-development)
 
 ### Tell us what you want to build.
@@ -1978,6 +2740,827 @@ Send a few lines about your idea. We reply within 24 hours.
 
 [Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20a%20mobile%20app.)
+
+---
+
+# How Do AI-Powered Applications Work?
+
+Source: https://welsolved.com/blog/how-ai-powered-applications-work
+
+Blog
+
+## How does an AI-powered application work? A plain-language look under the hood
+
+The parts of an AI application, what each one does, and where things can go wrong.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### How does an AI-powered application work?
+
+**Most business AI applications combine an ordinary application with a language model reached through an API, your own data, and rules about what the system may do.** The model reads and writes language. The application around it supplies the right information, carries out approved actions and keeps a record.
+
+The AI is one part of a larger system, and the quality of the whole depends on how the parts are designed.
+
+### What are the parts of an AI application?
+
+*A simplified view. Real systems vary.*
+
+| Part | What it does | What can go wrong |
+| --- | --- | --- |
+| Interface | Where people interact: a chat window, a form, a messaging app, a dashboard | Confusing for users, or hides what the AI is doing |
+| Application logic | Decides what to ask the model, with which information, and what to do with the answer | Poor instructions produce poor results |
+| Language model | Reads, writes, summarises and classifies text, usually through an API from a provider | Can produce confident answers that are wrong |
+| Your data | Documents, records and knowledge the model should use | Out-of-date or messy data gives out-of-date or messy answers |
+| Search over your data | Finds the relevant passages to give the model | Misses the right passage, so the answer lacks it |
+| Actions | Connections to other systems, through APIs, so the application can do things such as create a ticket | Acting on a wrong answer has real consequences |
+| Safeguards and logs | Limits, review steps and a record of what happened | Without them, you cannot see or correct mistakes |
+
+### How can an AI answer questions from your own documents?
+
+A language model does not automatically know your price list, policies or product manuals. A common design is to search your own documents first, then give the model only the relevant passages together with the question, and ask it to answer from those. This is often called retrieval-augmented generation.
+
+1. **Prepare.** Your documents are cleaned and split into passages, and indexed so that they can be searched by meaning, often using vector search.
+2. **Search.** When someone asks a question, the system finds the passages most likely to contain the answer.
+3. **Answer.** The model writes a reply based on those passages.
+4. **Show sources.** Good systems point to the document the answer came from, so that a person can check it.
+
+### What are the limits to plan for?
+
+- **Wrong answers.** Models can state incorrect things fluently. Keep a person in charge wherever a mistake would matter, such as money, health or legal advice.
+- **Gaps in your data.** If the answer is not in your documents, the system should say so instead of guessing.
+- **Changing behaviour.** Provider models are updated over time, so test regularly on real examples.
+- **Cost and speed.** Longer inputs and larger models take more time and cost more, so design for the smallest that does the job.
+- **Misuse.** People may try to trick a system into ignoring its instructions, so limit what it can do and what data it can reach.
+
+Our guide to [where small teams should start with automation](https://welsolved.com/blog/business-process-automation-where-to-start) covers how to keep people in control.
+
+### What about privacy and your data?
+
+When an application sends text to an outside model provider, that provider processes it. Before building, find out which providers would process your data, what their terms say about storing it and about using it to improve their models, and whether that is acceptable for the information involved. Avoid sending personal or confidential data unless you need to and the terms allow it.
+
+Before we build, we tell you which third-party providers would process your data.
+
+### How does Welsolved build AI applications?
+
+We build with large language model APIs, search over your own documents, workflow automation and analytics, using Python or Node.js, and we keep people in charge of the decisions that matter. We start with one workflow that costs you time, map it, decide where automation helps and where a person should stay involved, then build it in small steps. Logs show what the automation did. Read more on our [AI and business automation](https://welsolved.com/services/ai-automation) page.
+
+### Frequently asked questions
+
+**Do I need to train my own AI model?**
+
+Usually not. Many business applications use an existing model through an API and add your own data and rules around it. Training or fine-tuning a model is a separate decision that is only worth it for specific needs.
+
+**Will the AI learn from my business data?**
+
+It depends on how the application and the provider are set up. In many designs your documents are searched when needed and not used to change the model. Check the provider's terms to see how they treat the data you send.
+
+**Can an AI application be wrong?**
+
+Yes. That is why good systems show their sources, say when they do not know, log what they did and keep a person involved wherever mistakes matter.
+
+**How long does it take to build one?**
+
+It depends on the scope. A focused workflow can be built in small steps, so you see it working on real examples early. The timeline is agreed in writing before we start.
+
+### Keep reading
+
+- [AI chatbot vs AI agent: what is the difference, and which does your business need?Three terms that are often mixed up, how they differ, and when each makes sense.](https://welsolved.com/blog/ai-chatbot-vs-ai-agent)
+- [Business process automation: where small teams should startHow to pick the first task to automate, and when AI helps and when it does not.](https://welsolved.com/blog/business-process-automation-where-to-start)
+- [How to automate customer enquiries and follow-ups without losing the personal touchA practical workflow for handling enquiries faster, with the human parts kept human.](https://welsolved.com/blog/automate-customer-enquiries-and-follow-ups)
+- [AI and business automationBusywork that runs itself, with people kept in charge of the decisions that matter.](https://welsolved.com/services/ai-automation)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20AI%20and%20automation.)
+
+---
+
+# How to Choose a Software Development Company
+
+Source: https://welsolved.com/blog/how-to-choose-a-software-development-company
+
+Blog
+
+## How to choose a software development company: what to check before you sign
+
+A practical checklist for comparing software teams, and the questions that reveal the most.
+
+By the Welsolved team · 10 December 2026 · 5 min read
+
+### How do you choose a software development company?
+
+**Choose a team that asks good questions about your problem before it quotes, puts the scope and timeline in writing, lets you own what is built, and can explain its work in plain language.** Check how they communicate, how they handle changes and what happens after launch, not only how they build.
+
+The ten checks below work whether you are comparing agencies, freelancers or in-house options, and whether the team is in your city or across the world.
+
+### What should you prepare before you contact anyone?
+
+You will get better answers, and spot weak ones faster, if you can describe your project in a page. Write down:
+
+- the problem you want to solve and who has it
+- what a good outcome looks like in a few months
+- the systems the software must connect to
+- your target date, and why that date matters
+- who will make decisions on your side
+
+It does not need to be perfect. Our guide to [writing a software requirements document](https://welsolved.com/blog/software-requirements-document-guide) shows a simple outline.
+
+### What should you check about a team?
+
+*Ten checks, and what a good answer sounds like.*
+
+| Check | Why it matters | A good answer |
+| --- | --- | --- |
+| 1. Do they ask questions first? | A quote without questions is a guess | They want to understand users, goals and limits before pricing |
+| 2. Who will actually build it? | The people you meet may not be the people who work on it | You can talk to the people doing the work |
+| 3. Is the scope written down? | Unwritten scope leads to disputes | A document lists what is and is not included |
+| 4. Who owns the code, designs and accounts? | Ownership decides whether you can ever leave | You do, in writing, from day one |
+| 5. Can they show relevant work? | Evidence beats claims | Real examples they are allowed to share, with a clear account of their role |
+| 6. How do they communicate? | Most problems are communication problems | A named contact, a regular update rhythm and a way to see progress |
+| 7. How do they handle changes? | Every project changes | A simple, agreed way to estimate and approve changes |
+| 8. How do they test? | Testing protects your users and your reputation | They describe what they test and on which devices or browsers |
+| 9. What happens after launch? | Software needs care once it is live | A clear offer for fixes, updates and hosting, with no lock-in |
+| 10. Do their working hours suit you? | Delays cost time | Overlapping hours and a clear reply time |
+
+### Which questions reveal the most?
+
+- "What would you cut from my idea to launch sooner?" A good team helps you reduce scope, not inflate it.
+- "What are the biggest risks you see?" Honest answers show experience.
+- "Can I talk to someone who has worked with you?" Ask what went well and what did not.
+- "If we part ways after launch, what do I get?" You should get the code, the designs and access to every account.
+- "What do you need from me, and when?" Delays often come from the client side, and a good team says so early.
+
+Pay attention to how the answers are given. Clear, specific, jargon-light answers usually come from people who understand their craft.
+
+### What should a good proposal contain?
+
+- a summary of the problem in your words, which shows they listened
+- what is included, and what is not
+- platforms, user roles and key integrations covered
+- design work, testing and release preparation, listed separately
+- a timeline with milestones, and what each side must provide
+- the cost, and how changes are priced
+- ownership of code, designs and accounts
+- what hosting and running costs to expect after launch
+
+When two proposals are far apart in price, compare what each includes before you compare the numbers. Our guide to [what decides cost and timeline](https://welsolved.com/blog/software-project-cost-and-timeline-factors) explains why.
+
+### Which red flags should you take seriously?
+
+- A fixed price and date given before anyone asks what you need.
+- Reluctance to put scope, ownership or timelines in writing.
+- Code or accounts held by the provider, so that you cannot take your product elsewhere.
+- No questions about your users, only about features.
+- Pressure to sign quickly, or a price that only holds if you decide today.
+- Vague answers about who does the work, or about what happens after launch.
+
+### How does Welsolved work?
+
+Every project starts with a free call and a written plan, with scope, timeline and cost agreed before building starts. You own the code in a repository you own, the designs and the accounts. You can read how we work on our [custom software development](https://welsolved.com/services/custom-software-development) page, or [send us a brief](https://welsolved.com/contact#contact) and compare our answers with everyone else's.
+
+### Frequently asked questions
+
+**Should I choose the cheapest software development company?**
+
+Not on price alone. A low quote may leave out design, testing or hosting set-up, or assume a smaller scope. Compare what each proposal includes, and weigh communication and ownership terms as heavily as the number.
+
+**Is it better to hire a freelancer, an agency or an in-house team?**
+
+It depends on the size and length of the work. A freelancer can suit a small, well-defined task. An agency suits a project that needs design, development and testing together. An in-house team suits long-term products at a scale that justifies full-time hires. Many businesses start with an outside team and build in-house later.
+
+**Does it matter where the company is based?**
+
+Less than how well you can work together. What matters is overlapping working hours, clear written communication, agreed ownership terms and a team you can talk to directly. Many teams work with clients in other countries remotely.
+
+**How long should choosing a company take?**
+
+Most people can shortlist, talk to a few teams and compare written proposals within a few weeks. Rushing the choice costs more than taking a little longer to compare.
+
+### Keep reading
+
+- [What decides the cost and timeline of a software projectThe factors that matter most, and how to get an estimate you can trust.](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
+- [Custom software vs off-the-shelf: how to decideA plain-language guide to choosing between a ready-made tool and software built for you.](https://welsolved.com/blog/custom-software-vs-off-the-shelf)
+- [How to write a software requirements document, with a simple templateWhat to put in a requirements document, how to word it clearly, and a template you can copy.](https://welsolved.com/blog/software-requirements-document-guide)
+- [Custom software developmentSoftware designed around the way your business works, built by the small team you talk to.](https://welsolved.com/services/custom-software-development)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20custom%20software.)
+
+---
+
+# How to Scope an MVP: What to Build First
+
+Source: https://welsolved.com/blog/how-to-scope-an-mvp
+
+Blog
+
+## How to scope an MVP: what to build first and what to leave out
+
+A practical way to decide what goes into the first version of your product.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### How do you scope an MVP?
+
+**An MVP, or minimum viable product, is the smallest working version of a product that lets real people try your core idea, so you can learn whether it works.** Scope it by choosing one user, one problem and one core flow, then cutting everything else until a later version.
+
+The aim is to learn quickly and cheaply what users really need, before investing in everything else.
+
+### What is an MVP, and what is it not?
+
+An MVP is not a rough prototype that only pretends to work, and it is not a cheap version of the full product. It does a few things properly, for a specific group of users, and it is built so it can grow.
+
+*A general comparison of three stages.*
+
+| Aspect | Prototype | MVP | Full product |
+| --- | --- | --- | --- |
+| Purpose | Test an idea or screen before building | Learn from real users with a working product | Serve a proven audience at scale |
+| Does it really work? | Usually not behind the screens | Yes, for the core flow | Yes, broadly |
+| Who uses it | A few people who try it with you | Real early users | Your full audience |
+
+### How do you scope it, step by step?
+
+1. **Choose the first user.** Be specific. "Small clinics with one or two front-desk staff" is a better starting point than "healthcare".
+2. **Name the one problem.** What is the most important thing that person needs to get done, and why is it hard today?
+3. **Write the core flow in five or six steps.** From the moment they arrive to the moment the problem is solved. If it takes more than a handful of steps, narrow it.
+4. **Sort every feature.** Put each idea under "must have for the core flow", "nice to have" or "later". Be strict about what is a must.
+5. **Decide how you will know it worked.** Choose one or two signals, such as people completing the core flow or coming back, before you build.
+
+### How do you decide what to leave out?
+
+For each feature ask: can a user complete the core flow without it? If yes, it waits. Here is an illustrative example for a booking app.
+
+*Illustrative example only, not a client project.*
+
+| Feature | Decision | Why |
+| --- | --- | --- |
+| Choose a time slot and confirm | Must have | This is the core flow |
+| Reminder message | Must have | It protects the main outcome |
+| Reschedule or cancel | Nice to have | Can be handled by contacting the business at first |
+| Loyalty points | Later | Not needed to prove the idea |
+| Detailed analytics dashboard | Later | Simple counts are enough to start |
+
+### What mistakes do teams commonly make?
+
+- **Building for everyone.** A first version that tries to please every type of user usually satisfies none.
+- **Adding "just one more" feature.** Each addition delays the moment you learn something real.
+- **Skipping design.** Core screens should be designed and checked before development. See [why design comes before development](https://welsolved.com/blog/why-design-before-development).
+- **Treating launch as the finish line.** The MVP exists to learn, so plan time to watch what users do and improve.
+- **Never talking to users.** Real conversations beat assumptions.
+
+### What does a one-page MVP scope look like?
+
+Copy this list into a document and fill it in. It fits on one page, and if any line is hard to write, that is a sign to talk it through before building.
+
+- **Who it is for:** one specific type of user
+- **The problem:** one sentence
+- **The core flow:** five or six steps
+- **Must have:** only what the core flow needs
+- **Not now:** everything else you thought of
+- **How we will know it worked:** one or two signals
+- **Constraints:** deadline, platforms, systems it must connect to
+
+### How does Welsolved build MVPs?
+
+Our Launch way of working is built for this. We help you cut the idea down to what matters, design the core screens and build a working product, with the scope, timeline and a fixed quote agreed before we start. A focused first version typically takes 4 to 8 weeks, which is a typical range rather than a promise. The code is clean, documented and yours. Read more on our [MVP development](https://welsolved.com/services/mvp-development) page.
+
+### Frequently asked questions
+
+**How long does an MVP take to build?**
+
+With our Launch way of working, a focused first version typically takes 4 to 8 weeks. The exact timeline depends on the scope and is agreed in writing before we start. Our guide to [cost and timeline factors](https://welsolved.com/blog/software-project-cost-and-timeline-factors) explains what changes it.
+
+**What is the difference between an MVP, a prototype and a proof of concept?**
+
+A prototype shows how something might look or work, often without real functionality behind it. A proof of concept checks that something is technically possible. An MVP is a working product, small but real, that real users can use.
+
+**Do I need a technical co-founder to build an MVP?**
+
+Not necessarily. Many non-technical founders work with a team that handles design and development. What you need is clarity about the user and the problem, and the ability to make product decisions quickly.
+
+**Will the MVP code have to be thrown away?**
+
+It should not. At Welsolved we build the first version as clean, documented code that is ready to grow, so it is a foundation and not a throwaway.
+
+### Keep reading
+
+- [What decides the cost and timeline of a software projectThe factors that matter most, and how to get an estimate you can trust.](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
+- [10 features to leave out of your first MVP (and the few you cannot skip)What to postpone so you can launch sooner, and what must still be there on day one.](https://welsolved.com/blog/mvp-features-to-leave-out)
+- [How to validate a startup idea before you spend money building itCheap ways to find out whether your idea solves a real problem, before you write any code.](https://welsolved.com/blog/how-to-validate-a-startup-idea)
+- [MVP vs prototype vs proof of concept: what is the difference?Three terms people mix up, what each is for, and how to pick the right one.](https://welsolved.com/blog/mvp-vs-prototype-vs-proof-of-concept)
+- [MVP development for startupsA focused first version, to test your idea with real users.](https://welsolved.com/services/mvp-development)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20mvp%20development.)
+
+---
+
+# How to Validate a Startup Idea Before Building
+
+Source: https://welsolved.com/blog/how-to-validate-a-startup-idea
+
+Blog
+
+## How to validate a startup idea before you spend money building it
+
+Cheap ways to find out whether your idea solves a real problem, before you write any code.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### How do you validate a startup idea?
+
+**Validate an idea by finding out, with real people and the cheapest possible tests, whether the problem is real, whether it matters enough for them to act, and whether your approach is one they would use or pay for.** Do this before you build, and decide in advance what result would make you continue, change direction or stop.
+
+Validation does not remove all risk. It replaces some guesses with evidence, early, while changing course is still cheap.
+
+### What are the steps?
+
+1. **Write the idea as a testable statement.** "[Type of person] struggles with [problem] and currently [workaround]. We believe [solution] would help because [reason]."
+2. **Choose who to learn from.** Pick a specific group of people who have the problem, not "everyone".
+3. **Talk to them.** Aim for conversations about their real experience, not opinions about your idea.
+4. **Look at today's alternatives.** What do they use now, including spreadsheets and doing nothing?
+5. **Run a cheap test of demand.** See the options below.
+6. **Set pass and fail signals first.** Decide what you would need to see to continue, before you see any results.
+7. **Decide.** Continue, change something and test again, or stop and save the money.
+
+### How do you run useful conversations?
+
+The aim is to learn about their life, not to pitch. People are polite and will often say an idea sounds good. What they actually did in the past is more reliable than what they say they would do in the future.
+
+- "Tell me about the last time you dealt with [problem]. What happened?"
+- "What did you try? What did you use?"
+- "What was the most frustrating part?"
+- "What did it cost you, in time, money or stress?"
+- "Have you looked for something better? What happened?"
+
+Avoid leading questions such as "Would you use an app that does X?". Listen more than you talk, and write down their exact words.
+
+### What cheap tests can you run before building?
+
+*Pick the test that matches the question you most need answered.*
+
+| Test | What you do | What it tells you |
+| --- | --- | --- |
+| Landing page | Describe the product and offer a sign-up or "contact us" action | Whether the message attracts people who care |
+| Clickable prototype | Design the screens and let people try the main flow | Whether the product makes sense to use |
+| Do it by hand | Deliver the service manually for a few customers, with no software | Whether people really want the outcome |
+| Pre-order or paid pilot | Ask a few people to commit money or time up front | Whether the need is strong enough to act on |
+
+A prototype can be tested with real people before any code exists. Our guide to [why design comes before development](https://welsolved.com/blog/why-design-before-development) explains how.
+
+### What counts as good evidence?
+
+Not all signals are equal. Compliments are cheap, commitments are not.
+
+- **Weak signals:** "That sounds interesting", likes, shares and polite encouragement.
+- **Medium signals:** sign-ups, replies to your messages, agreeing to a follow-up conversation.
+- **Strong signals:** someone pays, pre-orders, commits time to a pilot, introduces you to a colleague or asks when they can have it.
+
+Treat a few strong signals as more useful than many weak ones, and be honest if the evidence is thin.
+
+### What mistakes should you avoid?
+
+- **Asking only friends and family.** They want to support you, not to tell you the truth.
+- **Fishing for approval.** If you only hear yes, you probably asked the wrong question.
+- **Moving the goalposts.** Set pass and fail signals before testing.
+- **Building to find out.** Writing software is the most expensive way to test an idea. Try cheaper tests first.
+- **Waiting for certainty.** Validation reduces risk. It never removes it.
+
+### How does Welsolved help after validation?
+
+When you have evidence that the problem is real, we help you cut the idea down to what matters, design the core screens and build a working product. Our Launch way of working typically takes 4 to 8 weeks, with the scope, timeline and a fixed quote agreed first. That is a typical range, not a promise. See our [MVP development](https://welsolved.com/services/mvp-development) page, or [send us a brief](https://welsolved.com/contact#contact) and we will tell you honestly what we think.
+
+### Frequently asked questions
+
+**How many people should I talk to?**
+
+There is no magic number. Keep talking until you stop hearing new things. For a clear, narrow audience that is often a modest number of conversations, and for a broader or more varied audience it takes more.
+
+**Can I validate an idea without any technical skills?**
+
+Yes. Interviews, landing pages, manual versions of the service and design prototypes need little or no code. That is the point: learn before you build.
+
+**What if people say they love the idea but do not sign up?**
+
+Take the lack of action seriously. Polite enthusiasm without commitment usually means the problem is not painful enough, or your approach does not fit. Ask what would make them act.
+
+**Is validation the same as building an MVP?**
+
+No. Validation comes first and uses cheap tests to check the problem and demand. An MVP is the smallest real product you build once you have reason to believe people want it.
+
+### Keep reading
+
+- [How to scope an MVP: what to build first and what to leave outA practical way to decide what goes into the first version of your product.](https://welsolved.com/blog/how-to-scope-an-mvp)
+- [MVP vs prototype vs proof of concept: what is the difference?Three terms people mix up, what each is for, and how to pick the right one.](https://welsolved.com/blog/mvp-vs-prototype-vs-proof-of-concept)
+- [10 features to leave out of your first MVP (and the few you cannot skip)What to postpone so you can launch sooner, and what must still be there on day one.](https://welsolved.com/blog/mvp-features-to-leave-out)
+- [MVP development for startupsA focused first version, to test your idea with real users.](https://welsolved.com/services/mvp-development)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20mvp%20development.)
+
+---
+
+# Mobile App Launch Checklist for Startups
+
+Source: https://welsolved.com/blog/mobile-app-launch-checklist
+
+Blog
+
+## A mobile app launch checklist: what to do before, during and after release
+
+A step-by-step checklist to take an app from finished build to published, and keep it healthy afterwards.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### What should you do before launching a mobile app?
+
+**Before launch, set up your store accounts, prepare the store listing and privacy information, test the app on real devices, make sure the backend is ready for real users, and allow time for store review.** After launch, watch crashes and feedback closely and fix quickly.
+
+The checklist below is arranged in the order most teams need it. Both stores publish rules and can change them, so read the current official guidance for your app.
+
+### What should be in place before you start submitting?
+
+- **A clear goal and one or two success measures,** such as people completing the core flow or coming back the next week.
+- **Developer accounts in your name.** Apps are published through the Apple Developer Program and Google Play Console. Registering them yourself means you own the listing.
+- **Legal basics:** a privacy policy and terms of use that match what the app really does.
+- **A support contact:** an email address or form that is monitored.
+- **Analytics and crash reporting,** so you can see what users do and what breaks.
+
+### What goes into the store listing?
+
+*Typical listing items. Each store sets its own exact requirements.*
+
+| Item | What to prepare |
+| --- | --- |
+| Name and short description | Clear and honest about what the app does |
+| Full description | Benefits first, in plain language |
+| Icon and screenshots | Real screens, in the sizes each store asks for |
+| Category and keywords | The category where people would look for you |
+| Privacy information | What data the app collects and why, consistent with your privacy policy |
+| Support and website links | Pages that exist and work |
+| Test access | A demo account if the app needs sign-in, so reviewers can see it working |
+
+### What should you test first?
+
+- **Real devices,** not only simulators, including older and smaller ones.
+- **Operating system versions** you plan to support.
+- **Poor networks:** slow connections, no connection and switching between Wi-Fi and mobile data.
+- **Interruptions:** calls, notifications, rotating the screen and sending the app to the background.
+- **The full journey,** from install and sign-up to the core flow and, if relevant, payment.
+- **The backend under load,** with monitoring and backups switched on. See our [application deployment checklist](https://welsolved.com/blog/application-deployment-checklist).
+- **Accessibility basics,** such as readable text sizes, sufficient contrast and sensible labels for screen readers.
+
+### How does store review work?
+
+Apple states in its [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) that every app on the App Store is reviewed. Google publishes [developer policies](https://play.google/developer-content-policy/) that apps on Google Play must follow. In both cases the store makes the final decision, and review can take time, so do not plan a launch announcement for the same day you submit.
+
+- Read the current guidelines and policies before you submit, not after a rejection.
+- Make sure the app is complete: no placeholder content, broken links or crashes.
+- Explain anything unusual in the notes to the reviewer.
+- If the app is rejected, read the reason carefully, fix the issue and resubmit.
+
+### What should you do after launch?
+
+- **Watch crashes and errors daily** for the first weeks, and fix serious problems quickly.
+- **Read and reply to reviews and messages.** Early feedback is the most valuable you will get.
+- **Check your success measures,** and decide what to improve first.
+- **Plan updates.** New operating system versions and library updates mean that apps need regular care. See [what software maintenance includes](https://welsolved.com/blog/what-software-maintenance-includes).
+
+### How does Welsolved handle launch?
+
+We prepare the app for the App Store and Google Play, launch it, watch how it performs and keep improving it with what real users do. We submit it using developer accounts registered in your name, so you own the listing, and Apple and Google make the final review decision. Read more on our [mobile app development](https://welsolved.com/services/mobile-app-development) page.
+
+### Frequently asked questions
+
+**How long does store review take?**
+
+It varies, and the stores do not guarantee a time. Allow a margin before any date that matters, and submit early enough to fix problems if the app is rejected.
+
+**Do I need a privacy policy?**
+
+In practice, yes. If your app collects any personal data, your policy should say so honestly, and both stores have rules about what developers must disclose. Check each store's current requirements, and consider legal advice for your situation.
+
+**Should I do a soft launch first?**
+
+Often it is a good idea. Releasing to a small group first lets you find problems with real use before a wider audience sees them. Check each platform's current options for sharing test builds with a limited group.
+
+**What if users report a serious bug right after launch?**
+
+Fix it as a priority and release an update. Tell affected users briefly and honestly. Monitoring and a working support contact make this much easier.
+
+### Keep reading
+
+- [Android vs iOS: which app should your startup build first?The questions that decide which platform to start with, and when to skip the choice.](https://welsolved.com/blog/android-vs-ios-which-to-build-first)
+- [An application deployment checklist: 10 things to check before you go liveWhat to check before, during and right after you release to real users.](https://welsolved.com/blog/application-deployment-checklist)
+- [What software maintenance and cloud support actually includeWhat happens after launch, and what you should expect from ongoing support.](https://welsolved.com/blog/what-software-maintenance-includes)
+- [Mobile app developmentApps your customers and team will actually use, planned clearly and built by the people you talk to.](https://welsolved.com/services/mobile-app-development)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20a%20mobile%20app.)
+
+---
+
+# 10 Features to Leave Out of Your First MVP
+
+Source: https://welsolved.com/blog/mvp-features-to-leave-out
+
+Blog
+
+## 10 features to leave out of your first MVP (and the few you cannot skip)
+
+What to postpone so you can launch sooner, and what must still be there on day one.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### What should you leave out of a first MVP?
+
+**Leave out anything a user does not need to complete the core flow: advanced settings, extra user roles, social features, complex reporting, support for many languages or payment methods, and polish that does not change whether the product works.** Keep the basics that protect users and your business, such as security, backups and a way to contact you.
+
+Every feature you postpone gets you to real feedback sooner. The list below gives ten common candidates, and a short list of things not to skip.
+
+### Which ten features can usually wait?
+
+1. **Advanced analytics dashboards.** Simple counts of sign-ups and core actions are enough to learn from. Build richer reports once you know which questions matter.
+2. **Many user roles and permissions.** Start with the roles the core flow needs, usually a user and an admin.
+3. **Multiple languages and currencies.** Launch in the one your first users need, unless your first market truly requires more.
+4. **Every payment method.** Offer the one or two your first customers will actually use.
+5. **Social features.** Profiles, sharing, comments and followers rarely matter before the core value is proven.
+6. **In-app chat.** Email, WhatsApp or a contact form can handle early conversations.
+7. **Loyalty points, referrals and gamification.** These grow a product that already works. They do not prove that it does.
+8. **Elaborate settings and personalisation.** Sensible defaults beat dozens of options nobody has asked for.
+9. **Apps for every platform.** Start with the one your first users are on, or with a responsive web app. See [Android vs iOS: which to build first](https://welsolved.com/blog/android-vs-ios-which-to-build-first).
+10. **Custom everything.** Use standard components for sign-in, payments and messaging, and build custom only where your product is different.
+
+### What should you not skip?
+
+"Minimum" does not mean careless. Some unglamorous parts protect you and your users from day one:
+
+- **Security basics:** encrypted connections, safe password handling and access limited by role.
+- **Backups,** and knowing how to restore from them.
+- **Privacy:** collecting only the data you need, and saying clearly what you do with it.
+- **Error handling:** clear messages instead of blank screens.
+- **Monitoring:** a way to find out when something breaks before your users tell you.
+- **A way for users to reach you,** and a way for you to learn from them.
+
+### How do you decide whether a feature belongs?
+
+Ask four questions about each feature:
+
+1. Can a user finish the core flow without it?
+2. Will its absence stop us learning what we most need to know?
+3. Can we do it by hand or with an existing tool for now?
+4. Would we be embarrassed or harmed if it were missing at launch?
+
+If the answers are yes, no, yes, no, it waits. Write postponed ideas in a "later" list so that they are not lost, and review it once real users have used the product.
+
+### How does Welsolved help you decide?
+
+We help you cut the idea down to what matters, design the core screens and build a working product. The code is clean, documented and yours, so the first version is a foundation you can keep building on. Read more on our [MVP development](https://welsolved.com/services/mvp-development) page.
+
+### Frequently asked questions
+
+**What if my customers expect a feature that I plan to leave out?**
+
+Then talk to those customers. If they truly will not use the product without it, it belongs in the core flow. If they only mentioned it in passing, it can wait.
+
+**Will leaving features out make my product look unfinished?**
+
+Not if what you do include works well. A small product that does one thing properly feels more finished than a large one with rough edges.
+
+**How do I stop the feature list from growing again?**
+
+Keep a visible 'later' list, and add a rule: nothing joins the current scope unless something of equal size leaves, or the launch date moves, and everyone agrees.
+
+### Keep reading
+
+- [How to scope an MVP: what to build first and what to leave outA practical way to decide what goes into the first version of your product.](https://welsolved.com/blog/how-to-scope-an-mvp)
+- [How to validate a startup idea before you spend money building itCheap ways to find out whether your idea solves a real problem, before you write any code.](https://welsolved.com/blog/how-to-validate-a-startup-idea)
+- [What decides the cost and timeline of a software projectThe factors that matter most, and how to get an estimate you can trust.](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
+- [MVP development for startupsA focused first version, to test your idea with real users.](https://welsolved.com/services/mvp-development)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20mvp%20development.)
+
+---
+
+# MVP vs Prototype vs Proof of Concept
+
+Source: https://welsolved.com/blog/mvp-vs-prototype-vs-proof-of-concept
+
+Blog
+
+## MVP vs prototype vs proof of concept: what is the difference?
+
+Three terms people mix up, what each is for, and how to pick the right one.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### What is the difference between an MVP, a prototype and a proof of concept?
+
+**A proof of concept checks that something can be done. A prototype shows how something would look and work. An MVP is a small but real product that real users can use.** They answer different questions, and many projects use more than one, in that order.
+
+### What does each term mean?
+
+#### Proof of concept (PoC)
+
+A proof of concept answers "is this technically possible?" It is usually a small experiment built to test one risky technical question, such as whether a service can read a certain kind of document accurately. It is not meant for users, and it is often thrown away.
+
+#### Prototype
+
+A prototype answers "does this make sense to people?" It simulates the product, often as clickable screens with no real functionality behind them, so you can test the experience before building it.
+
+#### Minimum viable product (MVP)
+
+An MVP answers "will real people use and value this?" It is a working product with only the features needed for the core flow, built properly enough to grow. See our guide to [how to scope an MVP](https://welsolved.com/blog/how-to-scope-an-mvp).
+
+### How do they compare?
+
+*A general comparison. Teams use these terms slightly differently.*
+
+| Aspect | Proof of concept | Prototype | MVP |
+| --- | --- | --- | --- |
+| Main question | Can we build this? | Does this make sense to users? | Will people use and value it? |
+| Audience | The team and stakeholders | A few test users and stakeholders | Real early users |
+| Is it real software? | Partly, for one question | Usually no, it simulates the product | Yes, for the core flow |
+| Quality bar | Rough, often discarded | Looks and feels right on the main path | Solid enough to run and to keep building on |
+| Typical output | An answer: yes, no or "with changes" | Test findings and a refined design | Usage and feedback from real users |
+
+### Which one should you start with?
+
+- **Your biggest risk is technical.** Start with a proof of concept. Example: you depend on an unproven technique or an outside system that may not behave as promised.
+- **Your biggest risk is whether people will understand or want it.** Start with a clickable prototype and test it with real people.
+- **You already have evidence that the problem is real and the idea makes sense.** Build the MVP.
+
+Often the order is: validate the problem, prototype the solution, run a proof of concept on any technical risk, then build the MVP. See [how to validate a startup idea](https://welsolved.com/blog/how-to-validate-a-startup-idea).
+
+### What about related terms?
+
+- **Wireframe:** a simple layout of a screen, without styling. See [wireframe vs prototype vs UI design](https://welsolved.com/blog/wireframe-vs-prototype-vs-ui-design).
+- **Mockup:** a realistic picture of a screen. It looks finished but does not respond to clicks.
+- **Pilot:** a real, limited trial of a product with a small group of actual customers.
+- **Beta:** a nearly complete product released to a wider group so that problems can be found before a full launch.
+
+### How does Welsolved fit in?
+
+We design clickable prototypes and test them with real people as part of our [UI/UX design](https://welsolved.com/services/ui-ux-design) work, and we build working first versions through our Launch way of working, which typically takes 4 to 8 weeks. Read more on our [MVP development](https://welsolved.com/services/mvp-development) page.
+
+### Frequently asked questions
+
+**Can a prototype become the MVP?**
+
+Usually not directly. A prototype simulates a product, while an MVP is real software. The design from the prototype carries over, but the working product still has to be built.
+
+**Is an MVP the same as a beta?**
+
+No. An MVP is defined by its scope: the smallest product that delivers the core value. A beta is defined by its stage: a nearly finished product shared widely for testing. An MVP can be released as a beta, and a beta can be much bigger than an MVP.
+
+**Do I need a proof of concept for every project?**
+
+No. It is useful only when there is a real technical question that could make or break the project. If the technology is well understood, skip it.
+
+**Which is cheapest?**
+
+Generally a prototype or proof of concept takes less effort than an MVP, because they do not need to be complete. That is why they are useful for testing risky assumptions early.
+
+### Keep reading
+
+- [How to scope an MVP: what to build first and what to leave outA practical way to decide what goes into the first version of your product.](https://welsolved.com/blog/how-to-scope-an-mvp)
+- [How to validate a startup idea before you spend money building itCheap ways to find out whether your idea solves a real problem, before you write any code.](https://welsolved.com/blog/how-to-validate-a-startup-idea)
+- [Wireframe vs prototype vs UI design: what each one is forThe design deliverables people confuse, and the order in which they usually appear.](https://welsolved.com/blog/wireframe-vs-prototype-vs-ui-design)
+- [MVP development for startupsA focused first version, to test your idea with real users.](https://welsolved.com/services/mvp-development)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20mvp%20development.)
+
+---
+
+# How to Design a SaaS Dashboard People Understand
+
+Source: https://welsolved.com/blog/saas-dashboard-design-principles
+
+Blog
+
+## How to design a SaaS dashboard that people actually understand
+
+Start from the questions users ask, not from the data you happen to have.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### What makes a good SaaS dashboard?
+
+**A good dashboard answers the user's most important questions at a glance, puts the key numbers first, uses the simplest chart that fits the data, and says clearly when something is empty, loading or wrong.** It shows less than you could show, in a clear order.
+
+The common failure is a wall of widgets that show everything the system knows and help with nothing.
+
+### Where should you start?
+
+Do not start from the data you have. Start from the people who will look at the screen, and the decisions they make with it.
+
+1. **Identify the user types,** such as a manager, a team member and an administrator.
+2. **Write their top questions,** for example "what needs my attention today?" or "are we on track this month?".
+3. **Decide what answers each question,** a single number, a list or a trend.
+4. **Drop what answers nobody's question.** It can live in a detailed report instead.
+
+### How should you arrange the screen?
+
+- **Most important first.** In left-to-right languages people usually start at the top left, so put the key numbers or alerts there.
+- **Group related items** and give each group a clear heading.
+- **Limit the number of widgets.** Every extra item competes for attention.
+- **Offer drill-down.** Let people click a number to see what is behind it, instead of showing everything at once.
+- **Use sensible defaults.** Show a useful time range and view first, with filters for those who want more.
+- **Be consistent.** Use the same colours, units and layouts across the product.
+
+### Which chart fits which question?
+
+*A simple guide to matching a question with a display.*
+
+| The question | A good fit | Watch out for |
+| --- | --- | --- |
+| How much, right now? | A single large number with a label and comparison | Numbers with no context or unit |
+| How is it changing over time? | A line chart | Too many lines, unlabelled axes |
+| Which is bigger? | A bar chart, sorted | Bars that do not start at zero |
+| What is the breakdown? | A stacked bar or a simple table | Pie charts with many slices |
+| What needs attention? | A short list ordered by urgency | Alerts that are always on, so people ignore them |
+
+Label axes and units, and make the time range visible. If a chart needs a paragraph of explanation, redesign it.
+
+### What about empty, loading and error states?
+
+Dashboards are often judged on the first day, when there is no data yet. Design for these states on purpose:
+
+- **Empty:** explain what will appear here and how to get started, with a clear action.
+- **Loading:** show that something is happening, ideally with a placeholder that matches the final layout.
+- **Error:** say what failed and what the user can do, and never show a blank panel with no explanation.
+- **Stale:** show when the data was last updated if it is not live.
+
+Do not rely on colour alone to carry meaning, and keep text readable. The [WCAG 2.2](https://www.w3.org/TR/WCAG22/) guidelines are a useful reference for accessibility.
+
+### How do you test a dashboard design?
+
+Build a clickable prototype and give people a task, such as "find out whether this month is on track". Watch whether they find the answer and how long it takes, and ask what they think each number means. If they misread something, the design needs work, not the person. See [UX mistakes that make people give up](https://welsolved.com/blog/ux-mistakes-that-make-people-give-up).
+
+### How does Welsolved design product screens?
+
+We map the flows, create wireframes and visual design, build a reusable design system and test clickable prototypes with real people before development. Read more on our [UI/UX design](https://welsolved.com/services/ui-ux-design) page.
+
+### Frequently asked questions
+
+**How many metrics should a dashboard show?**
+
+As few as answer the main questions. If people cannot say what the screen is telling them within a few seconds, there is probably too much.
+
+**Should a dashboard update in real time?**
+
+Only if the user makes real-time decisions. For many uses, data refreshed every so often is enough and is simpler and cheaper to build. Always show when it was last updated.
+
+**Are pie charts bad?**
+
+They suit a small number of parts of a whole. With many slices or similar values they are hard to read, and a sorted bar chart or table works better.
+
+**What is the difference between a dashboard and a report?**
+
+A dashboard gives a quick, current view for monitoring and decisions. A report gives a more detailed, often fixed-period view for analysis and sharing.
+
+### Keep reading
+
+- [12 UX mistakes that make people give up on your app or website, and how to fix themCommon design problems that send users away, and what to do about each one.](https://welsolved.com/blog/ux-mistakes-that-make-people-give-up)
+- [Wireframe vs prototype vs UI design: what each one is forThe design deliverables people confuse, and the order in which they usually appear.](https://welsolved.com/blog/wireframe-vs-prototype-vs-ui-design)
+- [What is SaaS? A plain-language guide for business ownersWhat SaaS means, how it compares with other cloud models, and what it takes to build one.](https://welsolved.com/blog/what-is-saas-guide-for-business-owners)
+- [UI/UX designDesigned and tested before we write code, so you build the right thing once.](https://welsolved.com/services/ui-ux-design)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20UI%2FUX%20design.)
 
 ---
 
@@ -2096,7 +3679,8 @@ It should. Always ask whether design, testing and release preparation are inside
 
 - [How to scope an MVP: what to build first and what to leave outA practical way to decide what goes into the first version of your product.](https://welsolved.com/blog/how-to-scope-an-mvp)
 - [Custom software vs off-the-shelf: how to decideA plain-language guide to choosing between a ready-made tool and software built for you.](https://welsolved.com/blog/custom-software-vs-off-the-shelf)
-- [Why design comes before development: what a UI/UX stage deliversWhat a design stage produces, and how it saves rework once building starts.](https://welsolved.com/blog/why-design-before-development)
+- [How to choose a software development company: what to check before you signA practical checklist for comparing software teams, and the questions that reveal the most.](https://welsolved.com/blog/how-to-choose-a-software-development-company)
+- [How to write a software requirements document, with a simple templateWhat to put in a requirements document, how to word it clearly, and a template you can copy.](https://welsolved.com/blog/software-requirements-document-guide)
 - [Custom software developmentSoftware designed around the way your business works, built by the small team you talk to.](https://welsolved.com/services/custom-software-development)
 
 ### Tell us what you want to build.
@@ -2108,387 +3692,202 @@ Send a few lines about your idea. We reply within 24 hours.
 
 ---
 
-# How to Scope an MVP: What to Build First
+# How to Write a Software Requirements Document
 
-Source: https://welsolved.com/blog/how-to-scope-an-mvp
-
-Blog
-
-## How to scope an MVP: what to build first and what to leave out
-
-A practical way to decide what goes into the first version of your product.
-
-By the Welsolved team · 10 December 2026 · 4 min read
-
-### How do you scope an MVP?
-
-**An MVP, or minimum viable product, is the smallest working version of a product that lets real people try your core idea, so you can learn whether it works.** Scope it by choosing one user, one problem and one core flow, then cutting everything else until a later version.
-
-The aim is to learn quickly and cheaply what users really need, before investing in everything else.
-
-### What is an MVP, and what is it not?
-
-An MVP is not a rough prototype that only pretends to work, and it is not a cheap version of the full product. It does a few things properly, for a specific group of users, and it is built so it can grow.
-
-*A general comparison of three stages.*
-
-| Aspect | Prototype | MVP | Full product |
-| --- | --- | --- | --- |
-| Purpose | Test an idea or screen before building | Learn from real users with a working product | Serve a proven audience at scale |
-| Does it really work? | Usually not behind the screens | Yes, for the core flow | Yes, broadly |
-| Who uses it | A few people who try it with you | Real early users | Your full audience |
-
-### How do you scope it, step by step?
-
-1. **Choose the first user.** Be specific. "Small clinics with one or two front-desk staff" is a better starting point than "healthcare".
-2. **Name the one problem.** What is the most important thing that person needs to get done, and why is it hard today?
-3. **Write the core flow in five or six steps.** From the moment they arrive to the moment the problem is solved. If it takes more than a handful of steps, narrow it.
-4. **Sort every feature.** Put each idea under "must have for the core flow", "nice to have" or "later". Be strict about what is a must.
-5. **Decide how you will know it worked.** Choose one or two signals, such as people completing the core flow or coming back, before you build.
-
-### How do you decide what to leave out?
-
-For each feature ask: can a user complete the core flow without it? If yes, it waits. Here is an illustrative example for a booking app.
-
-*Illustrative example only, not a client project.*
-
-| Feature | Decision | Why |
-| --- | --- | --- |
-| Choose a time slot and confirm | Must have | This is the core flow |
-| Reminder message | Must have | It protects the main outcome |
-| Reschedule or cancel | Nice to have | Can be handled by contacting the business at first |
-| Loyalty points | Later | Not needed to prove the idea |
-| Detailed analytics dashboard | Later | Simple counts are enough to start |
-
-### What mistakes do teams commonly make?
-
-- **Building for everyone.** A first version that tries to please every type of user usually satisfies none.
-- **Adding "just one more" feature.** Each addition delays the moment you learn something real.
-- **Skipping design.** Core screens should be designed and checked before development. See [why design comes before development](https://welsolved.com/blog/why-design-before-development).
-- **Treating launch as the finish line.** The MVP exists to learn, so plan time to watch what users do and improve.
-- **Never talking to users.** Real conversations beat assumptions.
-
-### What does a one-page MVP scope look like?
-
-Copy this list into a document and fill it in. It fits on one page, and if any line is hard to write, that is a sign to talk it through before building.
-
-- **Who it is for:** one specific type of user
-- **The problem:** one sentence
-- **The core flow:** five or six steps
-- **Must have:** only what the core flow needs
-- **Not now:** everything else you thought of
-- **How we will know it worked:** one or two signals
-- **Constraints:** deadline, platforms, systems it must connect to
-
-### How does Welsolved build MVPs?
-
-Our Launch way of working is built for this. We help you cut the idea down to what matters, design the core screens and build a working product, with the scope, timeline and a fixed quote agreed before we start. A focused first version typically takes 4 to 8 weeks, which is a typical range rather than a promise. The code is clean, documented and yours. Read more on our [MVP development](https://welsolved.com/services/mvp-development) page.
-
-### Frequently asked questions
-
-**How long does an MVP take to build?**
-
-With our Launch way of working, a focused first version typically takes 4 to 8 weeks. The exact timeline depends on the scope and is agreed in writing before we start. Our guide to [cost and timeline factors](https://welsolved.com/blog/software-project-cost-and-timeline-factors) explains what changes it.
-
-**What is the difference between an MVP, a prototype and a proof of concept?**
-
-A prototype shows how something might look or work, often without real functionality behind it. A proof of concept checks that something is technically possible. An MVP is a working product, small but real, that real users can use.
-
-**Do I need a technical co-founder to build an MVP?**
-
-Not necessarily. Many non-technical founders work with a team that handles design and development. What you need is clarity about the user and the problem, and the ability to make product decisions quickly.
-
-**Will the MVP code have to be thrown away?**
-
-It should not. At Welsolved we build the first version as clean, documented code that is ready to grow, so it is a foundation and not a throwaway.
-
-### Keep reading
-
-- [What decides the cost and timeline of a software projectThe factors that matter most, and how to get an estimate you can trust.](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
-- [Why design comes before development: what a UI/UX stage deliversWhat a design stage produces, and how it saves rework once building starts.](https://welsolved.com/blog/why-design-before-development)
-- [Custom software vs off-the-shelf: how to decideA plain-language guide to choosing between a ready-made tool and software built for you.](https://welsolved.com/blog/custom-software-vs-off-the-shelf)
-- [MVP development for startupsA focused first version, to test your idea with real users.](https://welsolved.com/services/mvp-development)
-
-### Tell us what you want to build.
-
-Send a few lines about your idea. We reply within 24 hours.
-
-[Start a project](https://welsolved.com/contact#contact)
-[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20mvp%20development.)
-
----
-
-# Business Process Automation: Where to Start
-
-Source: https://welsolved.com/blog/business-process-automation-where-to-start
+Source: https://welsolved.com/blog/software-requirements-document-guide
 
 Blog
 
-## Business process automation: where small teams should start
+## How to write a software requirements document, with a simple template
 
-How to pick the first task to automate, and when AI helps and when it does not.
+What to put in a requirements document, how to word it clearly, and a template you can copy.
 
-By the Welsolved team · 10 December 2026 · 4 min read
+By the Welsolved team · 10 December 2026 · 5 min read
 
-### Where should a small team start with automation?
+### What is a software requirements document?
 
-**Start with a task that is frequent, follows clear rules and is annoying to do by hand, such as copying data between tools, sending reminders or routing requests.** Automate that one first, check the result, then move to the next. Use AI only where a task needs language or judgement, not where simple rules would do.
+**A software requirements document is a written description of what a product must do, for whom, and under what limits, so that everyone building and paying for it shares the same picture.** It turns an idea into something a team can estimate, design and test.
 
-Starting small keeps the risk low and shows quickly whether automation is paying off.
+It does not have to be long or technical. A clear five-page document beats a vague fifty-page one.
 
-### What makes a good first task to automate?
+### Why write one before development starts?
 
-Check a task against four points. The more it ticks, the better the candidate.
+- **It makes estimates honest.** A team can only price what is described.
+- **It surfaces disagreements early.** Two people often imagine different products until they read the same page.
+- **It protects the budget.** Changes are easier to discuss when the starting point is written down.
+- **It gives testing a target.** You can check that each requirement is met.
 
-1. **It happens often.** A task done many times a week saves far more than one done once a month.
-2. **It follows a pattern.** If you can describe the steps and the rules clearly, a computer can follow them.
-3. **It is error-prone or slow by hand.** Re-typing data and chasing reminders are classic examples.
-4. **Nobody enjoys it.** Work people dread is work they will be glad to hand over.
+### What should it include?
 
-### When do plain rules do the job, and when does AI help?
+1. **Overview and goals.** The problem, who has it and what success looks like.
+2. **Users and roles.** Who uses the product, and what each type of person may see and do.
+3. **Features, in priority order.** Separate what must exist at launch from what can wait.
+4. **Key workflows.** Step-by-step descriptions of the main journeys, such as "a customer books and pays".
+5. **Integrations.** Other systems it must connect to, such as payments, messaging or accounting tools.
+6. **Data.** What is stored, where it comes from and who can see it, including anything personal.
+7. **Quality needs.** Expectations for speed, security, accessibility, devices and browsers supported.
+8. **Limits.** Deadline, platforms, existing technology you must keep.
+9. **Out of scope.** What the product will not do in this version.
+10. **Open questions.** Things you have not decided yet, so nobody assumes an answer.
 
-Business process automation uses software to carry out repetitive tasks without someone doing every step by hand. AI adds language models that can read, classify, summarise and draft text, so it can also handle work that fixed rules cannot.
+### How do you word requirements so they are clear?
 
-*A starting point for deciding. Real workflows often combine all three.*
+A good requirement can be tested: someone can look at the finished product and say yes or no. Vague words, such as "fast", "easy" or "modern", leave room for disagreement.
 
-| Type of task | Example | Best approach |
-| --- | --- | --- |
-| Clear and rule-based | Send a reminder the day before an appointment | Plain automation with rules |
-| Needs language understanding | Sort free-text enquiries by topic | An AI step, with checks |
-| A mistake would matter | Replying about a refund or a medical question | A person reviews before it goes out |
+*Illustrative examples of turning vague requirements into testable ones.*
 
-### Which workflows do small teams commonly automate?
-
-- **Enquiry handling:** capture a new enquiry, draft a reply for approval and book a follow-up.
-- **Reminders and confirmations:** appointments, payments due, deliveries.
-- **Data entry between tools:** make sure information is typed once and flows to the other systems.
-- **Reports:** gather figures automatically instead of building a spreadsheet by hand each week.
-- **Document handling:** read emails, PDFs and forms and turn them into structured records.
-- **Support triage:** sort and route incoming questions to the right person.
-- **Onboarding:** send the right information to a new customer or team member at the right time.
-
-### How do you prepare before automating?
-
-1. **Write down the steps** as they happen today, in order.
-2. **Mark the decisions.** Where does someone choose between options, and on what basis?
-3. **List the exceptions.** What goes wrong, and what happens then?
-4. **Count the volume.** How often does it happen, and how long does each one take?
-
-This map shows you what is really repetitive and where a person should stay involved.
-
-### Where should people stay in charge?
-
-The aim is not to replace your team. It is to take repetitive work off their plate so they can spend their time on the parts that need judgement and care. A few habits keep it safe:
-
-- Have a person review anything where a mistake would matter, such as money, health or a customer relationship.
-- Keep a log, so you can see what the automation did and why.
-- Make it easy to override or stop an automation.
-- Check the first results against real examples before trusting it at scale.
-
-To judge whether it worked, compare the time or errors before and after, using your own measurements.
-
-### How does Welsolved approach automation?
-
-We start with one workflow that costs you time, map it, decide where automation helps and where a person should stay involved, and then build it in small steps you can watch working on your real examples. See our [AI and business automation](https://welsolved.com/services/ai-automation) page for the kinds of projects we build.
-
-### Frequently asked questions
-
-**Do I need AI to automate a process?**
-
-No. Many valuable automations use plain rules, such as sending reminders or moving data between tools. AI helps when a task involves understanding or writing text, and it should be added where it earns its place.
-
-**Will automation replace my staff?**
-
-The aim is to take repetitive work off their plate so they can focus on the parts that need judgement and care. How a business uses the time it saves is its own decision.
-
-**What if the automation makes a mistake?**
-
-Plan for it. Keep a person in the loop where mistakes would matter, keep a log of what happened, and test on real examples before relying on it. Start small so any problem stays small.
-
-### Keep reading
-
-- [WhatsApp automation for business: what is possible and what to check firstWhat automation can do on WhatsApp, and the rules to check before you build it.](https://welsolved.com/blog/whatsapp-automation-for-business)
-- [Custom software vs off-the-shelf: how to decideA plain-language guide to choosing between a ready-made tool and software built for you.](https://welsolved.com/blog/custom-software-vs-off-the-shelf)
-- [What decides the cost and timeline of a software projectThe factors that matter most, and how to get an estimate you can trust.](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
-- [AI and business automationBusywork that runs itself, with people kept in charge of the decisions that matter.](https://welsolved.com/services/ai-automation)
-
-### Tell us what you want to build.
-
-Send a few lines about your idea. We reply within 24 hours.
-
-[Start a project](https://welsolved.com/contact#contact)
-[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20AI%20and%20automation.)
-
----
-
-# WhatsApp Automation for Business: What to Check
-
-Source: https://welsolved.com/blog/whatsapp-automation-for-business
-
-Blog
-
-## WhatsApp automation for business: what is possible and what to check first
-
-What automation can do on WhatsApp, and the rules to check before you build it.
-
-By the Welsolved team · 10 December 2026 · 4 min read
-
-### What can WhatsApp automation do for a business?
-
-**WhatsApp automation can send confirmations and reminders, answer common questions and collect details before a person takes over.** Done properly it uses the official WhatsApp Business Platform, which comes with rules from Meta about opt-in, message templates and human hand-off.
-
-This guide explains what is realistic, and the rules to read before you build. Those rules are Meta's, and they can change, so treat the links in this article as the source of truth.
-
-### What is realistic to automate?
-
-- **Confirmations and reminders** for bookings, orders and payments.
-- **Answers to common questions**, such as opening hours, prices of a service you offer and how to book.
-- **Collecting details** before a person takes over, so the first reply already has the information it needs.
-- **Routing** a conversation to the right person or team.
-- **Updates** such as delivery status or appointment changes.
-
-A good rule: automate the predictable parts, and hand anything unusual or sensitive to a person.
-
-### What is the official route?
-
-Meta lists the WhatsApp Business App and the WhatsApp Business Platform as separate products in its [WhatsApp Business policy](https://whatsappbusiness.com/policy/). The Platform is the route Meta provides for connecting software to WhatsApp, and Meta's own product page describes it as enterprise-level WhatsApp APIs. Developer documentation is at [developers.facebook.com](https://developers.facebook.com/docs/whatsapp/overview).
-
-If a tool promises WhatsApp automation by working around the official route, read Meta's terms carefully before relying on it, because it may put your business number at risk.
-
-### Which rules should you check before building?
-
-When we checked Meta's WhatsApp Business policy, which showed a last-updated date of 23 September 2026, these were the key points. Read the current policy before you build, because it can change.
-
-- **Opt-in.** A business may only contact people on WhatsApp if they gave their number or username and the business received their opt-in permission. Meta's developer overview says to get opt-in before sending message templates.
-- **Message templates.** Templates are messages you prepare in advance, and they generally need approval before use. The policy says businesses may only start a conversation with an approved template.
-- **The customer service window.** After a customer messages you, a 24-hour window opens and resets with each new customer message. Inside that window you can reply without a template.
-- **Automation and human hand-off.** Automation is allowed when responding within the window, but there must be prompt, clear and direct ways to reach a person.
-- **Opt-out.** Businesses must respect requests to block, stop or opt out of messages.
-
-Costs and limits are also set by Meta and can change, so check the current documentation when you plan.
-
-### How do you design a good WhatsApp flow?
-
-- **Keep messages short** and make each one do one thing.
-- **Offer a person early.** Always make it clear how to reach someone, and make the hand-off real.
-- **Handle "I did not understand".** A graceful fallback is better than a wrong answer.
-- **Connect your other tools.** Calendar, CRM or spreadsheet, so a booking in one place appears in the others.
-- **Treat chat content as personal data.** Decide what you store, who can see it and how long you keep it.
-
-### How does Welsolved approach WhatsApp automation?
-
-Messaging platforms have their own rules on opt-in and message templates, and we design within them. Our [AI and business automation](https://welsolved.com/services/ai-automation) page describes messaging flows, with a hand-off to a person when needed. To start, [send us a brief](https://welsolved.com/contact#contact) with the conversation you want to automate.
-
-### Frequently asked questions
-
-**Do I need the official WhatsApp Business Platform?**
-
-To connect your own software to WhatsApp in the way Meta supports, the Business Platform is the route Meta provides. If a tool works around it, read Meta's terms first, since breaking the rules can put your number at risk.
-
-**Can customers opt out of automated messages?**
-
-Yes, and you must respect it. Meta's policy says businesses must honour requests to block, stop or opt out of messages, so build an easy way to do it into the flow.
-
-**Can a person take over from the automation?**
-
-Yes, and Meta's policy expects it: automation is allowed, but there must be prompt, clear and direct ways to reach a person. Design the hand-off from the start.
-
-**Where can I read the current rules?**
-
-In Meta's [WhatsApp Business policy](https://whatsappbusiness.com/policy/) and its [developer documentation](https://developers.facebook.com/docs/whatsapp/overview). Those pages are the source of truth.
-
-### Keep reading
-
-- [Business process automation: where small teams should startHow to pick the first task to automate, and when AI helps and when it does not.](https://welsolved.com/blog/business-process-automation-where-to-start)
-- [What decides the cost and timeline of a software projectThe factors that matter most, and how to get an estimate you can trust.](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
-- [How to scope an MVP: what to build first and what to leave outA practical way to decide what goes into the first version of your product.](https://welsolved.com/blog/how-to-scope-an-mvp)
-- [AI and business automationBusywork that runs itself, with people kept in charge of the decisions that matter.](https://welsolved.com/services/ai-automation)
-
-### Tell us what you want to build.
-
-Send a few lines about your idea. We reply within 24 hours.
-
-[Start a project](https://welsolved.com/contact#contact)
-[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20AI%20and%20automation.)
-
----
-
-# Why Design Comes Before Development
-
-Source: https://welsolved.com/blog/why-design-before-development
-
-Blog
-
-## Why design comes before development: what a UI/UX stage delivers
-
-What a design stage produces, and how it saves rework once building starts.
-
-By the Welsolved team · 10 December 2026 · 3 min read
-
-### Why does design come before development?
-
-**A design stage turns an idea into something you can click and test before any code is written, so wrong assumptions are fixed on screens instead of in finished software.** It is usually cheaper to change a design than to change a built product.
-
-Design is not decoration. It decides whether people can use your product without help.
-
-### What is the difference between UX and UI?
-
-**UX (user experience) design** decides how a product works: who it is for, what people need to do and the steps that get them there. **UI (user interface) design** decides how it looks and feels, including layout, typography, colour, buttons and the set of reusable components that keeps every screen consistent. Together they decide whether people can use your product without help.
-
-### What does a design stage deliver?
-
-1. **Understanding.** Who the users are, what they need and what limits the project, written down.
-2. **User flows.** The steps people take to reach their goal.
-3. **Wireframes.** Simple layouts that set out where everything goes before colour and style are added.
-4. **A clickable prototype.** Something you and your users can try before any code exists.
-5. **Visual design.** The finished look of the screens for web, mobile and admin.
-6. **A design system.** Reusable components, colours and type styles so the product stays consistent as it grows.
-7. **Hand-off files.** Design files and specifications ready for developers.
-
-### How is a design tested before building?
-
-A clickable prototype lets real people try the product and show where they hesitate or get lost. Even a small round of testing with a handful of people tends to reveal the biggest problems. Findings often send the designer back to improve earlier stages, which is exactly the point: that is far cheaper than discovering the same problems in finished code.
-
-### What does design prevent?
-
-- **Rework.** Changing a screen is quick. Changing built features is slow.
-- **Scope creep.** A prototype shows what the product really needs, so extra features are easier to spot.
-- **Features nobody uses.** Testing shows what people actually reach for.
-- **Disagreements inside the team.** A prototype settles "how should this work?" with something concrete.
-
-### How much design do you need at each stage?
-
-*General guidance, not a rule.*
-
-| Stage | What to design |
+| Vague | Clearer |
 | --- | --- |
-| An idea | The core flow and a clickable prototype to test it |
-| An MVP | The core screens, designed carefully and checked before development. See [how to scope an MVP](https://welsolved.com/blog/how-to-scope-an-mvp). |
-| A growing product | A design system across web, mobile and admin, so new features stay consistent |
+| The app should be fast. | The search results screen shows results within an agreed time on a typical mobile connection. |
+| Users can manage their account. | A signed-in user can change their name, email address and password, and can delete their account. |
+| It should be secure. | Passwords are never stored in readable form, all traffic uses HTTPS, and staff can only see the data their role allows. |
+| Admins can see reports. | An admin can view the number of new sign-ups per week, filtered by date range, and export it as a spreadsheet. |
 
-### How does Welsolved handle design?
+For features, a short "user story" often helps: "As a [type of user], I want to [do something], so that [reason]." Add the conditions that must be true for it to count as done.
 
-Our designers work alongside the engineers who build the product. You can use the design on its own or have us build it too, in which case nothing is lost in hand-over. Every design file is handed over to you at the end. Read more on our [UI/UX design](https://welsolved.com/services/ui-ux-design) page.
+### What does a simple template look like?
+
+Copy this outline into a document and fill it in. Leave a line as "to be decided" if you do not know yet, rather than guessing.
+
+- **1. Overview:** the problem, the users, the goal
+- **2. Users and roles:** who they are and what each can do
+- **3. Must-have features:** a short list, each with what "done" means
+- **4. Nice-to-have features:** things for later
+- **5. Main workflows:** numbered steps for each key journey
+- **6. Integrations:** systems to connect, and what data moves between them
+- **7. Data and privacy:** what is stored and who may see it
+- **8. Quality needs:** speed, security, accessibility, supported devices
+- **9. Constraints:** deadline, platforms, existing technology
+- **10. Out of scope:** what is not in this version
+- **11. Open questions:** what still needs a decision, and who decides
+
+### What mistakes should you avoid?
+
+- **Describing the solution instead of the problem.** "Add a dashboard" is less useful than "managers need to see late orders at a glance".
+- **Listing everything as a must-have.** If everything is a priority, nothing is.
+- **Leaving out the unglamorous parts.** Sign-in, roles, error handling, backups and admin tools take real time.
+- **Treating it as fixed forever.** Update it when decisions change, and keep the latest version where everyone can find it.
+- **Writing it alone.** The people who will use the product should read it.
+
+### Do you need a finished document to start with Welsolved?
+
+No. Every project starts with a free call and a written plan, and we agree the scope, timeline and cost before building starts. A rough brief is enough to begin the conversation, and we help turn it into a plan. You can [send us your brief](https://welsolved.com/contact#contact) in a few lines, or read about our [custom software development](https://welsolved.com/services/custom-software-development) work.
 
 ### Frequently asked questions
 
-**Can I skip design for an MVP?**
+**How long should a requirements document be?**
 
-You can skip a lot of polish, but not the thinking. The core screens should still be designed and checked before development, because that is where a small amount of work prevents a large amount of rework.
+As short as it can be while removing guesswork. A small product may need only a few pages. Longer documents are not better: they are harder to keep accurate.
 
-**Do I own the design files?**
+**Who should write the requirements?**
 
-With Welsolved, yes. Every design file is handed over to you at the end of the project. Whatever provider you choose, confirm this in writing before you start.
+The person who understands the business problem should lead, with input from the people who will use the product. A development team can help turn rough ideas into clear requirements and flag missing pieces.
 
-**Does design slow down the project?**
+**What is the difference between a requirements document and a product roadmap?**
 
-It adds a stage at the start, but it usually saves more time than it costs by finding problems before they are built. Our guide to [cost and timeline factors](https://welsolved.com/blog/software-project-cost-and-timeline-factors) covers this in more detail.
+A requirements document describes what a specific version of the product must do. A roadmap describes the order in which larger pieces of work are planned over time.
+
+**Can requirements change during development?**
+
+Yes, and they usually do. What matters is that changes are written down and their effect on time and cost is discussed before the work goes ahead.
 
 ### Keep reading
 
+- [How to choose a software development company: what to check before you signA practical checklist for comparing software teams, and the questions that reveal the most.](https://welsolved.com/blog/how-to-choose-a-software-development-company)
 - [How to scope an MVP: what to build first and what to leave outA practical way to decide what goes into the first version of your product.](https://welsolved.com/blog/how-to-scope-an-mvp)
 - [What decides the cost and timeline of a software projectThe factors that matter most, and how to get an estimate you can trust.](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
-- [Flutter vs React Native vs native: which should you build your app with?What each approach is good at, where each struggles, and how to choose for your app.](https://welsolved.com/blog/flutter-vs-react-native-vs-native)
+- [Custom software developmentSoftware designed around the way your business works, built by the small team you talk to.](https://welsolved.com/services/custom-software-development)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20custom%20software.)
+
+---
+
+# 12 UX Mistakes That Make People Give Up on Your App
+
+Source: https://welsolved.com/blog/ux-mistakes-that-make-people-give-up
+
+Blog
+
+## 12 UX mistakes that make people give up on your app or website, and how to fix them
+
+Common design problems that send users away, and what to do about each one.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### Why do people give up on apps and websites?
+
+**People give up when they cannot tell what to do next, when something takes more effort than it seems worth, or when the product fails to respond clearly to what they did.** Most of these problems come from a small set of repeat mistakes, and most can be found by watching a handful of real people use the product.
+
+### What are the twelve mistakes, and how do you fix them?
+
+*Common problems and straightforward fixes.*
+
+| Mistake | What it looks like | Fix |
+| --- | --- | --- |
+| 1. Unclear purpose | The first screen does not say what the product does or who it is for | Lead with one plain sentence and one clear next action |
+| 2. Forcing sign-up too early | Account creation before any value | Let people try or see something first when you can |
+| 3. Long, demanding forms | Many required fields, unclear rules | Ask only what you need now, explain why and show rules up front |
+| 4. Confusing navigation | Menus in unexpected places, labels that mean something only to your team | Use familiar patterns and words your users use |
+| 5. No feedback | Tapping a button and nothing seems to happen | Show loading, progress and confirmation |
+| 6. Unhelpful error messages | "Error 500" or messages that blame the user | Say what went wrong and how to fix it, in plain words |
+| 7. No way back | No undo, no confirmation before deleting, no cancel | Offer undo, confirm destructive actions and make exits obvious |
+| 8. Too many choices | Screens crowded with options of equal weight | Show the main action prominently and tuck away the rest |
+| 9. Inconsistency | The same thing looks or behaves differently on different screens | Use a design system with shared components |
+| 10. Small or crowded tap targets | Buttons too small or too close together on a phone | Make controls comfortably large and spaced, and test on real devices |
+| 11. Hard-to-read text | Low contrast, tiny type, text over busy images | Use sufficient contrast and readable sizes |
+| 12. Never testing with real users | The team assumes everyone sees it as they do | Watch a few real people try the main task, then fix what you see |
+
+### Which principles sit behind these fixes?
+
+Jakob Nielsen's ten usability heuristics, published by Nielsen Norman Group, are a widely used checklist for reviewing a design. Their names are: visibility of system status; match between the system and the real world; user control and freedom; consistency and standards; error prevention; recognition rather than recall; flexibility and efficiency of use; aesthetic and minimalist design; help users recognize, diagnose and recover from errors; and help and documentation. You can read each one, with examples, in the [original article](https://www.nngroup.com/articles/ten-usability-heuristics/).
+
+Several of the mistakes above map directly to them. For example, "no feedback" is a problem of visibility of system status, and "no way back" is a problem of user control and freedom.
+
+### Where does accessibility fit in?
+
+Accessibility means that people with different abilities, devices and situations can use your product. It also helps everyone: clear contrast and large controls are easier for anyone in bright sunlight. The [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/), a W3C Recommendation published on 12 December 2024, set out how to make web content more accessible. Use it as a reference when you design and test, and consider legal requirements that apply to your market.
+
+### How do you find these problems in your own product?
+
+1. **Pick the main task,** such as "book an appointment" or "create an invoice".
+2. **Ask a few people** who have not seen the product to try it, while you watch and stay quiet.
+3. **Write down** where they hesitate, misread or get stuck.
+4. **Fix the biggest problems first,** then test again.
+
+Even a small round of testing with a handful of people tends to show the biggest problems.
+
+### How does Welsolved approach UX?
+
+We design the flows, wireframes and visual design, build a design system and test clickable prototypes with real people before development starts. Designs are handed over, or built by us. Read more on our [UI/UX design](https://welsolved.com/services/ui-ux-design) page.
+
+### Frequently asked questions
+
+**What is the most common UX mistake?**
+
+Not testing with real users. Most other mistakes are easy to find once you watch a few people use the product.
+
+**How many people do I need to test with?**
+
+A handful of people can reveal the most serious problems in a flow. Test again after fixing them, and test with each important type of user.
+
+**Does good UX mean a minimalist design?**
+
+Not necessarily. Good UX means people can do what they came to do without confusion. Sometimes that means fewer elements, and sometimes it means clearer ones.
+
+**Is UX the same as UI?**
+
+No. UX covers how the product works and feels to use. UI covers how it looks. Both matter, and good visuals cannot rescue a confusing flow.
+
+### Keep reading
+
+- [Why design comes before development: what a UI/UX stage deliversWhat a design stage produces, and how it saves rework once building starts.](https://welsolved.com/blog/why-design-before-development)
+- [How to design a SaaS dashboard that people actually understandStart from the questions users ask, not from the data you happen to have.](https://welsolved.com/blog/saas-dashboard-design-principles)
+- [Wireframe vs prototype vs UI design: what each one is forThe design deliverables people confuse, and the order in which they usually appear.](https://welsolved.com/blog/wireframe-vs-prototype-vs-ui-design)
 - [UI/UX designDesigned and tested before we write code, so you build the right thing once.](https://welsolved.com/services/ui-ux-design)
 
 ### Tell us what you want to build.
@@ -2497,6 +3896,215 @@ Send a few lines about your idea. We reply within 24 hours.
 
 [Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20UI%2FUX%20design.)
+
+---
+
+# What Is an API and Why Does Your Business Need One?
+
+Source: https://welsolved.com/blog/what-is-an-api-guide
+
+Blog
+
+## What is an API, and why does your business need one?
+
+A plain-language explanation of APIs, with business examples and a short checklist.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### What is an API?
+
+**An API (application programming interface) is a defined way for one piece of software to ask another for information or to perform an action.** It is the agreed set of requests one system accepts, and the answers it sends back.
+
+When your website shows a payment form, a map or a delivery status, an API is usually doing the work behind it.
+
+### How does an API work?
+
+A common way to picture it is a restaurant. You do not walk into the kitchen. You tell the waiter what you want, the waiter takes the order to the kitchen and brings back the result. The API is the waiter: a fixed way of asking, and a predictable way of answering.
+
+1. **Request.** One system sends a request, for example "get the status of order 123".
+2. **Check.** The other system checks who is asking and whether they are allowed.
+3. **Action.** It looks up the data or performs the action.
+4. **Response.** It sends back the result, often in a structured format such as JSON, or an error that says what went wrong.
+
+Many web APIs follow a style called REST, which uses ordinary web addresses and requests. Some services also send "webhooks": the other system calls you when something happens, such as a payment succeeding.
+
+### Where do businesses use APIs?
+
+- **Payments.** Your checkout talks to a payment provider's API instead of handling card details itself.
+- **Messaging.** Software sends messages and receives replies through a messaging platform. Meta's WhatsApp Business Platform, for example, is described as enterprise-level WhatsApp APIs (see our guide to [WhatsApp automation for business](https://welsolved.com/blog/whatsapp-automation-for-business)).
+- **Accounting and CRM.** A new order creates an invoice and a customer record without anyone retyping it.
+- **Maps and location.** A delivery app shows routes and addresses from a mapping service.
+- **Your own app.** A mobile app and a website both fetch data from your own backend through an API.
+
+### Why does it matter for your business?
+
+- **Connected systems.** Data is entered once and flows where it is needed, which saves time and reduces mistakes.
+- **One backend, many front ends.** The same API can serve a website, a mobile app and an admin panel.
+- **Using specialists.** You can use a payment or messaging service instead of building one.
+- **Room to grow.** Partners or customers can connect to your product later if you offer an API.
+
+Apps need more than screens. They need a backend: the server, database and APIs that store data, handle accounts and send notifications. A complete project covers the app and the backend together.
+
+### What should you check before relying on an API?
+
+- **Documentation.** Is it clear, complete and up to date?
+- **Cost.** Is there a fee per request, a monthly plan or a free tier with limits? Estimate it at your expected volume.
+- **Limits.** Are there caps on how many requests you can send per minute or per day?
+- **Reliability.** Does the provider publish uptime or a status page, and what happens to your product when the API is down?
+- **Changes.** How are changes announced, and are old versions kept working for a while?
+- **Terms.** Are there rules about what you may do with the data?
+
+Plan for the day the API is unavailable: show a clear message, retry later and avoid losing the customer's work.
+
+### How do you keep an API secure?
+
+- **Use HTTPS** for every request.
+- **Keep keys secret.** Never put secret keys in code that runs in a browser or mobile app, or in a public repository.
+- **Give the least access needed.** A key that only reads data should not be able to delete it.
+- **Check who is asking** on every request, and what they are allowed to do.
+- **Limit and log requests** so that abuse is noticed and slowed down.
+- **Keep learning.** The [OWASP Top 10](https://owasp.org/www-project-top-ten/) describes itself as a standard awareness document for developers and web application security, and is a good starting point for any team.
+
+### Frequently asked questions
+
+**Do I need to build my own API?**
+
+If you have an app and a website, or want other systems to connect to your product, you will almost certainly have one, even if only for your own use. Offering a public API to outside developers is a separate decision.
+
+**What is the difference between an API and an integration?**
+
+An API is the interface a system offers. An integration is the connection you build between two systems, usually by using their APIs.
+
+**What is the difference between REST and GraphQL?**
+
+Both are ways to design web APIs. REST exposes many addresses, each returning a defined set of data. GraphQL lets the caller ask for exactly the fields it wants from a single address. Which suits you depends on your data and your clients.
+
+**Are APIs free?**
+
+Some are, often with limits. Many charge per request or by plan, so check the pricing at your expected volume before you build around one.
+
+### Keep reading
+
+- [What is SaaS? A plain-language guide for business ownersWhat SaaS means, how it compares with other cloud models, and what it takes to build one.](https://welsolved.com/blog/what-is-saas-guide-for-business-owners)
+- [WhatsApp automation for business: what is possible and what to check firstWhat automation can do on WhatsApp, and the rules to check before you build it.](https://welsolved.com/blog/whatsapp-automation-for-business)
+- [An application deployment checklist: 10 things to check before you go liveWhat to check before, during and right after you release to real users.](https://welsolved.com/blog/application-deployment-checklist)
+- [Custom software developmentSoftware designed around the way your business works, built by the small team you talk to.](https://welsolved.com/services/custom-software-development)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20custom%20software.)
+
+---
+
+# What Is SaaS? A Guide for Business Owners
+
+Source: https://welsolved.com/blog/what-is-saas-guide-for-business-owners
+
+Blog
+
+## What is SaaS? A plain-language guide for business owners
+
+What SaaS means, how it compares with other cloud models, and what it takes to build one.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### What does SaaS mean?
+
+**SaaS stands for software as a service: software you use over the internet, usually through a web browser or app, and usually paid for by subscription, while the provider runs and maintains it.** You do not install or host it yourself.
+
+Email services, online accounting tools and project boards are everyday examples. Most businesses use several SaaS products, and some build their own to sell.
+
+### How is SaaS different from PaaS and IaaS?
+
+The US National Institute of Standards and Technology (NIST) describes cloud computing as having three service models, and its definition ([NIST SP 800-145](https://csrc.nist.gov/pubs/sp/800/145/final)) names them software as a service, platform as a service and infrastructure as a service. In plain terms, they differ in how much the provider manages for you.
+
+*A simplified comparison in everyday language.*
+
+| Model | What you get | Who it suits |
+| --- | --- | --- |
+| SaaS (software) | A finished application you sign in to and use | Anyone who wants a ready-made tool |
+| PaaS (platform) | A place to run your own application, with the servers and runtime handled for you | Teams building software who do not want to manage servers |
+| IaaS (infrastructure) | Raw computing, storage and networking that you configure yourself | Teams that want maximum control and can run it |
+
+### How does a SaaS product work behind the scenes?
+
+- **One application, many customers.** Most SaaS products run one shared application for many customers, with each customer's data kept separate. This is often called multi-tenancy.
+- **Accounts and roles.** People sign in, and what they can see depends on their role, such as admin or member.
+- **Subscriptions and billing.** The product knows who has paid for what, and can change access when plans change.
+- **Hosting and monitoring.** The provider keeps the service running, backed up and updated.
+- **Updates for everyone.** New features reach all customers without each one installing anything.
+
+### How is SaaS usually priced?
+
+Common patterns are a flat subscription, a price per user, tiers with different features, or charges based on how much you use. Prices and terms differ widely between products, so compare what you pay at your expected size, not just the starting price. Also check what happens to your data if you stop paying.
+
+### What are the advantages and trade-offs?
+
+**Advantages:**
+
+- You can start quickly, often the same day.
+- There is nothing to install, host or patch yourself.
+- Costs are spread over time instead of paid up front.
+- Updates arrive automatically.
+
+**Trade-offs:**
+
+- You adapt to the product, within its limits.
+- Subscription costs can grow with users or features.
+- You depend on the vendor for pricing, features and availability.
+- Moving your data to another product later can be hard, so check export options early.
+
+When a ready-made tool stops fitting, our guide to [custom software vs off-the-shelf](https://welsolved.com/blog/custom-software-vs-off-the-shelf) helps you decide what to do next.
+
+### What does it take to build your own SaaS product?
+
+Many founders build SaaS because they have found a problem that many businesses share. A real product needs more than its main feature:
+
+- sign-up, sign-in and password recovery
+- roles and permissions
+- subscription and billing logic
+- an admin side for your own team to support customers
+- security, backups and monitoring
+- a way to update the product without breaking customers' work
+
+The sensible route is to launch a focused first version, learn from real users and grow from there. See [how to scope an MVP](https://welsolved.com/blog/how-to-scope-an-mvp).
+
+We build web applications and SaaS products, with accounts, subscriptions and an admin side, from first version to growth. Read more on our [custom software development](https://welsolved.com/services/custom-software-development) page.
+
+### Frequently asked questions
+
+**Is SaaS the same as cloud computing?**
+
+SaaS is one kind of cloud service. Cloud computing is the broader idea of using computing resources over the internet. NIST describes three service models: software, platform and infrastructure as a service.
+
+**Is SaaS secure?**
+
+It can be, but it depends on the provider. Look at how they handle access control, encryption, backups and incident response, and ask where your data is stored and who can access it.
+
+**Should I buy SaaS or build my own?**
+
+Buy when a good product fits your process. Build when no product fits, when your process is what sets you apart, or when you want to sell the software yourself. Many businesses use ready-made tools for common needs and build only what is specific to them.
+
+**What is the difference between SaaS and a web application?**
+
+A web application is any application you use through a browser. SaaS describes how it is delivered and paid for: hosted by the provider, usually on subscription, for many customers. Most SaaS products are web applications.
+
+### Keep reading
+
+- [Custom software vs off-the-shelf: how to decideA plain-language guide to choosing between a ready-made tool and software built for you.](https://welsolved.com/blog/custom-software-vs-off-the-shelf)
+- [What is an API, and why does your business need one?A plain-language explanation of APIs, with business examples and a short checklist.](https://welsolved.com/blog/what-is-an-api-guide)
+- [Cloud hosting vs VPS vs serverless: which should a startup choose?The main ways to run an application, and how to choose without over-engineering.](https://welsolved.com/blog/cloud-hosting-vs-vps-vs-serverless)
+- [Custom software developmentSoftware designed around the way your business works, built by the small team you talk to.](https://welsolved.com/services/custom-software-development)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20custom%20software.)
 
 ---
 
@@ -2585,9 +4193,10 @@ It tends to become slower, less secure and harder to change, and the cost of cat
 
 ### Keep reading
 
+- [Cloud hosting vs VPS vs serverless: which should a startup choose?The main ways to run an application, and how to choose without over-engineering.](https://welsolved.com/blog/cloud-hosting-vs-vps-vs-serverless)
+- [An application deployment checklist: 10 things to check before you go liveWhat to check before, during and right after you release to real users.](https://welsolved.com/blog/application-deployment-checklist)
+- [What to do when your production application goes downA plan to follow when everything is on fire, written for the people who must decide quickly.](https://welsolved.com/blog/what-to-do-when-production-goes-down)
 - [What decides the cost and timeline of a software projectThe factors that matter most, and how to get an estimate you can trust.](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
-- [Custom software vs off-the-shelf: how to decideA plain-language guide to choosing between a ready-made tool and software built for you.](https://welsolved.com/blog/custom-software-vs-off-the-shelf)
-- [How to scope an MVP: what to build first and what to leave outA practical way to decide what goes into the first version of your product.](https://welsolved.com/blog/how-to-scope-an-mvp)
 - [Software maintenance and cloud supportLooked after long after launch day.](https://welsolved.com/services/cloud-support)
 
 ### Tell us what you want to build.
@@ -2596,3 +4205,381 @@ Send a few lines about your idea. We reply within 24 hours.
 
 [Start a project](https://welsolved.com/contact#contact)
 [Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20software%20support.)
+
+---
+
+# What to Do When Your Production App Goes Down
+
+Source: https://welsolved.com/blog/what-to-do-when-production-goes-down
+
+Blog
+
+## What to do when your production application goes down
+
+A plan to follow when everything is on fire, written for the people who must decide quickly.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### What should you do when your application goes down?
+
+**Confirm the problem and how many people it affects, tell users and your team what you know, look for a recent change and undo it if it is the likely cause, restore service before hunting for the deep cause, check that data is safe, and review what happened once things are stable.**
+
+The aim during an outage is to restore service quickly and safely, not to find someone to blame. Prepare before it happens, because it is much harder to think clearly in the middle of one.
+
+### What are the steps, in order?
+
+1. **Confirm and scope.** Is it down for everyone or for some people? Which parts are affected: the whole product, one feature or one region? Check from outside your own network.
+2. **Name someone in charge.** One person coordinates, so that people do not duplicate work or make conflicting changes.
+3. **Communicate early.** Post a short, honest status message for users, and update your team. Say what is affected, that you are working on it and when you will update again.
+4. **Look at what changed.** Recent releases, configuration changes, certificate or domain renewals and traffic spikes are the most common triggers.
+5. **Restore service first.** If a recent release is the likely cause, roll it back. If a component has failed, restart or replace it. Fix the root cause afterwards.
+6. **Protect the data.** Avoid actions that could lose or corrupt data. If you are unsure, pause and check backups before acting.
+7. **Verify recovery.** Run the main flows yourself and watch the monitoring before you declare it fixed.
+8. **Close the loop.** Tell users it is resolved and, if they were affected, what it meant for them.
+
+### What are the common causes, and what should you check first?
+
+*Typical first checks. Your system may differ.*
+
+| Possible cause | First check |
+| --- | --- |
+| A recent release | Did errors begin right after a deployment? Consider a rollback. |
+| Expired certificate or domain | Check expiry dates and what the browser reports. |
+| DNS problem | Check that the domain points where it should, and that your DNS provider is healthy. |
+| Full storage or exhausted memory | Check disk space and resource graphs on servers and databases. |
+| Database trouble | Check connections, slow queries and the database's own status. |
+| Third-party service outage | Check the provider's status page, and whether your product copes when it is unavailable. |
+| Expired key or credentials | Look for authorisation errors in the logs after a key, token or password change. |
+| A traffic spike or attack | Check request volume, and whether protection or scaling settings are in place. |
+
+### What can you prepare now?
+
+- **Monitoring and alerts** that tell you before your users do. See our [deployment checklist](https://welsolved.com/blog/application-deployment-checklist).
+- **A short runbook:** who to call, where the logs are, how to roll back and how to restore from backup.
+- **Tested backups,** and knowledge of how long a restore takes.
+- **A place to post status,** such as a simple status page or a pinned message, and a template for what to say.
+- **A named owner and a backup** for incidents, with contact details everyone can find.
+- **Accounts in your name,** so that you can act when your provider or contractor is unavailable.
+
+### What should you do afterwards?
+
+Within a few days of recovery, hold a short, blameless review. Write down what happened, when it was noticed, what was done, what worked and what did not. Then choose a small number of concrete improvements, such as a new alert, a faster rollback or a clearer runbook, and give each an owner and a date. Over time, these small fixes make outages rarer and shorter.
+
+### How does Welsolved help?
+
+Our Partner way of working covers hosting and monitoring, fixes and updates, backups and recovery planning, and runs month to month, so you can cancel any time. If you are not sure who would fix your product today if it broke, we start with a review of how it runs and tell you honestly what we find. See our [software maintenance and cloud support](https://welsolved.com/services/cloud-support) page and our guide to [what maintenance includes](https://welsolved.com/blog/what-software-maintenance-includes).
+
+### Frequently asked questions
+
+**Should I fix the cause or restore service first?**
+
+Restore service first whenever you safely can, for example by rolling back a release. Then investigate the cause calmly. Users care most about getting back in.
+
+**How do I tell customers about an outage?**
+
+Promptly and honestly. Say what is affected, that you are working on it and when you will give the next update. Avoid guessing at causes or promising fixed times you cannot guarantee.
+
+**What is a post-incident review?**
+
+A short meeting and written note after an incident to understand what happened and how to prevent or shorten the next one. Good reviews focus on systems and processes, not blame.
+
+**Can I prevent all outages?**
+
+No. You can make them less likely and shorter with testing, monitoring, backups and practice. Plan for failure, so that a bad day stays a small one.
+
+### Keep reading
+
+- [An application deployment checklist: 10 things to check before you go liveWhat to check before, during and right after you release to real users.](https://welsolved.com/blog/application-deployment-checklist)
+- [What software maintenance and cloud support actually includeWhat happens after launch, and what you should expect from ongoing support.](https://welsolved.com/blog/what-software-maintenance-includes)
+- [Cloud hosting vs VPS vs serverless: which should a startup choose?The main ways to run an application, and how to choose without over-engineering.](https://welsolved.com/blog/cloud-hosting-vs-vps-vs-serverless)
+- [Software maintenance and cloud supportLooked after long after launch day.](https://welsolved.com/services/cloud-support)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20software%20support.)
+
+---
+
+# WhatsApp Automation for Business: What to Check
+
+Source: https://welsolved.com/blog/whatsapp-automation-for-business
+
+Blog
+
+## WhatsApp automation for business: what is possible and what to check first
+
+What automation can do on WhatsApp, and the rules to check before you build it.
+
+By the Welsolved team · 10 December 2026 · 4 min read
+
+### What can WhatsApp automation do for a business?
+
+**WhatsApp automation can send confirmations and reminders, answer common questions and collect details before a person takes over.** Done properly it uses the official WhatsApp Business Platform, which comes with rules from Meta about opt-in, message templates and human hand-off.
+
+This guide explains what is realistic, and the rules to read before you build. Those rules are Meta's, and they can change, so treat the links in this article as the source of truth.
+
+### What is realistic to automate?
+
+- **Confirmations and reminders** for bookings, orders and payments.
+- **Answers to common questions**, such as opening hours, prices of a service you offer and how to book.
+- **Collecting details** before a person takes over, so the first reply already has the information it needs.
+- **Routing** a conversation to the right person or team.
+- **Updates** such as delivery status or appointment changes.
+
+A good rule: automate the predictable parts, and hand anything unusual or sensitive to a person.
+
+### What is the official route?
+
+Meta lists the WhatsApp Business App and the WhatsApp Business Platform as separate products in its [WhatsApp Business policy](https://whatsappbusiness.com/policy/). The Platform is the route Meta provides for connecting software to WhatsApp, and Meta's own product page describes it as enterprise-level WhatsApp APIs. Developer documentation is at [developers.facebook.com](https://developers.facebook.com/docs/whatsapp/overview).
+
+If a tool promises WhatsApp automation by working around the official route, read Meta's terms carefully before relying on it, because it may put your business number at risk.
+
+### Which rules should you check before building?
+
+When we checked Meta's WhatsApp Business policy, which showed a last-updated date of 23 September 2026, these were the key points. Read the current policy before you build, because it can change.
+
+- **Opt-in.** A business may only contact people on WhatsApp if they gave their number or username and the business received their opt-in permission. Meta's developer overview says to get opt-in before sending message templates.
+- **Message templates.** Templates are messages you prepare in advance, and they generally need approval before use. The policy says businesses may only start a conversation with an approved template.
+- **The customer service window.** After a customer messages you, a 24-hour window opens and resets with each new customer message. Inside that window you can reply without a template.
+- **Automation and human hand-off.** Automation is allowed when responding within the window, but there must be prompt, clear and direct ways to reach a person.
+- **Opt-out.** Businesses must respect requests to block, stop or opt out of messages.
+
+Costs and limits are also set by Meta and can change, so check the current documentation when you plan.
+
+### How do you design a good WhatsApp flow?
+
+- **Keep messages short** and make each one do one thing.
+- **Offer a person early.** Always make it clear how to reach someone, and make the hand-off real.
+- **Handle "I did not understand".** A graceful fallback is better than a wrong answer.
+- **Connect your other tools.** Calendar, CRM or spreadsheet, so a booking in one place appears in the others.
+- **Treat chat content as personal data.** Decide what you store, who can see it and how long you keep it.
+
+### How does Welsolved approach WhatsApp automation?
+
+Messaging platforms have their own rules on opt-in and message templates, and we design within them. Our [AI and business automation](https://welsolved.com/services/ai-automation) page describes messaging flows, with a hand-off to a person when needed. To start, [send us a brief](https://welsolved.com/contact#contact) with the conversation you want to automate.
+
+### Frequently asked questions
+
+**Do I need the official WhatsApp Business Platform?**
+
+To connect your own software to WhatsApp in the way Meta supports, the Business Platform is the route Meta provides. If a tool works around it, read Meta's terms first, since breaking the rules can put your number at risk.
+
+**Can customers opt out of automated messages?**
+
+Yes, and you must respect it. Meta's policy says businesses must honour requests to block, stop or opt out of messages, so build an easy way to do it into the flow.
+
+**Can a person take over from the automation?**
+
+Yes, and Meta's policy expects it: automation is allowed, but there must be prompt, clear and direct ways to reach a person. Design the hand-off from the start.
+
+**Where can I read the current rules?**
+
+In Meta's [WhatsApp Business policy](https://whatsappbusiness.com/policy/) and its [developer documentation](https://developers.facebook.com/docs/whatsapp/overview). Those pages are the source of truth.
+
+### Keep reading
+
+- [Business process automation: where small teams should startHow to pick the first task to automate, and when AI helps and when it does not.](https://welsolved.com/blog/business-process-automation-where-to-start)
+- [How to automate customer enquiries and follow-ups without losing the personal touchA practical workflow for handling enquiries faster, with the human parts kept human.](https://welsolved.com/blog/automate-customer-enquiries-and-follow-ups)
+- [AI chatbot vs AI agent: what is the difference, and which does your business need?Three terms that are often mixed up, how they differ, and when each makes sense.](https://welsolved.com/blog/ai-chatbot-vs-ai-agent)
+- [AI and business automationBusywork that runs itself, with people kept in charge of the decisions that matter.](https://welsolved.com/services/ai-automation)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20AI%20and%20automation.)
+
+---
+
+# Why Design Comes Before Development
+
+Source: https://welsolved.com/blog/why-design-before-development
+
+Blog
+
+## Why design comes before development: what a UI/UX stage delivers
+
+What a design stage produces, and how it saves rework once building starts.
+
+By the Welsolved team · 10 December 2026 · 3 min read
+
+### Why does design come before development?
+
+**A design stage turns an idea into something you can click and test before any code is written, so wrong assumptions are fixed on screens instead of in finished software.** It is usually cheaper to change a design than to change a built product.
+
+Design is not decoration. It decides whether people can use your product without help.
+
+### What is the difference between UX and UI?
+
+**UX (user experience) design** decides how a product works: who it is for, what people need to do and the steps that get them there. **UI (user interface) design** decides how it looks and feels, including layout, typography, colour, buttons and the set of reusable components that keeps every screen consistent. Together they decide whether people can use your product without help.
+
+### What does a design stage deliver?
+
+1. **Understanding.** Who the users are, what they need and what limits the project, written down.
+2. **User flows.** The steps people take to reach their goal.
+3. **Wireframes.** Simple layouts that set out where everything goes before colour and style are added.
+4. **A clickable prototype.** Something you and your users can try before any code exists.
+5. **Visual design.** The finished look of the screens for web, mobile and admin.
+6. **A design system.** Reusable components, colours and type styles so the product stays consistent as it grows.
+7. **Hand-off files.** Design files and specifications ready for developers.
+
+### How is a design tested before building?
+
+A clickable prototype lets real people try the product and show where they hesitate or get lost. Even a small round of testing with a handful of people tends to reveal the biggest problems. Findings often send the designer back to improve earlier stages, which is exactly the point: that is far cheaper than discovering the same problems in finished code.
+
+### What does design prevent?
+
+- **Rework.** Changing a screen is quick. Changing built features is slow.
+- **Scope creep.** A prototype shows what the product really needs, so extra features are easier to spot.
+- **Features nobody uses.** Testing shows what people actually reach for.
+- **Disagreements inside the team.** A prototype settles "how should this work?" with something concrete.
+
+### How much design do you need at each stage?
+
+*General guidance, not a rule.*
+
+| Stage | What to design |
+| --- | --- |
+| An idea | The core flow and a clickable prototype to test it |
+| An MVP | The core screens, designed carefully and checked before development. See [how to scope an MVP](https://welsolved.com/blog/how-to-scope-an-mvp). |
+| A growing product | A design system across web, mobile and admin, so new features stay consistent |
+
+### How does Welsolved handle design?
+
+Our designers work alongside the engineers who build the product. You can use the design on its own or have us build it too, in which case nothing is lost in hand-over. Every design file is handed over to you at the end. Read more on our [UI/UX design](https://welsolved.com/services/ui-ux-design) page.
+
+### Frequently asked questions
+
+**Can I skip design for an MVP?**
+
+You can skip a lot of polish, but not the thinking. The core screens should still be designed and checked before development, because that is where a small amount of work prevents a large amount of rework.
+
+**Do I own the design files?**
+
+With Welsolved, yes. Every design file is handed over to you at the end of the project. Whatever provider you choose, confirm this in writing before you start.
+
+**Does design slow down the project?**
+
+It adds a stage at the start, but it usually saves more time than it costs by finding problems before they are built. Our guide to [cost and timeline factors](https://welsolved.com/blog/software-project-cost-and-timeline-factors) covers this in more detail.
+
+### Keep reading
+
+- [How to scope an MVP: what to build first and what to leave outA practical way to decide what goes into the first version of your product.](https://welsolved.com/blog/how-to-scope-an-mvp)
+- [Wireframe vs prototype vs UI design: what each one is forThe design deliverables people confuse, and the order in which they usually appear.](https://welsolved.com/blog/wireframe-vs-prototype-vs-ui-design)
+- [12 UX mistakes that make people give up on your app or website, and how to fix themCommon design problems that send users away, and what to do about each one.](https://welsolved.com/blog/ux-mistakes-that-make-people-give-up)
+- [What decides the cost and timeline of a software projectThe factors that matter most, and how to get an estimate you can trust.](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
+- [UI/UX designDesigned and tested before we write code, so you build the right thing once.](https://welsolved.com/services/ui-ux-design)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20UI%2FUX%20design.)
+
+---
+
+# Wireframe vs Prototype vs UI Design
+
+Source: https://welsolved.com/blog/wireframe-vs-prototype-vs-ui-design
+
+Blog
+
+## Wireframe vs prototype vs UI design: what each one is for
+
+The design deliverables people confuse, and the order in which they usually appear.
+
+By the Welsolved team · 10 December 2026 · 3 min read
+
+### What is the difference between a wireframe, a prototype and a UI design?
+
+**A wireframe is a simple layout that shows what goes where. A UI design is the finished look of the screens, with colour, type and imagery. A prototype is a clickable version that lets people try the flow before any code is written.** They come in roughly that order, and each one answers a different question.
+
+### What does each one mean?
+
+#### Wireframe
+
+A low-detail sketch of a screen using boxes, lines and placeholder text. It focuses on structure, content and priorities: what is on the page, in what order, and what the user can do. Because it has no styling, discussion stays on how things work and not on colours.
+
+#### Mockup (visual design)
+
+A realistic picture of a finished screen, with real colours, typography, icons and imagery. It shows how the product will look, but it does not respond to clicks. Many teams call this the UI design.
+
+#### Prototype
+
+An interactive version, built from wireframes or mockups, where you can click through the main flows. It simulates the product so that you can test it with real people without building it.
+
+#### Design system
+
+A shared set of reusable parts: colours, type styles, buttons, forms and rules for using them. It keeps every screen consistent and makes building faster.
+
+### How do they compare?
+
+*A general comparison.*
+
+| Aspect | Wireframe | UI design (mockup) | Prototype |
+| --- | --- | --- | --- |
+| Question it answers | Is the structure right? | Does it look and feel right? | Does it work for people? |
+| Level of detail | Low | High | Low to high |
+| Interactive? | No | No | Yes |
+| Cost of changes | Very low | Low | Low |
+| Who reviews it | Team and stakeholders | Stakeholders, brand owners | Real users and stakeholders |
+
+### In what order do they usually happen?
+
+1. **Understand.** Who the users are, what they need and what limits the project.
+2. **Map the flows.** The steps people take to reach their goals.
+3. **Wireframe** the key screens, and review the structure.
+4. **Prototype** the main flow and test it with a few real people. Fix what you learn.
+5. **Visual design.** Apply colour, type and imagery, and build the design system.
+6. **Prototype again** with the finished look, test, and hand the files to developers.
+
+The steps can overlap, and testing findings often send you back a step. That is the point: it is far cheaper than discovering the same problem in built software. See [why design comes before development](https://welsolved.com/blog/why-design-before-development).
+
+### Can you skip any of them?
+
+- For a small product, you can combine wireframes and a quick prototype.
+- If you have an existing brand, the visual design step may be quick.
+- For an MVP, design the core screens carefully and leave secondary screens for later. See [MVP vs prototype vs proof of concept](https://welsolved.com/blog/mvp-vs-prototype-vs-proof-of-concept).
+
+What you should not skip is testing the main flow with real people before development starts.
+
+### How does Welsolved design?
+
+Our UI/UX work covers flows, wireframes, visual design, a design system, clickable prototypes and testing with real people. Designs are handed over, or built by us, and every design file is handed over to you. Read more on our [UI/UX design](https://welsolved.com/services/ui-ux-design) page.
+
+### Frequently asked questions
+
+**Do I need wireframes if I already have visual designs?**
+
+Not always, but a quick check of structure is often worth it. If the visual design hides structural problems, the problems cost more to fix later.
+
+**What tools are used for wireframes and prototypes?**
+
+Teams use a range of design tools. The tool matters less than the thinking: what to show, in what order and how it is tested.
+
+**Is a prototype the same as a demo?**
+
+A prototype is built to test and learn, often with no working software behind it. A demo usually shows a working product to an audience.
+
+**Who owns the design files?**
+
+That should be agreed in writing before you start. With Welsolved, every design file is handed over to you.
+
+### Keep reading
+
+- [Why design comes before development: what a UI/UX stage deliversWhat a design stage produces, and how it saves rework once building starts.](https://welsolved.com/blog/why-design-before-development)
+- [MVP vs prototype vs proof of concept: what is the difference?Three terms people mix up, what each is for, and how to pick the right one.](https://welsolved.com/blog/mvp-vs-prototype-vs-proof-of-concept)
+- [12 UX mistakes that make people give up on your app or website, and how to fix themCommon design problems that send users away, and what to do about each one.](https://welsolved.com/blog/ux-mistakes-that-make-people-give-up)
+- [UI/UX designDesigned and tested before we write code, so you build the right thing once.](https://welsolved.com/services/ui-ux-design)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20UI%2FUX%20design.)

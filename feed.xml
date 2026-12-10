@@ -8,11 +8,60 @@
   <lastBuildDate>Wed, 09 Dec 2026 18:30:00 GMT</lastBuildDate>
   <atom:link href="https://welsolved.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>10 features to leave out of your first MVP (and the few you cannot skip)</title>
+    <link>https://welsolved.com/blog/mvp-features-to-leave-out</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/mvp-features-to-leave-out</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>Which features can wait when you build your first MVP, why they can wait, and which unglamorous parts, such as security and backups, you should not skip.</description>
+  </item>
+  <item>
+    <title>12 UX mistakes that make people give up on your app or website, and how to fix them</title>
+    <link>https://welsolved.com/blog/ux-mistakes-that-make-people-give-up</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/ux-mistakes-that-make-people-give-up</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>Twelve common UX mistakes, from unclear first screens to hidden errors, with simple fixes and the usability heuristics and accessibility guidance behind them.</description>
+  </item>
+  <item>
+    <title>A mobile app launch checklist: what to do before, during and after release</title>
+    <link>https://welsolved.com/blog/mobile-app-launch-checklist</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/mobile-app-launch-checklist</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>A practical mobile app launch checklist: accounts, store listing, testing, privacy, backend readiness, store review and the first weeks after release.</description>
+  </item>
+  <item>
+    <title>AI chatbot vs AI agent: what is the difference, and which does your business need?</title>
+    <link>https://welsolved.com/blog/ai-chatbot-vs-ai-agent</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/ai-chatbot-vs-ai-agent</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>Rule-based chatbot, AI chatbot or AI agent? What each can do, where each fits in a business, and the safeguards an agent needs before it acts for you.</description>
+  </item>
+  <item>
+    <title>An application deployment checklist: 10 things to check before you go live</title>
+    <link>https://welsolved.com/blog/application-deployment-checklist</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/application-deployment-checklist</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>A practical checklist for deploying an app to production: configuration, security, data, monitoring, rollback and the first hours after release.</description>
+  </item>
+  <item>
+    <title>Android vs iOS: which app should your startup build first?</title>
+    <link>https://welsolved.com/blog/android-vs-ios-which-to-build-first</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/android-vs-ios-which-to-build-first</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>Android or iOS first? The questions that decide it, how the platforms differ for builders, and when a cross-platform or web app suits you better.</description>
+  </item>
+  <item>
     <title>Business process automation: where small teams should start</title>
     <link>https://welsolved.com/blog/business-process-automation-where-to-start</link>
     <guid isPermaLink="true">https://welsolved.com/blog/business-process-automation-where-to-start</guid>
     <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
     <description>Which repetitive tasks to automate first, when AI helps and when plain rules are enough, and how to start small without breaking your process.</description>
+  </item>
+  <item>
+    <title>Cloud hosting vs VPS vs serverless: which should a startup choose?</title>
+    <link>https://welsolved.com/blog/cloud-hosting-vs-vps-vs-serverless</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/cloud-hosting-vs-vps-vs-serverless</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>Managed platforms, cloud servers, VPS and serverless compared: how much you control, how much you manage and how each scales, plus questions to help you pick.</description>
   </item>
   <item>
     <title>Custom software vs off-the-shelf: how to decide</title>
@@ -29,11 +78,60 @@
     <description>Comparing Flutter, React Native and native iOS/Android development: what each is good at, where each struggles, and how to choose for your app.</description>
   </item>
   <item>
+    <title>How does an AI-powered application work? A plain-language look under the hood</title>
+    <link>https://welsolved.com/blog/how-ai-powered-applications-work</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/how-ai-powered-applications-work</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>What is inside an AI-powered business application: the model, your data, search, actions and safeguards, explained simply, with the limits to plan for.</description>
+  </item>
+  <item>
+    <title>How to automate customer enquiries and follow-ups without losing the personal touch</title>
+    <link>https://welsolved.com/blog/automate-customer-enquiries-and-follow-ups</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/automate-customer-enquiries-and-follow-ups</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>A step-by-step way to automate customer enquiries and follow-ups: capture, acknowledge, route, reply, follow up and record, with a person in charge.</description>
+  </item>
+  <item>
+    <title>How to choose a software development company: what to check before you sign</title>
+    <link>https://welsolved.com/blog/how-to-choose-a-software-development-company</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/how-to-choose-a-software-development-company</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>A practical checklist for choosing a software development company: what to ask, what a good proposal contains, how to compare quotes and red flags to avoid.</description>
+  </item>
+  <item>
+    <title>How to design a SaaS dashboard that people actually understand</title>
+    <link>https://welsolved.com/blog/saas-dashboard-design-principles</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/saas-dashboard-design-principles</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>Principles for designing a SaaS dashboard: start with user questions, put key numbers first, pick the right chart and design empty, loading and error states.</description>
+  </item>
+  <item>
     <title>How to scope an MVP: what to build first and what to leave out</title>
     <link>https://welsolved.com/blog/how-to-scope-an-mvp</link>
     <guid isPermaLink="true">https://welsolved.com/blog/how-to-scope-an-mvp</guid>
     <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
     <description>A practical guide to scoping an MVP for your startup: pick one problem, cut features ruthlessly, and launch something real users can test.</description>
+  </item>
+  <item>
+    <title>How to validate a startup idea before you spend money building it</title>
+    <link>https://welsolved.com/blog/how-to-validate-a-startup-idea</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/how-to-validate-a-startup-idea</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>Test whether people want your product before you build it: talk to the right people, run cheap experiments and decide what evidence counts as proof.</description>
+  </item>
+  <item>
+    <title>How to write a software requirements document, with a simple template</title>
+    <link>https://welsolved.com/blog/software-requirements-document-guide</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/software-requirements-document-guide</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>How to write a software requirements document that developers can actually build from: what to include, how to word requirements, and a simple template.</description>
+  </item>
+  <item>
+    <title>MVP vs prototype vs proof of concept: what is the difference?</title>
+    <link>https://welsolved.com/blog/mvp-vs-prototype-vs-proof-of-concept</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/mvp-vs-prototype-vs-proof-of-concept</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>MVP, prototype and proof of concept are often confused. A clear comparison of what each is for, who it is for, and which one your project needs first.</description>
   </item>
   <item>
     <title>What decides the cost and timeline of a software project</title>
@@ -43,11 +141,32 @@
     <description>What really drives the cost and timeline of a software project: scope, design, integrations, team and more, plus how to get an estimate you can trust.</description>
   </item>
   <item>
+    <title>What is an API, and why does your business need one?</title>
+    <link>https://welsolved.com/blog/what-is-an-api-guide</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/what-is-an-api-guide</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>What an API is in plain language, how businesses use APIs to connect software, what to check before relying on one and how to keep it secure.</description>
+  </item>
+  <item>
+    <title>What is SaaS? A plain-language guide for business owners</title>
+    <link>https://welsolved.com/blog/what-is-saas-guide-for-business-owners</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/what-is-saas-guide-for-business-owners</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>What SaaS (software as a service) means, how it differs from PaaS and IaaS, how it is priced, and what building your own SaaS product involves.</description>
+  </item>
+  <item>
     <title>What software maintenance and cloud support actually include</title>
     <link>https://welsolved.com/blog/what-software-maintenance-includes</link>
     <guid isPermaLink="true">https://welsolved.com/blog/what-software-maintenance-includes</guid>
     <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
     <description>After launch, software still needs care. Here is what maintenance and cloud support cover: fixes, updates, monitoring, backups and small improvements.</description>
+  </item>
+  <item>
+    <title>What to do when your production application goes down</title>
+    <link>https://welsolved.com/blog/what-to-do-when-production-goes-down</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/what-to-do-when-production-goes-down</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>A calm plan for an outage: confirm it, tell people, undo the last change, restore service, protect your data and learn afterwards, plus common first checks.</description>
   </item>
   <item>
     <title>WhatsApp automation for business: what is possible and what to check first</title>
@@ -62,6 +181,13 @@
     <guid isPermaLink="true">https://welsolved.com/blog/why-design-before-development</guid>
     <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
     <description>What a UI/UX design stage produces (research, flows, wireframes, prototypes) and how it prevents expensive rework once development starts.</description>
+  </item>
+  <item>
+    <title>Wireframe vs prototype vs UI design: what each one is for</title>
+    <link>https://welsolved.com/blog/wireframe-vs-prototype-vs-ui-design</link>
+    <guid isPermaLink="true">https://welsolved.com/blog/wireframe-vs-prototype-vs-ui-design</guid>
+    <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
+    <description>Wireframes, prototypes, mockups and UI designs explained: what each is for, who should review it, and how they fit together in a design process.</description>
   </item>
 </channel>
 </rss>
