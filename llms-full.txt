@@ -1709,6 +1709,8 @@ Plain-language answers to common questions about planning, building and running 
 
 ### Custom software
 
+6 guides
+
 Choosing, planning and budgeting software built for your business. Related service: [Custom software development](https://welsolved.com/services/custom-software-development).
 
 - [
@@ -1756,6 +1758,8 @@ What an API is in plain language, how businesses use APIs to connect software, w
 
 ### MVP and startups
 
+4 guides
+
 Testing ideas and building a first version without wasting money. Related service: [MVP development for startups](https://welsolved.com/services/mvp-development).
 
 - [
@@ -1789,6 +1793,8 @@ Which features can wait when you build your first MVP, why they can wait, and wh
 
 ### Mobile apps
 
+3 guides
+
 Platforms, frameworks and launching an app. Related service: [Mobile app development](https://welsolved.com/services/mobile-app-development).
 
 - [
@@ -1814,6 +1820,8 @@ A practical mobile app launch checklist: accounts, store listing, testing, priva
 10 December 2026 · 4 min read](https://welsolved.com/blog/mobile-app-launch-checklist)
 
 ### AI and automation
+
+5 guides
 
 Where automation helps, how AI applications work and the rules to follow. Related service: [AI and business automation](https://welsolved.com/services/ai-automation).
 
@@ -1855,6 +1863,8 @@ A step-by-step way to automate customer enquiries and follow-ups: capture, ackno
 
 ### UI/UX design
 
+4 guides
+
 Design deliverables, usability and product screens. Related service: [UI/UX design](https://welsolved.com/services/ui-ux-design).
 
 - [
@@ -1887,6 +1897,8 @@ Principles for designing a SaaS dashboard: start with user questions, put key nu
 10 December 2026 · 4 min read](https://welsolved.com/blog/saas-dashboard-design-principles)
 
 ### Cloud and maintenance
+
+4 guides
 
 Hosting, releasing and keeping software healthy after launch. Related service: [Software maintenance and cloud support](https://welsolved.com/services/cloud-support).
 
