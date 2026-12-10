@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" role="img" aria-labelledby="t d" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">From idea to a first launched version</title>
+<desc id="d">Six steps: the idea, the core problem and users, the smallest useful set of features, launch to real users, learn from how they use it, then improve. The Launch way of working typically takes four to eight weeks.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1.5 L8.5 5 L1 8.5" fill="none" stroke="#7d84ad" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="800" height="290" fill="#f5f5f7"/>
+<text x="400" y="34" text-anchor="middle" font-size="17" font-weight="600" fill="#0b0d1f">How an MVP gets from idea to real users</text>
+<rect x="20" y="76" width="113" height="100" rx="14" fill="#0b0c17" stroke="none" stroke-width="1.5"/>
+<text x="76.5" y="130.4" text-anchor="middle" font-size="13" font-weight="600" fill="#f5f5f7">Your idea</text>
+<line x1="133" y1="126" x2="149" y2="126" stroke="#7d84ad" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="149" y="76" width="113" height="100" rx="14" fill="#ffffff" stroke="#c9cde4" stroke-width="1.5"/>
+<text x="205.5" y="113.3" text-anchor="middle" font-size="13" font-weight="500" fill="#0b0d1f">Core problem</text>
+<text x="205.5" y="130.4" text-anchor="middle" font-size="13" font-weight="500" fill="#0b0d1f">and first</text>
+<text x="205.5" y="147.6" text-anchor="middle" font-size="13" font-weight="500" fill="#0b0d1f">users</text>
+<line x1="262" y1="126" x2="278" y2="126" stroke="#7d84ad" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="278" y="76" width="113" height="100" rx="14" fill="#ffffff" stroke="#c9cde4" stroke-width="1.5"/>
+<text x="334.5" y="113.3" text-anchor="middle" font-size="13" font-weight="500" fill="#0b0d1f">Smallest</text>
+<text x="334.5" y="130.4" text-anchor="middle" font-size="13" font-weight="500" fill="#0b0d1f">useful set of</text>
+<text x="334.5" y="147.6" text-anchor="middle" font-size="13" font-weight="500" fill="#0b0d1f">features</text>
+<line x1="391" y1="126" x2="407" y2="126" stroke="#7d84ad" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="407" y="76" width="113" height="100" rx="14" fill="#0a2cf7" stroke="none" stroke-width="1.5"/>
+<text x="463.5" y="121.8" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Launch to real</text>
+<text x="463.5" y="139.0" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">users</text>
+<line x1="520" y1="126" x2="536" y2="126" stroke="#7d84ad" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="536" y="76" width="113" height="100" rx="14" fill="#ffffff" stroke="#c9cde4" stroke-width="1.5"/>
+<text x="592.5" y="121.8" text-anchor="middle" font-size="13" font-weight="500" fill="#0b0d1f">Learn from</text>
+<text x="592.5" y="139.0" text-anchor="middle" font-size="13" font-weight="500" fill="#0b0d1f">real use</text>
+<line x1="649" y1="126" x2="665" y2="126" stroke="#7d84ad" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="665" y="76" width="113" height="100" rx="14" fill="#ffffff" stroke="#c9cde4" stroke-width="1.5"/>
+<text x="721.5" y="121.8" text-anchor="middle" font-size="13" font-weight="500" fill="#0b0d1f">Improve or</text>
+<text x="721.5" y="139.0" text-anchor="middle" font-size="13" font-weight="500" fill="#0b0d1f">change course</text>
+<path d="M 149 196 L 149 208 L 535 208 L 535 196" fill="none" stroke="#0a2cf7" stroke-width="2"/>
+<text x="342" y="236" text-anchor="middle" font-size="14" font-weight="600" fill="#0a2cf7">Launch way of working: typically 4 to 8 weeks</text>
+<text x="342" y="258" text-anchor="middle" font-size="13" font-weight="400" fill="#5a5d73">Scope, design of the core screens, a working product and a fixed quote agreed first</text>
+</svg>
