@@ -2,6 +2,9 @@
  * The pages of the site. This is the single list used by the sitemap and llms.txt builders.
  * Add a page here (and an HTML file) and re-run `node tools/build-sitemaps.mjs`.
  */
+import { readdirSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+
 export const SITE = "https://welsolved.com";
 
 /**
@@ -31,15 +34,12 @@ export const GROUPS = {
     { path: "/services/mvp-development", file: "services/mvp-development.html",
       images: [{ path: "/assets/diagrams/mvp-development.svg", title: "How an MVP gets from idea to real users." }] },
   ],
+  // every blog/*.html file is a post; the index comes first. New posts are picked up automatically.
   blog: [
     { path: "/blog", file: "blog/index.html" },
-    { path: "/blog/custom-software-vs-off-the-shelf", file: "blog/custom-software-vs-off-the-shelf.html" },
-    { path: "/blog/flutter-vs-react-native-vs-native", file: "blog/flutter-vs-react-native-vs-native.html" },
-    { path: "/blog/software-project-cost-and-timeline-factors", file: "blog/software-project-cost-and-timeline-factors.html" },
-    { path: "/blog/how-to-scope-an-mvp", file: "blog/how-to-scope-an-mvp.html" },
-    { path: "/blog/business-process-automation-where-to-start", file: "blog/business-process-automation-where-to-start.html" },
-    { path: "/blog/whatsapp-automation-for-business", file: "blog/whatsapp-automation-for-business.html" },
-    { path: "/blog/why-design-before-development", file: "blog/why-design-before-development.html" },
-    { path: "/blog/what-software-maintenance-includes", file: "blog/what-software-maintenance-includes.html" },
+    ...readdirSync(fileURLToPath(new URL("../blog/", import.meta.url)))
+      .filter((f) => f.endsWith(".html") && f !== "index.html")
+      .sort()
+      .map((f) => ({ path: "/blog/" + f.slice(0, -5), file: "blog/" + f })),
   ],
 };
