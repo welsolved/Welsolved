@@ -1,0 +1,1653 @@
+# Welsolved: full text of the main pages
+
+> Welsolved is a software development company based in India. It designs and builds custom business software, web and mobile apps, AI automation and digital products for startups and growing businesses in India and around the world.
+
+This file collects the text of the main pages of https://welsolved.com in one place, as Markdown. The pages themselves are the source of truth. Contact: welsolved@gmail.com, +919488329318.
+
+---
+
+# Custom Software, Apps & AI Automation
+
+Source: https://welsolved.com/
+
+## Have an idea?
+Consider it Welsolved.
+
+Software, designed and built for growing businesses.
+
+Start a project
+Explore services
+
+### Custom software.
+
+Built around the way your business works.
+
+Start a project
+[Learn more](https://welsolved.com/services/custom-software-development)
+Industries we serve
+
+### Mobile apps.
+
+For iOS and Android.
+
+Start an app
+[Learn more](https://welsolved.com/services/mobile-app-development)
+
+### AI and automation.
+
+Busywork that runs itself.
+
+Automate it
+[Learn more](https://welsolved.com/services/ai-automation)
+
+### UI/UX design.
+
+Designed and tested before we write code.
+
+Start designing
+[Learn more](https://welsolved.com/services/ui-ux-design)
+
+### Cloud and support.
+
+Looked after long after launch day.
+
+Ask us
+[Learn more](https://welsolved.com/services/cloud-support)
+
+### What you can count on.
+
+**Simple promises we keep on every project.** No fine print, no surprises halfway through.
+
+**24h**
+
+#### Reply to every brief
+
+Send us an idea today and hear back by tomorrow at the latest.
+
+**1 team**
+
+#### From design to launch
+
+The same people plan, design, build and support your product.
+
+**100%**
+
+#### Yours to keep
+
+The code, designs and accounts belong to you from day one.
+
+**0**
+
+#### Lock-in
+
+Clean, documented work that any good team could pick up.
+
+### Why Welsolved. The better way to build your product.
+
+-
+
+Direct access
+
+#### Talk to the people who build it.
+
+No account managers and no hand-offs. You work with the designers and engineers making your product.
+
+-
+
+Clear scope
+
+#### Know the plan before we start.
+
+Scope, timeline and cost are agreed in writing first, so there are no surprises later.
+
+-
+
+Full ownership
+
+#### Everything we make is yours.
+
+Your code lives in your repository and your product runs on your accounts.
+
+-
+
+Modern by default
+
+#### Built to be fast, secure and ready to grow.
+
+Today's best tools and practices, chosen for your product rather than out of habit.
+
+-
+
+Plain language
+
+#### Always know where things stand.
+
+Regular updates and working demos, explained without jargon, with honest timelines.
+
+-
+
+After launch
+
+#### We stay with you after launch.
+
+Hosting, monitoring, fixes and new features, for as long as you need us.
+
+### How we work.
+
+**From idea to launch with one team.** You see every step and can change direction at any point.
+
+### Which way of working is right for you?
+
+**Three simple ways to work with us.** Every one starts with a free call and a written plan.
+
+#### Launch
+
+A focused first version, to test your idea with real users.
+
+Typical timeline**4–8 weeks**
+
+- **Discovery and scope
+- **Design of the core screens
+- **A working product you can launch
+- **Fixed quote before we start
+
+Plan a launch
+
+A good place to start
+
+#### Build
+
+A complete product or platform, designed and engineered end to end.
+
+Typical timeline**2–6 months**
+
+- **Everything in Launch
+- **Full design system
+- **Web, mobile and admin
+- **Demos every two weeks
+
+Plan a build
+
+#### Partner
+
+An ongoing team to support, improve and grow your product.
+
+Typical timeline**Month to month**
+
+- **Hosting and monitoring
+- **Fixes and updates
+- **New features each month
+- **Cancel any time
+
+Talk to us
+
+### Built for the way your industry works.
+
+**Every business is different.** These are some of the areas we design and build for.
+
+#### Healthcare and clinics
+
+Bookings, reminders and patient records.
+
+#### Retail and e-commerce
+
+Online stores, orders and inventory.
+
+#### Education
+
+Courses, classes and student portals.
+
+#### Fitness and wellness
+
+Memberships, schedules and payments.
+
+#### Logistics
+
+Tracking, dispatch and delivery apps.
+
+#### Professional services
+
+Client portals, quotes and invoicing.
+
+#### Hospitality
+
+Reservations, menus and loyalty.
+
+#### Startups
+
+First versions built to find product-market fit. [See MVP development](https://welsolved.com/services/mvp-development)
+
+#### Web
+
+- React
+- Next.js
+- TypeScript
+- Tailwind CSS
+
+#### Mobile
+
+- Flutter
+- React Native
+- Swift
+- Kotlin
+
+#### Backend
+
+- Node.js
+- Python
+- PostgreSQL
+- Redis
+
+#### Cloud
+
+- AWS
+- Google Cloud
+- Vercel
+- Docker
+
+#### AI
+
+- LLM APIs
+- Vector search
+- Automation
+- Analytics
+
+### About Welsolved
+
+Every good idea deserves software built with care. That's why we started Welsolved, and it's what we bring to every project.
+
+**Our name is our promise.** You bring a problem, and we work with you until it's well solved: planned clearly, designed thoughtfully and built to last.
+
+**Small by design.** We keep our team close-knit so the people you talk to are the people building your product.
+
+01
+
+#### People first.
+
+We start with the people who will use the product, and keep them in mind at every step.
+
+02
+
+#### Own the outcome.
+
+We don't just deliver tasks. We care whether the product works for your business.
+
+03
+
+#### Ship, then sharpen.
+
+Get something real in front of users early, then improve it with what we learn.
+
+04
+
+#### Say it plainly.
+
+Clear updates, honest timelines and no jargon. Bad news early, never late.
+
+05
+
+#### Sweat the details.
+
+Small things make software feel great. We take the time to get them right.
+
+06
+
+#### Build for the long run.
+
+Clean, documented work that is easy to maintain and ready to grow.
+
+Welsolved Labs
+
+### Our own products are on the way.
+
+Alongside client work, we're building SaaS products of our own. Be the first to try them.
+
+Get early access
+
+### Questions? Answers.
+
+**Who will I actually be working with?**
+
+The people designing and building your product. You get a direct line to them from the first call to launch and beyond, with no account managers in between.
+
+**I only have a rough idea. Is that enough to get started?**
+
+Yes. Most good products start as a rough idea. Tell us the problem you want to solve and who it's for, and we'll help you turn it into a clear plan.
+
+**How much will my project cost?**
+
+It depends on what you need. Once we understand your requirements, we'll send you a clear estimate with the scope and timeline before any work starts, so there are no surprises.
+
+**How long does it take to build?**
+
+It depends on the size. A focused first version can be ready much sooner than a large platform. We'll give you a realistic timeline once we understand what you need, and we'll tell you honestly if something can't be done by your date.
+
+**Who owns the code and designs?**
+
+You do. The code lives in a repository you own, the product runs on accounts in your name, and every design file is handed over.
+
+**Are you hiring?**
+
+We grow carefully, but we're always glad to meet great engineers, designers and product people. Send your work to [welsolved@gmail.com](mailto:welsolved@gmail.com?subject=Working%20at%20Welsolved).
+
+Contact
+
+### Let's build something.
+
+**Tell us what you need.** It takes about two minutes, and a rough idea is plenty.
+
+1. 01We read your brief.
+2. 02We reply within 24 hours.
+3. 03You get a clear plan: scope, timeline and cost.
+
+Prefer to talk it through?
+
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved!%20I%27d%20like%20to%20talk%20about%20a%20project.)
+[welsolved@gmail.com](mailto:welsolved@gmail.com)
+
+#### Thank you, friend.
+
+Your requirements are with us. We'll reply to **your email** within 24 hours.
+
+[Say hi on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved!%20I%20just%20sent%20my%20project%20requirements%20through%20your%20website.)
+
+---
+
+# Custom Software Development Company in India
+
+Source: https://welsolved.com/services/custom-software-development
+
+Services
+
+## Custom software development
+
+Software designed around the way your business works, built by the small team you talk to.
+
+[Start a project](https://welsolved.com/contact#contact)
+How it works
+
+### What is custom software development?
+
+**Custom software development is the process of designing and building software around a specific organisation's workflows, data and goals,** instead of adapting the business to a generic product. It is the right choice when off-the-shelf tools don't fit the way you work, can't connect to your other systems, or when the software itself is what sets your business apart.
+
+In practice it covers web applications, internal tools and dashboards, customer portals, admin systems, integrations between the tools you already use, and software-as-a-service (SaaS) products that you sell to others.
+
+#### How can Welsolved help?
+
+Welsolved is a small software team based in India. We plan, design and build custom business software for startups and growing businesses, working with clients across India and remotely around the world. You work directly with the designers and engineers who make your product, and the scope, timeline and cost are agreed in writing before any building starts.
+
+### What does Welsolved build?
+
+Every project is different, but most fall into one of these groups:
+
+- **Internal tools and operations dashboards.** Orders, inventory, scheduling, approvals and reporting in one place instead of spread across spreadsheets and chat.
+- **Customer and client portals.** Secure areas where customers see their orders, bookings, documents or invoices.
+- **Web applications and SaaS products.** Products with accounts, subscriptions and an admin side, from first version to growth.
+- **Integrations and automation.** Connecting the tools you already use so data is entered once. See [AI and automation](https://welsolved.com/services/ai-automation).
+- **Admin and back-office systems.** The behind-the-scenes screens your team uses to run the product day to day.
+
+Everything is designed before it is built, delivered with clean, documented code and handed over to you. The code lives in a repository you own and the product runs on accounts in your name.
+
+### Who needs custom software, and what problems does it solve?
+
+Custom software tends to pay off when a process is central to your business and generic tools force workarounds. Common signs:
+
+- Your team copies information between spreadsheets, email and several different apps.
+- You pay for a tool but work around much of it, or keep adding extra tools to fill the gaps.
+- A customer-facing product or portal is part of your offer, and no existing platform does what you need.
+- Growth is slowing because a manual process can't keep up.
+
+We design and build for healthcare and clinics, retail and e-commerce, education, fitness and wellness, logistics, professional services, hospitality and startups. The sector matters less than the workflow: if you can describe how the work should flow, we can plan software for it.
+
+### Custom software or off-the-shelf: how do you choose?
+
+Neither is always better. Off-the-shelf software is quick to start and works well for standard processes. Custom software costs more up front but fits your process and your systems. The diagram shows three questions to ask, and the table compares the two side by side.
+
+*Diagram: Decision flow with three questions: does an off-the-shelf tool fit how you work, can it connect to your other systems, and is the workflow central to how you compete. Yes to the first two points to using the tool; no to all three points to custom software.*
+
+Illustration: three questions that help decide between a standard tool and custom software.
+
+*A general comparison. Your situation may differ, which is why we start with a free call.*
+
+| Factor | Off-the-shelf software | Custom software |
+| --- | --- | --- |
+| Fit to your workflow | Good for standard processes; you adapt to the tool | Built around your process |
+| Time to start | Usually immediate | Needs planning, design and build time |
+| Up-front cost | Usually lower | Usually higher |
+| Ongoing cost | Often a subscription that grows with users or plan | Hosting and maintenance, with no per-user licence unless you add one |
+| Integrations | Limited to what the vendor supports | Designed to connect to the systems you use |
+| Control and ownership | The vendor decides the roadmap | You own the code and choose what to build next |
+| Best when | Your process is standard | Your process is distinctive, or the software is your product |
+
+Many businesses do both: standard tools for standard needs, and custom software only where it gives them an edge.
+
+### How does the custom software process work?
+
+The same four steps run through every project, so you always know where things stand.
+
+1. **Tell us your idea.** Send a few lines or book a free call. Tell us the problem you want to solve and who will use the software. A rough idea is enough.
+2. **We plan and design it.** We write down the scope, timeline and cost and agree them with you before building. We also design the core screens, so you can see the product before it exists.
+3. **We build it in the open.** Work happens in short cycles with regular demos, so you can steer and change direction while it is still cheap to do so.
+4. **We launch and keep improving.** We ship the product, watch how it performs and stay available to fix and improve it. You receive the code, designs and documentation.
+
+### What affects the cost and timeline of custom software?
+
+We don't publish a fixed price list, because the same description can mean very different projects. After an initial conversation we send a written estimate with scope and timeline before any work starts. These factors have the biggest effect:
+
+- the number of user roles, screens and features
+- integrations with other systems, such as payments, messaging, accounting or existing databases
+- whether data must be moved in from spreadsheets or an older system
+- how much design work is needed, from simple screens to a full design system
+- which platforms are involved: web, mobile and admin
+- security and compliance requirements
+- the support you want after launch
+
+As a rough guide, a focused first version usually takes 4 to 8 weeks and a complete platform 2 to 6 months. These are typical ranges, not promises: your own timeline is agreed in writing.
+
+### Which technologies does Welsolved use for custom software?
+
+We choose the stack for your project and your team, favouring mainstream, well-supported tools so that any capable team can pick the code up later.
+
+- React
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Node.js
+- Python
+- PostgreSQL
+- Redis
+- AWS
+- Google Cloud
+- Vercel
+- Docker
+
+### How can you work with Welsolved?
+
+There are three ways to work together. Every one starts with a free call and a written plan.
+
+#### Launch
+
+Typically 4 to 8 weeks
+
+A focused first version of your software, to test the idea with real users.
+
+#### Build
+
+Typically 2 to 6 months
+
+A complete platform, designed and engineered end to end, with demos every two weeks.
+
+#### Partner
+
+Month to month
+
+An ongoing team to host, fix, improve and add features. Cancel any time.
+
+Compare all three on the [homepage](https://welsolved.com/#models).
+
+### Why work with Welsolved?
+
+- **Direct access.** You talk to the designers and engineers making your product, with no account managers in between.
+- **A clear plan first.** Scope, timeline and cost are agreed in writing before we build.
+- **You own it.** The code, designs and accounts are yours from day one.
+- **No lock-in.** Clean, documented work that any good team could pick up.
+- **We stay after launch.** The same team can host, fix and improve what we build.
+
+### Frequently asked questions
+
+**How much does custom software development cost?**
+
+It depends on what you need. Once we understand your requirements, we send a written estimate with the scope and timeline before any work starts, so there are no surprises. The factors that move the cost most are listed above.
+
+**How long does it take to build custom software?**
+
+A focused first version typically takes 4 to 8 weeks, and a complete platform 2 to 6 months. We give you a realistic timeline once we understand what you need, and we tell you honestly if something can't be done by your date.
+
+**Do we own the source code?**
+
+Yes. The code lives in a repository you own, the product runs on accounts in your name, and every design file is handed over.
+
+**Can you connect the software to tools we already use?**
+
+In most cases, yes, where those tools provide an API or a data export. We check what is possible during planning, before you commit.
+
+**Do you only work with clients in India?**
+
+We are based in India and work with clients across India and remotely around the world.
+
+### Related services
+
+- [MVP development for startupsA focused first version, to test your idea with real users.](https://welsolved.com/services/mvp-development)
+- [AI and business automationBusywork that runs itself, with people kept in charge of the decisions that matter.](https://welsolved.com/services/ai-automation)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply to every brief within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20custom%20software.)
+
+---
+
+# Mobile App Development Company in India
+
+Source: https://welsolved.com/services/mobile-app-development
+
+Services
+
+## Mobile app development for iOS and Android
+
+Apps your customers and team will actually use, planned clearly and built by the people you talk to.
+
+[Start a project](https://welsolved.com/contact#contact)
+How it works
+
+### What is mobile app development?
+
+**Mobile app development is the process of designing, building and releasing software that runs on smartphones and tablets,** most often on iOS (iPhone and iPad) and Android. An app can be built natively for each platform, or with a cross-platform framework such as Flutter or React Native that shares most of its code between both.
+
+Most business apps also need a backend: the server, database and APIs that store data, handle accounts and send notifications. A complete project covers the app, the backend and, usually, an admin panel your team uses to manage it.
+
+#### How can Welsolved help?
+
+Welsolved plans, designs and builds iOS and Android apps for startups and growing businesses in India and abroad. We help you choose the right approach for your needs, then design, build and launch the app with the same small team, and stay on to maintain it.
+
+### What does Welsolved deliver in a mobile app project?
+
+A typical project includes:
+
+- **iOS and Android apps** from one plan, built natively or cross-platform depending on what the app needs.
+- **The backend and APIs** that power the app: accounts, data, notifications and integrations.
+- **An admin panel** so your team can manage users, content and orders without calling a developer.
+- **App design** for the key screens and flows, checked before development starts.
+- **Release preparation** for the Apple App Store and Google Play, using developer accounts in your name.
+- **Updates after launch**, including fixes and support for new devices and operating system versions, through our [support service](https://welsolved.com/services/cloud-support).
+
+### Who needs a mobile app, and what does it solve?
+
+A mobile app makes sense when people need to do something often, on the move, or with their phone's own features such as notifications, camera or location. Examples include:
+
+- A clinic that wants patients to book appointments and receive reminders.
+- A gym or studio managing memberships, class schedules and payments.
+- A logistics business giving drivers and customers live tracking and delivery updates.
+- A shop or restaurant offering ordering, loyalty and offers.
+- A startup whose product is the app.
+
+If people will use your product only occasionally, or mostly from a laptop, a well-built web app may serve them better and cost less. We will tell you if that is the case.
+
+### Native, cross-platform or web app: how do you choose?
+
+The right approach depends on what the app has to do, how fast you need to launch and how much of the phone it uses. The diagram shows the most common paths, and the table compares the three options.
+
+*Diagram: Decision guide for building a mobile app: standard features on both iPhone and Android point to a cross-platform app with Flutter or React Native, heavy use of platform-specific features points to native apps in Swift and Kotlin, and mostly content or tools may only need a responsive web app.*
+
+Illustration: how the needs of an app point to a way of building it.
+
+*General guidance only. We recommend an approach after understanding your project.*
+
+| Factor | Cross-platform (Flutter, React Native) | Native (Swift, Kotlin) | Responsive web app |
+| --- | --- | --- | --- |
+| Codebase | One shared codebase for iOS and Android | Separate code for each platform | One codebase that runs in any browser |
+| Platform-specific features | Most common features are supported; some advanced ones may need extra native code | Full access to platform features as they are released | Limited to what browsers allow |
+| Speed and cost | Often faster and more economical than building two native apps | Usually more effort, because two apps are built | Often the quickest to launch |
+| App store listing | Yes | Yes | No, though it can usually be added to a phone's home screen |
+| Best when | You want both platforms from one budget and the app uses standard features | The app depends heavily on platform capabilities or the newest OS features | Content or tools are used occasionally, or mostly on a laptop |
+
+Many projects start cross-platform to reach both app stores sooner. We recommend one approach after talking through your needs, and we explain the trade-off in plain language.
+
+### How does the mobile app process work?
+
+Every app follows the same four steps.
+
+1. **Tell us your idea.** Tell us what the app should do and who it is for. We ask the questions that turn a rough idea into a clear brief.
+2. **We plan and design it.** We agree the scope, timeline and cost in writing, choose the approach (native or cross-platform) and design the key screens so you can see the app before it is built.
+3. **We build it in the open.** We build in short cycles and demo regularly, so you can see the app take shape and steer as it grows.
+4. **We launch and keep improving.** We prepare the app for the App Store and Google Play, launch it, watch how it performs and keep improving it with what real users do.
+
+### What affects the cost and timeline of a mobile app?
+
+We send a written estimate before building starts. It is based on:
+
+- the number of screens and features
+- whether you need iOS, Android or both, and native or cross-platform
+- the backend: accounts, data storage, notifications, payments and an admin panel
+- integrations with other services
+- device features such as camera, location or offline use
+- design depth, from standard components to a fully custom look
+- the Apple and Google developer accounts needed to publish, which are registered in your name
+
+A focused first version typically takes 4 to 8 weeks and a full app 2 to 6 months. These are typical ranges, not promises. Store review times are set by Apple and Google, so we plan release dates with some margin.
+
+### Which technologies does Welsolved use to build mobile apps?
+
+For mobile we work with Flutter and React Native for cross-platform apps, and Swift and Kotlin for native iOS and Android apps. Backends use Node.js or Python with PostgreSQL and Redis, hosted on AWS, Google Cloud or Vercel.
+
+- Flutter
+- React Native
+- Swift
+- Kotlin
+- Node.js
+- Python
+- PostgreSQL
+- Redis
+- AWS
+- Google Cloud
+
+### How can you work with Welsolved?
+
+There are three ways to work together. Every one starts with a free call and a written plan.
+
+#### Launch
+
+Typically 4 to 8 weeks
+
+A first version of your app on the stores, to learn from real users.
+
+#### Build
+
+Typically 2 to 6 months
+
+A complete app with backend and admin panel, with demos every two weeks.
+
+#### Partner
+
+Month to month
+
+Updates, fixes and new features after launch. Cancel any time.
+
+Compare all three on the [homepage](https://welsolved.com/#models).
+
+### Why work with Welsolved?
+
+- **Direct access.** You talk to the designers and engineers making your product, with no account managers in between.
+- **A clear plan first.** Scope, timeline and cost are agreed in writing before we build.
+- **You own it.** The code, designs and accounts are yours from day one.
+- **No lock-in.** Clean, documented work that any good team could pick up.
+- **We stay after launch.** The same team can host, fix and improve what we build.
+
+### Frequently asked questions
+
+**Should I build a native app or a cross-platform app?**
+
+If your app uses standard features such as forms, lists, payments and notifications, cross-platform is often the faster, more economical way to reach iPhone and Android users. If it depends heavily on platform-specific capabilities, native can be the better fit. We recommend one after discussing your needs.
+
+**Will you publish the app to the App Store and Google Play?**
+
+We prepare and submit the app using developer accounts registered in your name, so you own the listing. Apple and Google make the final review decision and set their own timelines and policies.
+
+**How long does it take to build a mobile app?**
+
+A focused first version typically takes 4 to 8 weeks, and a full app with a backend and admin panel 2 to 6 months. We give you a realistic timeline once we understand what you need.
+
+**Does my app need a backend?**
+
+If it has user accounts, stores data, sends notifications or takes payments, yes. We plan and build the backend together with the app so they work as one product.
+
+**Can you improve an app that already exists?**
+
+Often, yes. We begin by reviewing what exists and then tell you honestly whether it is better to extend it or to rebuild parts of it.
+
+### Related services
+
+- [UI/UX design for digital productsDesigned and tested before we write code, so you build the right thing once.](https://welsolved.com/services/ui-ux-design)
+- [MVP development for startupsA focused first version, to test your idea with real users.](https://welsolved.com/services/mvp-development)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply to every brief within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20mobile%20apps.)
+
+---
+
+# AI Automation Services for Businesses
+
+Source: https://welsolved.com/services/ai-automation
+
+Services
+
+## AI and business automation
+
+Busywork that runs itself, with people kept in charge of the decisions that matter.
+
+[Start a project](https://welsolved.com/contact#contact)
+How it works
+
+### What is AI automation for business?
+
+**Business process automation uses software to carry out repetitive tasks, such as moving data between systems, sending reminders or routing requests, without someone doing every step by hand.** AI automation adds language models that can read, classify, summarise and draft text, so it can also handle work that fixed rules can't, such as sorting free-text enquiries or preparing a reply for a person to approve.
+
+The aim is not to replace your team. It is to take repetitive work off their plate, so they can spend their time on the parts that need judgement and care.
+
+#### How can Welsolved help?
+
+Welsolved designs and builds automations and AI-powered tools for startups and growing businesses. We start with one workflow that costs you time, map it, decide where automation helps and where a person should stay involved, and then build it in small steps you can watch working on your real examples.
+
+### What kinds of automation does Welsolved build?
+
+Common projects include:
+
+- **Enquiry handling.** A new enquiry arrives, a reply is drafted for approval, a follow-up is booked and your CRM is updated.
+- **Document and data extraction.** Reading emails, PDFs and forms and turning them into structured records.
+- **Assistants that answer from your own documents.** Using vector search over your policies, product information or help articles, so answers come from your content.
+- **Messaging flows.** Confirmations, reminders and updates over channels such as WhatsApp and email, with a hand-off to a person when needed. Messaging platforms have their own rules on opt-in and message templates, and we design within them.
+- **Reports and dashboards.** Figures gathered automatically instead of assembled by hand each week.
+- **System connections.** Making sure data is entered once and flows to the other tools you use.
+
+### Who needs automation, and what problems does it solve?
+
+Automation helps most where the same task happens many times and follows a pattern. Typical signs:
+
+- Staff copy and paste the same information between systems.
+- Enquiries or support requests wait because there is no time to answer them quickly.
+- Reports are built by hand in spreadsheets.
+- The same questions are answered again and again.
+- Reminders, confirmations or follow-ups depend on someone remembering.
+
+Clinics, retailers, schools, fitness businesses, logistics firms, professional services and hospitality businesses all have workflows like these. If a task is repetitive, high volume and well understood, it is a good candidate.
+
+### What should you automate, and what should stay with people?
+
+Not every task should be automated. The diagram shows where rules, AI and people each fit, and the table summarises the decision.
+
+*Diagram: Flow from trigger to result: if clear rules cover the task it is automated with rules; if it needs language understanding an AI step classifies, extracts or drafts; where a mistake would matter a person reviews, otherwise the result is logged and sent on.*
+
+Illustration: where rules, AI and people fit in an automated workflow.
+
+*A starting point for discussion. We map your own workflow during planning.*
+
+| Type of task | Examples | Best approach | Person involved? |
+| --- | --- | --- | --- |
+| Repetitive and rule-based | Copying data between systems, sending reminders, routing requests | Automate fully with rules | Only for exceptions |
+| Language-heavy | Reading enquiries, summarising documents, drafting replies | Add an AI step | Review where a mistake would matter |
+| High-stakes | Approving payments, medical or legal judgement, sensitive customer decisions | Let AI assist, not decide | Yes, a person decides |
+| Unclear or changing | A process nobody has written down | Clarify the process first | Yes, until it is stable |
+
+AI systems can make mistakes. We design review steps, logs and limits into every workflow, so you can see what happened and step in.
+
+### How does an automation project work?
+
+Automation projects follow the same four steps as everything we build.
+
+1. **Tell us what takes your time.** Describe the task or process that eats your hours. We ask who does it, how often and what goes wrong.
+2. **We plan and design it.** We map the workflow, agree where automation, AI and people each fit, and write down the scope, timeline and cost before building.
+3. **We build it in the open.** We build in small pieces and show them running on your own real examples, so you can check the results and adjust.
+4. **We launch and keep improving.** We switch it on, watch the results and tune it. Logs show what the automation did, and we can add more workflows over time.
+
+### What affects the cost and timeline of automation projects?
+
+Estimates are written and agreed before we build. The main factors:
+
+- the number of systems to connect, and whether they offer an API
+- how many steps the workflow has and how many exceptions it must handle
+- the quality and structure of your existing data and documents
+- how accurate the results need to be, and how much human review is built in
+- usage-based fees from AI and messaging providers, which they bill according to volume
+- monitoring and improvement after launch
+
+Starting with a single workflow keeps the first project small and lets you see results before you decide what to automate next.
+
+### Which technologies does Welsolved use for AI and automation?
+
+We combine large language model (LLM) APIs, vector search for answering from your own documents, workflow automation and analytics, built on Python or Node.js with PostgreSQL and Redis and hosted on AWS, Google Cloud or Vercel. Before we build, we tell you which third-party providers would process your data, so you can decide.
+
+- LLM APIs
+- Vector search
+- Automation
+- Analytics
+- Python
+- Node.js
+- PostgreSQL
+- Redis
+- AWS
+- Google Cloud
+
+### How can you work with Welsolved?
+
+There are three ways to work together. Every one starts with a free call and a written plan.
+
+#### Launch
+
+Typically 4 to 8 weeks
+
+Automate one workflow end to end and see the result quickly.
+
+#### Build
+
+Typically 2 to 6 months
+
+Several connected workflows or an AI-powered internal tool, with demos every two weeks.
+
+#### Partner
+
+Month to month
+
+Monitoring, tuning and new automations each month. Cancel any time.
+
+Compare all three on the [homepage](https://welsolved.com/#models).
+
+### Why work with Welsolved?
+
+- **Direct access.** You talk to the designers and engineers making your product, with no account managers in between.
+- **A clear plan first.** Scope, timeline and cost are agreed in writing before we build.
+- **You own it.** The code, designs and accounts are yours from day one.
+- **No lock-in.** Clean, documented work that any good team could pick up.
+- **We stay after launch.** The same team can host, fix and improve what we build.
+
+### Frequently asked questions
+
+**Will automation replace my staff?**
+
+The aim is to remove repetitive work so your team can spend time on tasks that need judgement and personal attention. We design workflows with you, including which decisions always stay with a person.
+
+**How do you keep AI answers accurate?**
+
+We base answers on your own documents where possible, add review steps for anything important and keep logs of what the system did. No AI system is perfect, so we design for checking rather than blind trust.
+
+**What happens to my data?**
+
+Before we build, we explain which third-party services, such as AI model providers, would process your data. You decide whether that is acceptable, and we design access so people see only what they need to.
+
+**Can you automate WhatsApp messages?**
+
+Yes, we can build messaging flows such as confirmations, reminders and enquiry handling on WhatsApp, with a hand-off to a person. WhatsApp has its own rules about opt-in and message templates, and we work within them.
+
+**Where should we start?**
+
+With one workflow that is repetitive, frequent and well understood. It keeps the first project small and gives you real results to judge before you automate more.
+
+### Related services
+
+- [Custom software developmentSoftware designed around the way your business works, built by the small team you talk to.](https://welsolved.com/services/custom-software-development)
+- [Software maintenance and cloud supportLooked after long after launch day.](https://welsolved.com/services/cloud-support)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply to every brief within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20ai%20and%20automation.)
+
+---
+
+# UI/UX Design Agency for Digital Products
+
+Source: https://welsolved.com/services/ui-ux-design
+
+Services
+
+## UI/UX design for digital products
+
+Designed and tested before we write code, so you build the right thing once.
+
+[Start a project](https://welsolved.com/contact#contact)
+How it works
+
+### What is UI/UX design?
+
+**UX (user experience) design decides how a product works: who it is for, what people need to do and the steps that get them there. UI (user interface) design decides how it looks and feels,** including layout, typography, colour, buttons and the set of reusable components that keeps every screen consistent. Together they decide whether people can use your product without help.
+
+Good design is not decoration. It saves money by finding problems on screen, where they are cheap to fix, instead of in finished code.
+
+#### How can Welsolved help?
+
+Welsolved designs web, mobile and admin interfaces for startups and growing businesses, and our designers work alongside the engineers who build the product. You can use the design on its own, or have us build it too, in which case nothing is lost in hand-over.
+
+### What does Welsolved deliver in a design project?
+
+- **User flows and journey maps** showing the steps people take to reach their goal.
+- **Wireframes** that set out where everything goes before colour and style are added.
+- **Visual design** for web, mobile and admin screens.
+- **A design system** of reusable components, colours and type styles, so the product stays consistent as it grows.
+- **Clickable prototypes** that you and your users can try before any code exists.
+- **Testing with real people** to see where they hesitate or get lost.
+- **Design files and specifications** handed over to you and ready for developers.
+
+Every design file is handed over to you at the end of the project.
+
+### Who needs UI/UX design, and what problems does it solve?
+
+Design pays off most when a product is new, confusing or about to grow. Common situations:
+
+- A startup with an idea that needs to become screens before anyone writes code.
+- A product that people struggle to use, with support questions or drop-offs at the same step.
+- Internal tools that staff avoid because they are slow or unclear.
+- Screens built at different times that no longer look or behave consistently.
+- A team that disagrees about how something should work and needs a prototype to settle it.
+
+The result is a product people can use without a manual, and a build that avoids expensive rework.
+
+### What happens at each stage of a design project?
+
+A design project moves from understanding to testing. The diagram shows the stages, and the table lists what you receive and which question each stage answers.
+
+*Diagram: Six design stages in order: understand users and goals, map the flows, wireframe the screens, visual design and components, clickable prototype, then test and hand over, with findings from testing looping back to refine earlier stages.*
+
+Illustration: how a design takes shape before any code is written.
+
+*Stages overlap, and findings from testing often send us back to refine earlier ones.*
+
+| Stage | What you get | Question it answers |
+| --- | --- | --- |
+| Understand | Goals, users and constraints written down | Who is this for, and what must it do? |
+| Flows | User flows and journey maps | What steps do people take? |
+| Wireframes | Low-detail screen layouts | Where does everything go? |
+| Visual design | Styled screens and a design system | How should it look and feel? |
+| Prototype and test | A clickable prototype and test findings | Can people use it? |
+| Handover | Design files and specifications | How will the team build it? |
+
+### How does the design process work?
+
+Design follows the same four steps as every Welsolved project.
+
+1. **Tell us your idea.** Describe the product, the people who will use it and what success looks like.
+2. **We plan and design it.** We agree the scope, timeline and cost in writing, then work through flows, wireframes and visual design.
+3. **We design it in the open.** You see work in progress and review prototypes regularly, so there are no big surprises at the end.
+4. **We launch and keep improving.** Designs are handed over, or built by us. After launch, we use real behaviour to refine them.
+
+### What affects the cost and timeline of a design project?
+
+We agree scope and cost in writing before design starts. The main factors:
+
+- the number of screens and flows
+- whether the product is for web, mobile or both
+- how much research and user testing is needed
+- whether you need a new brand look, a design system or both
+- the number of review rounds
+- whether design continues into development
+
+Design of the core screens is part of our Launch way of working, which typically takes 4 to 8 weeks in total. A design-only project is scoped and quoted on its own.
+
+### How does design connect to the technology?
+
+Because the same team designs and builds, designs are made with the real technology in mind: React, Next.js, TypeScript and Tailwind CSS on the web, and Flutter, React Native, Swift and Kotlin on mobile. That keeps designs practical to build and avoids surprises in development.
+
+- React
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Flutter
+- React Native
+- Swift
+- Kotlin
+
+### How can you work with Welsolved?
+
+There are three ways to work together. Every one starts with a free call and a written plan.
+
+#### Launch
+
+Typically 4 to 8 weeks
+
+Design of the core screens as part of a focused first version.
+
+#### Build
+
+Typically 2 to 6 months
+
+A full design system across web, mobile and admin, with demos every two weeks.
+
+#### Partner
+
+Month to month
+
+Ongoing design improvements as your product grows. Cancel any time.
+
+Compare all three on the [homepage](https://welsolved.com/#models).
+
+### Why work with Welsolved?
+
+- **Direct access.** You talk to the designers and engineers making your product, with no account managers in between.
+- **A clear plan first.** Scope, timeline and cost are agreed in writing before we build.
+- **You own it.** The code, designs and accounts are yours from day one.
+- **No lock-in.** Clean, documented work that any good team could pick up.
+- **We stay after launch.** The same team can host, fix and improve what we build.
+
+### Frequently asked questions
+
+**Can you design a product without building it?**
+
+Yes. You can take the design to your own developers, or have us build it. Designing and building with one team means fewer gaps at hand-over.
+
+**Do you test designs with real users?**
+
+Yes. We test prototypes with real people before development starts, because finding a problem on screen is far cheaper than finding it in finished software.
+
+**Do I own the design files?**
+
+Yes. Every design file is handed over to you.
+
+**How long does a design project take?**
+
+It depends on the number of screens and the depth of testing. Core screen design is part of a first version that typically takes 4 to 8 weeks overall, and we give you a specific timeline once we understand your project.
+
+**Can you redesign a product we already have?**
+
+Yes. We begin by reviewing how it works today and where people struggle, then propose changes in order of impact.
+
+### Related services
+
+- [Mobile app development for iOS and AndroidApps your customers and team will actually use, planned clearly and built by the people you talk to.](https://welsolved.com/services/mobile-app-development)
+- [Custom software developmentSoftware designed around the way your business works, built by the small team you talk to.](https://welsolved.com/services/custom-software-development)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply to every brief within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20ui/ux%20design.)
+
+---
+
+# Software Maintenance & Cloud Support
+
+Source: https://welsolved.com/services/cloud-support
+
+Services
+
+## Software maintenance and cloud support
+
+Looked after long after launch day.
+
+[Start a project](https://welsolved.com/contact#contact)
+How it works
+
+### What is software maintenance and cloud support?
+
+**Software maintenance is the ongoing work that keeps an application running well after launch: monitoring it, fixing bugs, applying security and dependency updates, protecting its data and improving it over time.** Cloud support covers the infrastructure it runs on, including hosting, databases, deployments and capacity.
+
+Software is never finished. Phones, browsers, operating systems and the libraries your product depends on keep changing, and users keep asking for more. Without regular care, even a well-built product slowly becomes slower, less secure and harder to change.
+
+#### How can Welsolved help?
+
+Our Partner way of working gives your product an ongoing team: hosting and monitoring, fixes and updates, and new features each month. It runs month to month, and you can cancel any time.
+
+### What does Welsolved's support include?
+
+- **Hosting and monitoring.** Your product runs on cloud providers such as AWS, Google Cloud or Vercel, and we watch it so problems are spotted early.
+- **Fixes and updates.** Bug fixes, and routine updates to the libraries and services your product relies on.
+- **Backups and recovery planning.** Your data is backed up, and we plan how to restore it if something goes wrong.
+- **New features each month.** Small improvements and additions, planned with you, instead of waiting for a large rebuild.
+- **Clear communication.** You know what was done and what is planned next.
+
+Hosting accounts are in your name, and the cloud provider bills you directly for the resources used. Our support is separate from those charges.
+
+### Who needs ongoing support, and what problems does it solve?
+
+- A founder or business with a launched product and no in-house developers.
+- Teams whose original developer has moved on and where nobody fully understands the code.
+- Products that have become slow, show errors or have never been updated.
+- Owners who worry about downtime, security updates or data loss.
+- Businesses that would rather pay a predictable monthly amount than face a surprise bill when something breaks.
+
+Whether we built the product or not, we begin with a review of how it runs today and tell you honestly what we find.
+
+### Ongoing support or fix it when it breaks?
+
+Some teams only call a developer when something goes wrong. That can work for a simple site, but for a product people rely on, regular care is usually safer. The diagram shows the monthly cycle, and the table compares the two approaches.
+
+*Diagram: A monthly cycle of four activities around your product: host and monitor, fix and update, improve with new features each month, and release. Support runs month to month and can be cancelled any time.*
+
+Illustration: the monthly cycle that keeps a product healthy.
+
+*A general comparison. The right level of support depends on how critical the product is to your business.*
+
+| Aspect | Fix it when it breaks | Ongoing support |
+| --- | --- | --- |
+| How problems are found | Usually reported by users | Monitoring is designed to catch them early |
+| Updates | Often postponed until something stops working | Applied as routine work |
+| Cost pattern | Unpredictable, often urgent | A planned monthly arrangement |
+| Knowledge of the system | Relearned each time someone new looks at it | Kept by a team that knows the product |
+| Improvements | Rare and large | Small and regular |
+| Commitment | None | Month to month, cancel any time |
+
+### How does support get started?
+
+Support starts with a review, then settles into a monthly rhythm.
+
+1. **Tell us about your product.** Share what the product does, where it runs and what worries you most.
+2. **We plan and review it.** We look at how it is hosted and built, list the risks, and agree the scope and monthly arrangement in writing.
+3. **We look after it in the open.** We set up monitoring and backups, fix issues and make updates, and you can see what we did.
+4. **We keep improving.** Each month we plan improvements with you, based on how the product is really used.
+
+### What affects the cost of support and cloud hosting?
+
+The monthly arrangement is agreed in writing after we have reviewed the product. The main factors:
+
+- the size and complexity of the product
+- the cloud resources it needs, which are billed by the provider to your account
+- how quickly you need problems to be handled
+- how much new feature work you want each month
+- third-party services the product depends on, which have their own fees
+
+Because needs vary widely, we don't publish a standard price. We would rather look at your product and quote something that fits.
+
+### Which technologies and clouds does Welsolved support?
+
+We host and support products on AWS, Google Cloud and Vercel, using Docker for consistent deployments, and we work with Node.js and Python backends with PostgreSQL and Redis. If your product uses something else, tell us and we will say honestly whether we are a good fit.
+
+- AWS
+- Google Cloud
+- Vercel
+- Docker
+- Node.js
+- Python
+- PostgreSQL
+- Redis
+
+### How can you work with Welsolved?
+
+There are three ways to work together. Every one starts with a free call and a written plan.
+
+#### Launch
+
+Typically 4 to 8 weeks
+
+Get a product live with hosting set up properly from day one.
+
+#### Build
+
+Typically 2 to 6 months
+
+Hosting, monitoring and deployment built into a complete platform.
+
+#### Partner
+
+Month to month
+
+The ongoing option: hosting and monitoring, fixes and updates, and new features each month. Cancel any time.
+
+Compare all three on the [homepage](https://welsolved.com/#models).
+
+### Why work with Welsolved?
+
+- **Direct access.** You talk to the designers and engineers making your product, with no account managers in between.
+- **A clear plan first.** Scope, timeline and cost are agreed in writing before we build.
+- **You own it.** The code, designs and accounts are yours from day one.
+- **No lock-in.** Clean, documented work that any good team could pick up.
+- **We stay after launch.** The same team can host, fix and improve what we build.
+
+### Frequently asked questions
+
+**What does the Partner way of working include?**
+
+Hosting and monitoring, fixes and updates, and new features each month, on a month-to-month basis.
+
+**Can I cancel support?**
+
+Yes. Partner support runs month to month and you can cancel any time. You keep ownership of the code, designs and accounts either way.
+
+**Who pays the cloud provider?**
+
+You do, directly, through hosting accounts in your name. Our support fees are separate from the provider's charges.
+
+**Will you support software you didn't build?**
+
+We can look at it. We begin with a review of the code and hosting, then tell you honestly what shape it is in and whether we are the right team to look after it.
+
+**What happens if something goes down?**
+
+Monitoring is designed to alert us early, and we work to restore service and explain what happened. The specific response expectations are agreed in writing in your support arrangement.
+
+### Related services
+
+- [Custom software developmentSoftware designed around the way your business works, built by the small team you talk to.](https://welsolved.com/services/custom-software-development)
+- [AI and business automationBusywork that runs itself, with people kept in charge of the decisions that matter.](https://welsolved.com/services/ai-automation)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply to every brief within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20cloud%20and%20support.)
+
+---
+
+# MVP Development for Startups in India
+
+Source: https://welsolved.com/services/mvp-development
+
+Services
+
+## MVP development for startups
+
+A focused first version, to test your idea with real users.
+
+[Start a project](https://welsolved.com/contact#contact)
+How it works
+
+### What is MVP development?
+
+**An MVP, or minimum viable product, is the smallest working version of a product that lets real people try the core idea.** MVP development is the process of deciding what that smallest useful version is, designing it and building it well enough to launch, so you learn what users really need before investing in everything else.
+
+An MVP is not a rough prototype or a half-finished product. It does a few things properly, for a specific group of users, and it is built so it can grow.
+
+#### How can Welsolved help?
+
+Our Launch way of working is built for this. We help you cut the idea down to what matters, design the core screens and build a working product, with the scope, timeline and a fixed quote agreed before we start.
+
+### What does an MVP project with Welsolved include?
+
+- **Discovery and scope.** We turn your idea into a clear plan and decide what is in the first version and what waits.
+- **Design of the core screens.** The key journeys are designed and checked before development.
+- **A working product you can launch.** Real software on real infrastructure, not just a demo.
+- **A fixed quote before we start.** You know the cost of the first version up front.
+
+You own the code, designs and accounts from day one, and the code is clean and documented, so the MVP is a foundation you can keep building on.
+
+### Who needs an MVP, and what problems does it solve?
+
+- Founders with an idea who want to test demand before spending a large budget.
+- Non-technical founders who need a team to turn an idea into software.
+- Existing businesses testing a new product or service line.
+- Startups that need something real to put in front of early users or investors.
+
+An MVP reduces the biggest risk in any new product, which is building something nobody wants. Real usage tells you more than any plan can.
+
+### MVP or full product: what should you build first?
+
+Most products are better launched small. The diagram shows the path from idea to real users, and the table compares an MVP with a full product.
+
+*Diagram: Six steps from idea to improvement: your idea, the core problem and first users, the smallest useful set of features, launch to real users, learn from real use, then improve or change course. The Launch way of working typically takes four to eight weeks.*
+
+Illustration: how an MVP gets from idea to real users.
+
+*A general comparison. Many products start as an MVP and grow into a full product.*
+
+| Aspect | MVP | Full product |
+| --- | --- | --- |
+| Goal | Learn what users need | Serve a proven audience at scale |
+| Scope | The few features that prove the core idea | A broad feature set, often with several user types |
+| Typical timeline | 4 to 8 weeks with the Launch way of working | 2 to 6 months with the Build way of working |
+| Design | Core screens, designed carefully | A full design system across web, mobile and admin |
+| Risk | Lower up-front commitment | Higher commitment before feedback |
+| Next step | Improve, expand or change course based on real use | Grow and maintain |
+
+Deciding what to leave out is the hard part. We help you separate the features users need from the ones that can wait.
+
+### How does MVP development work?
+
+An MVP follows the same four steps as every Welsolved project, with extra focus on cutting scope.
+
+1. **Tell us your idea.** A few lines are enough. We ask who the first users are and what problem they most need solved.
+2. **We plan and design it.** We define the smallest useful set of features, agree the scope, timeline and fixed quote, and design the core screens.
+3. **We build it in the open.** Short cycles and regular demos let you see progress and make decisions early.
+4. **We launch and keep improving.** We help you launch to your first users, watch what they do and improve the product with what we learn.
+
+### What affects the cost and timeline of an MVP?
+
+The first version is scoped tightly, so cost depends on a short list of factors:
+
+- the number of core features
+- whether it is for web, mobile or both
+- user accounts, payments and other integrations
+- how much design work the core screens need
+- hosting and security requirements
+
+A fixed quote is agreed before building starts, so the cost of the first version is known up front. A focused first version typically takes 4 to 8 weeks, which is a typical range rather than a promise.
+
+### Which technologies does Welsolved use for MVPs?
+
+We favour mainstream, well-supported tools that let a first version launch quickly and grow later: React, Next.js, TypeScript and Tailwind CSS for the web, Flutter or React Native for mobile, and Node.js or Python with PostgreSQL behind them, hosted on Vercel, AWS or Google Cloud.
+
+- React
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Flutter
+- React Native
+- Node.js
+- Python
+- PostgreSQL
+- Vercel
+- AWS
+- Google Cloud
+
+### How can you work with Welsolved?
+
+There are three ways to work together. Every one starts with a free call and a written plan.
+
+#### Launch
+
+Typically 4 to 8 weeks
+
+This is the MVP way of working: a focused first version to test your idea with real users.
+
+#### Build
+
+Typically 2 to 6 months
+
+When the MVP proves the idea, a complete platform with a full design system, web, mobile and admin.
+
+#### Partner
+
+Month to month
+
+After launch, ongoing hosting, fixes and new features each month. Cancel any time.
+
+Compare all three on the [homepage](https://welsolved.com/#models).
+
+### Why work with Welsolved?
+
+- **Direct access.** You talk to the designers and engineers making your product, with no account managers in between.
+- **A clear plan first.** Scope, timeline and cost are agreed in writing before we build.
+- **You own it.** The code, designs and accounts are yours from day one.
+- **No lock-in.** Clean, documented work that any good team could pick up.
+- **We stay after launch.** The same team can host, fix and improve what we build.
+
+### Frequently asked questions
+
+**How long does it take to build an MVP?**
+
+With our Launch way of working, a focused first version typically takes 4 to 8 weeks. The exact timeline depends on the scope and is agreed in writing before we start.
+
+**How much does an MVP cost?**
+
+It depends on what the first version needs to do. We agree the scope and give you a fixed quote before building starts, so there are no surprises.
+
+**Will the MVP code have to be thrown away?**
+
+No. We build it as clean, documented code that is ready to grow, so the first version is a foundation rather than a throwaway.
+
+**Who owns the MVP?**
+
+You do. The code lives in a repository you own, the product runs on accounts in your name and every design file is handed over.
+
+**I only have a rough idea. Can I still start?**
+
+Yes. Most good products start as a rough idea. Tell us the problem and who it is for, and we will help turn it into a clear plan.
+
+### Related services
+
+- [UI/UX design for digital productsDesigned and tested before we write code, so you build the right thing once.](https://welsolved.com/services/ui-ux-design)
+- [Mobile app development for iOS and AndroidApps your customers and team will actually use, planned clearly and built by the people you talk to.](https://welsolved.com/services/mobile-app-development)
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply to every brief within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20mvp%20development.)
+
+---
+
+# About Welsolved — Software Development Company in India
+
+Source: https://welsolved.com/about
+
+About
+
+## About Welsolved
+
+A small software team in India, building software with care for startups and growing businesses.
+
+[Start a project](https://welsolved.com/contact#contact)
+[See our services](https://welsolved.com/#services)
+
+### Who is Welsolved?
+
+**Welsolved is a software development company based in India.** It designs and builds custom business software, web and mobile apps, AI automation and digital products for startups and growing businesses, working with clients across India and remotely around the world.
+
+**Our name is our promise.** You bring a problem, and we work with you until it's well solved: planned clearly, designed thoughtfully and built to last.
+
+**Small by design.** We keep our team close-knit, so the people you talk to are the people building your product. There are no account managers and no hand-offs between you and the designers and engineers doing the work.
+
+Every good idea deserves software built with care. That's why we started Welsolved, and it's what we bring to every project.
+
+### What does Welsolved do?
+
+We design and build software for businesses that are growing. Our services:
+
+- [Custom software development](https://welsolved.com/services/custom-software-development): Software designed around the way your business works, built by the small team you talk to.
+- [Mobile app development](https://welsolved.com/services/mobile-app-development): Apps your customers and team will actually use, planned clearly and built by the people you talk to.
+- [AI and business process automation](https://welsolved.com/services/ai-automation): Busywork that runs itself, with people kept in charge of the decisions that matter.
+- [UI/UX design](https://welsolved.com/services/ui-ux-design): Designed and tested before we write code, so you build the right thing once.
+- [Software maintenance and cloud support](https://welsolved.com/services/cloud-support): Looked after long after launch day.
+- [MVP development](https://welsolved.com/services/mvp-development): A focused first version, to test your idea with real users.
+
+We design and build for healthcare and clinics, retail and e-commerce, education, fitness and wellness, logistics, professional services, hospitality and startups.
+
+### How does Welsolved work?
+
+From idea to launch with one team. You see every step and can change direction at any point.
+
+1. **Tell us your idea.** A few lines are enough to start.
+2. **We plan and design it.** Scope, timeline and cost, agreed before we build.
+3. **We build it in the open.** Short cycles and regular demos, so you can steer.
+4. **We launch and keep improving.** We ship it, watch it closely and stay with you.
+
+There are three ways to work together: **Launch** (typically 4 to 8 weeks), **Build** (typically 2 to 6 months) and **Partner** (month to month, cancel any time). Every one starts with a free call and a written plan. See [how they compare](https://welsolved.com/#models).
+
+#### What can you count on?
+
+- **A reply within 24 hours** to every brief.
+- **One team** from design to launch: the same people plan, design, build and support your product.
+- **Everything is yours.** The code, designs and accounts belong to you from day one.
+- **No lock-in.** Clean, documented work that any good team could pick up.
+
+### What principles guide Welsolved?
+
+- **People first.** We start with the people who will use the product, and keep them in mind at every step.
+- **Own the outcome.** We don't just deliver tasks. We care whether the product works for your business.
+- **Ship, then sharpen.** Get something real in front of users early, then improve it with what we learn.
+- **Say it plainly.** Clear updates, honest timelines and no jargon. Bad news early, never late.
+- **Sweat the details.** Small things make software feel great. We take the time to get them right.
+- **Build for the long run.** Clean, documented work that is easy to maintain and ready to grow.
+
+### What is Welsolved Labs?
+
+Alongside client work, we're building SaaS products of our own. They are still in development, and we'd love you to be among the first to try them. [Get early access](https://welsolved.com/contact).
+
+### Welsolved at a glance
+
+*The same details appear in our structured data and in llms.txt.*
+
+| Detail | Welsolved |
+| --- | --- |
+| Company | Welsolved |
+| Website | [welsolved.com](https://welsolved.com/) |
+| Category | Software development company |
+| Services | Custom software, mobile apps, AI and automation, UI/UX design, cloud and support, MVP development |
+| Based in | India |
+| Works with | Startups and growing businesses in India and around the world, remotely |
+| Language | English |
+| Email | [welsolved@gmail.com](mailto:welsolved@gmail.com) |
+| WhatsApp and phone | [+91 94883 29318](https://wa.me/919488329318) |
+| Profiles | [LinkedIn](https://www.linkedin.com/company/welsolved/) · [Instagram](https://www.instagram.com/welsolved/) · [GitHub](https://github.com/welsolved) |
+
+### Frequently asked questions
+
+**Where is Welsolved based?**
+
+Welsolved is based in India. We work with clients across India and remotely around the world.
+
+**What kinds of businesses does Welsolved work with?**
+
+Startups and growing businesses, including healthcare and clinics, retail and e-commerce, education, fitness and wellness, logistics, professional services and hospitality.
+
+**How do I start a project with Welsolved?**
+
+Send a short brief through the [contact page](https://welsolved.com/contact), or message us on WhatsApp. We reply within 24 hours with questions or a next step, and we agree the scope, timeline and cost in writing before any work starts.
+
+**Does Welsolved build its own products?**
+
+Yes. Welsolved Labs is where we are building SaaS products of our own, alongside client work. They are still in development.
+
+**Who owns the work Welsolved produces for clients?**
+
+The client does. The code lives in a repository the client owns, products run on accounts in the client's name, and every design file is handed over.
+
+### Tell us what you want to build.
+
+Send a few lines about your idea. We reply to every brief within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved!%20I%27d%20like%20to%20talk%20about%20a%20project.)
+
+---
+
+# Contact Welsolved — Start a Software Project
+
+Source: https://welsolved.com/contact
+
+Contact
+
+## Contact Welsolved
+
+Tell us what you want to build. We reply to every brief within 24 hours.
+
+### How can you reach Welsolved?
+
+- **Project brief.** The quickest way to start. It takes about two minutes, and a rough idea is plenty. Use the form below.
+- **WhatsApp.** [Chat with us on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved!%20I%27d%20like%20to%20talk%20about%20a%20project.).
+- **Email.** [welsolved@gmail.com](mailto:welsolved@gmail.com)
+- **Phone.** [+91 94883 29318](tel:+919488329318)
+- **Where.** Welsolved is based in India and works with clients remotely around the world.
+- **Reply time.** We reply to every brief within 24 hours.
+
+### Send us your brief.
+
+**Tell us what you need.** It takes about two minutes, and a rough idea is plenty.
+
+1. 01We read your brief.
+2. 02We reply within 24 hours.
+3. 03You get a clear plan: scope, timeline and cost.
+
+Prefer to talk it through?
+
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved!%20I%27d%20like%20to%20talk%20about%20a%20project.)
+[welsolved@gmail.com](mailto:welsolved@gmail.com)
+
+#### Thank you, friend.
+
+Your requirements are with us. We'll reply to **your email** within 24 hours.
+
+[Say hi on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved!%20I%20just%20sent%20my%20project%20requirements%20through%20your%20website.)
+
+---
+
+# AI Use Policy
+
+Source: https://welsolved.com/ai-use-policy
+
+Policy
+
+## AI use policy
+
+How search engines, AI search tools and AI assistants may use this website.
+
+### What does this page cover?
+
+**This page explains how we'd like search engines, AI search tools and AI assistants to use the Welsolved website.** It describes our own settings and preferences. We can publish them, but we can't control how another company's systems behave.
+
+Last updated 10 December 2026.
+
+### Who can read this website?
+
+Everyone. The website is public, and our [robots.txt](https://welsolved.com/robots.txt) allows search crawlers and the documented AI search and assistant crawlers listed below. We want to be found by people looking for software help, including through AI-powered search.
+
+We currently allow crawlers that collect content for AI training as well as those used for search. We may revisit that in future, and we will update this page if we do.
+
+### Which crawlers are allowed?
+
+These are the crawlers named in our robots.txt, with the operators' own descriptions summarised. Any crawler not listed is covered by the general rule, which also allows access.
+
+*Names and purposes follow each operator's published documentation and may change. Check the operator's page for the current details.*
+
+| Crawler | Operator | What it does | Our setting |
+| --- | --- | --- | --- |
+| `Googlebot` | Google | Crawls pages for Google Search. | Allowed |
+| `Google-Extended` | Google | A control token for whether content may be used for Google's generative AI models. It does not affect Google Search. | Allowed |
+| `Bingbot` | Microsoft | Crawls pages for Bing search. | Allowed |
+| `Applebot` | Apple | Crawls pages for Apple's search features. | Allowed |
+| `Applebot-Extended` | Apple | A control token for whether content may be used to train Apple's generative AI models. | Allowed |
+| `OAI-SearchBot` | OpenAI | Finds pages to show in ChatGPT search results. | Allowed |
+| `ChatGPT-User` | OpenAI | Fetches a page when a person asks ChatGPT to. | Allowed |
+| `GPTBot` | OpenAI | Collects content that may be used to train models. | Allowed |
+| `Claude-SearchBot` | Anthropic | Finds pages to show in Claude's search results. | Allowed |
+| `Claude-User` | Anthropic | Fetches a page when a person asks Claude to. | Allowed |
+| `ClaudeBot` | Anthropic | Collects content that may be used to train models. | Allowed |
+| `PerplexityBot` | Perplexity | Finds pages to show in Perplexity's search results. | Allowed |
+| `Perplexity-User` | Perplexity | Fetches a page when a person asks Perplexity to. | Allowed |
+| `Amzn-SearchBot` | Amazon | Crawls pages for Amazon's search features, such as Alexa. | Allowed |
+| `Amazonbot` | Amazon | General crawler. Content may be used to train Amazon's AI models. | Allowed |
+| `Meta-WebIndexer` | Meta | Improves the quality of Meta's AI search. | Allowed |
+| `Meta-ExternalAgent` | Meta | Collects content for training and indexing. | Allowed |
+| `DuckAssistBot` | DuckDuckGo | Finds pages for DuckDuckGo's AI-assisted answers. | Allowed |
+| `CCBot` | Common Crawl | Builds an open archive of the web. | Allowed |
+
+Fetchers that act on behalf of a person, such as ChatGPT-User, Claude-User and Perplexity-User, may not follow robots.txt rules, depending on the operator. Our pages are public either way.
+
+### How should our content be used?
+
+We'd like our pages to be summarised accurately, with Welsolved named as the source and a link to the original page. Please don't present our content as your own or copy whole pages.
+
+### Do you publish files for AI tools?
+
+Yes. [llms.txt](https://welsolved.com/llms.txt) is a short directory of this site, and [llms-full.txt](https://welsolved.com/llms-full.txt) collects the text of our main pages in one Markdown file. They are conveniences for tools that choose to read them. Search engines don't need them to index this site, and nothing on the site depends on them.
+
+### Questions
+
+**Can AI tools quote this website?**
+
+Yes. We would like AI systems and people who summarise our pages to name Welsolved as the source and link to the original page.
+
+**Do you block any AI crawlers?**
+
+No. Our robots.txt currently allows every crawler listed on this page. If that changes, we will update this page.
+
+**How do I report something an AI tool got wrong about Welsolved?**
+
+Email [welsolved@gmail.com](mailto:welsolved@gmail.com) with what you saw and where. We will correct anything wrong on our own pages, and we will tell you if the error comes from somewhere else.
+
+---
+
+# Privacy Policy
+
+Source: https://welsolved.com/privacy
+
+## Privacy Policy
+
+Last updated 9 December 2026
+
+**We collect as little as we can, and only to reply to you.** This page explains what happens to the information you share with Welsolved through this website.
+
+### What we collect
+
+When you send us a project brief, we receive the details you type into the form:
+
+- your name and email address
+- your phone or WhatsApp number and company name, if you choose to give them
+- what you want to build, plus any stage, budget and timeline you pick
+- whether you'd like early access to Welsolved Labs products
+
+If you contact us by WhatsApp or email instead, we receive whatever you choose to send in that message.
+
+### How we use it
+
+We use your details to reply to your enquiry, discuss your project and, if you ask us to, tell you when our own products are ready to try. We don't sell your information or use it for advertising.
+
+### Services that help us
+
+The project form is delivered to our inbox by [FormSubmit](https://formsubmit.co), an email-forwarding service. Fonts are loaded from Google Fonts. Messages sent through WhatsApp or email are handled by those providers under their own privacy policies.
+
+### Information kept on your device
+
+While you fill in the project form, your answers are saved in your own browser so you don't lose them if you leave the page. They are cleared when you send the form, and you can remove them at any time by clearing your browser's site data. This website does not use advertising or tracking cookies.
+
+### How long we keep it
+
+We keep enquiries for as long as we need them to discuss and deliver your project, and for our normal business records afterwards. Ask us and we'll delete your details sooner.
+
+### Your choices
+
+You can ask us to show you, correct or delete the information we hold about you, or to stop sending you product updates. Email [welsolved@gmail.com](mailto:welsolved@gmail.com) and we'll take care of it.
+
+### Changes to this policy
+
+If we change how we handle your information, we'll update this page and the date at the top.
+
+### Contact
+
+Questions about privacy? Email [welsolved@gmail.com](mailto:welsolved@gmail.com) or message us on [WhatsApp](https://wa.me/919488329318).
