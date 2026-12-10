@@ -23,7 +23,7 @@ Explore services
 Built around the way your business works.
 
 Start a project
-[Learn more](https://welsolved.com/services/custom-software-development)
+[Learn more about custom software](https://welsolved.com/services/custom-software-development)
 Industries we serve
 
 ### Mobile apps.
@@ -31,28 +31,28 @@ Industries we serve
 For iOS and Android.
 
 Start an app
-[Learn more](https://welsolved.com/services/mobile-app-development)
+[Learn more about mobile apps](https://welsolved.com/services/mobile-app-development)
 
 ### AI and automation.
 
 Busywork that runs itself.
 
 Automate it
-[Learn more](https://welsolved.com/services/ai-automation)
+[Learn more about AI and automation](https://welsolved.com/services/ai-automation)
 
 ### UI/UX design.
 
 Designed and tested before we write code.
 
 Start designing
-[Learn more](https://welsolved.com/services/ui-ux-design)
+[Learn more about UI/UX design](https://welsolved.com/services/ui-ux-design)
 
 ### Cloud and support.
 
 Looked after long after launch day.
 
 Ask us
-[Learn more](https://welsolved.com/services/cloud-support)
+[Learn more about cloud and support](https://welsolved.com/services/cloud-support)
 
 ### What you can count on.
 
