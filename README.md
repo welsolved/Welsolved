@@ -5,7 +5,7 @@
 - Website: [welsolved.com](https://welsolved.com)
 - Email: welsolved@gmail.com
 - LinkedIn: [linkedin.com/company/welsolved](https://www.linkedin.com/company/welsolved/)
-- Facebook: [Welsolved on Facebook](https://www.facebook.com/p/Welsolved-Welsolved-61595551656682/)
+- Facebook: [Welsolved on Facebook](https://www.facebook.com/people/Welsolved/61597580315394/)
 - Instagram: [@welsolved](https://www.instagram.com/welsolved/)
 
 ## What we do
