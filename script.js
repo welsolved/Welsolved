@@ -62,7 +62,8 @@
 
   /* ---------- Highlight the nav link for the section on screen ---------- */
   const spyLinks = $$('.gn-link[href^="#"]');
-  const spyTargets = spyLinks.map((a) => document.getElementById(a.hash.slice(1))).filter(Boolean);
+  // Watch every homepage section, so the highlight clears on sections without a link.
+  const spyTargets = spyLinks.length ? $$("main > [id]") : [];
   if ("IntersectionObserver" in window && spyTargets.length) {
     const spy = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
