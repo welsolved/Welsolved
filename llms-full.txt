@@ -1,6 +1,6 @@
 # Welsolved: full text of the main pages and blog posts
 
-> Welsolved is a software development company based in India. It designs and builds custom business software, web and mobile apps, AI automation and digital products for startups and growing businesses in India and around the world.
+> Welsolved is a software development company based in Chennai, India. It designs and builds custom business software, web and mobile apps, AI automation and digital products for startups and growing businesses in India and around the world.
 
 This file collects the text of the main pages and blog posts of https://welsolved.com in one place, as Markdown. The pages themselves are the source of truth. Contact: welsolved@gmail.com, +919488329318.
 
@@ -1533,7 +1533,7 @@ A small software team in India, building software with care for startups and gro
 
 ### Who is Welsolved?
 
-**Welsolved is a software development company based in India.** It designs and builds custom business software, web and mobile apps, AI automation and digital products for startups and growing businesses, working with clients across India and remotely around the world.
+**Welsolved is a software development company based in Chennai, India.** It designs and builds custom business software, web and mobile apps, AI automation and digital products for startups and growing businesses, working with clients across India and remotely around the world.
 
 **Our name is our promise.** You bring a problem, and we work with you until it's well solved: planned clearly, designed thoughtfully and built to last.
 
@@ -1606,7 +1606,7 @@ Alongside client work, we're building SaaS products of our own. They are still i
 
 **Where is Welsolved based?**
 
-Welsolved is based in India. We work with clients across India and remotely around the world.
+Welsolved is based in Chennai, India. We work with clients across India and remotely around the world.
 
 **What kinds of businesses does Welsolved work with?**
 
@@ -1649,7 +1649,7 @@ Tell us what you want to build. We reply to every brief within 24 hours.
 - **WhatsApp.** [Chat with us on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved!%20I%27d%20like%20to%20talk%20about%20a%20project.).
 - **Email.** [welsolved@gmail.com](mailto:welsolved@gmail.com)
 - **Phone.** [+91 94883 29318](tel:+919488329318)
-- **Where.** Welsolved is based in India and works with clients remotely around the world.
+- **Where.** Welsolved is based in Chennai, India, and works with clients across India and remotely around the world.
 - **Reply time.** We reply to every brief within 24 hours.
 
 ### Send us your brief.
