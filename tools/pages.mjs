@@ -20,7 +20,9 @@ export const GROUPS = {
     { path: "/site-map", file: "site-map.html" },
     { path: "/ai-use-policy", file: "ai-use-policy.html" },
   ],
+  // the hub comes first, then the individual services
   services: [
+    { path: "/services", file: "services/index.html" },
     { path: "/services/custom-software-development", file: "services/custom-software-development.html",
       images: [{ path: "/assets/diagrams/custom-software-development.svg", title: "Three questions that help decide between a standard tool and custom software." }] },
     { path: "/services/mobile-app-development", file: "services/mobile-app-development.html",

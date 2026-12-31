@@ -957,6 +957,12 @@ h1, h2, h3, h4 { margin: 0; font-family: var(--display); font-weight: 600; color
 .card h3 { margin-top: 22px; font-size: 19px; line-height: 1.25; letter-spacing: -.01em; }
 .card p { margin-top: 6px; font-size: 15px; line-height: 1.45; color: var(--ink-2); }
 .card .more { display: inline-block; margin-top: 16px; font-size: 15px; }
+.guides { padding-top: 0; }
+.guides .card { position: relative; }
+.guides .card h3 { margin-top: 0; }
+.guides .card h3 a { color: inherit; text-decoration: none; }
+.guides .card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.guides .card:hover h3 a { color: var(--blue); }
 .on-dark .card { background: var(--night-2); border: 1px solid var(--on-dark-hair); }
 .on-dark .card .icon { color: var(--link-dark); }
 .on-dark .card:nth-child(even) .icon { color: #b08cff; }
@@ -1294,7 +1300,7 @@ html.has-subnav { scroll-padding-top: calc(var(--gn-h) + var(--ln-h) + 16px); }
 @media (max-width: 734px) {
   .sp-hero { padding: 56px 0 36px; }
   .sp h2 { font-size: 27px; }
-  .sp-ways, .sp-related { grid-template-columns: minmax(0, 1fr); }
+  .sp-ways, .sp ul.sp-related { grid-template-columns: minmax(0, 1fr); }
   .sp-cta { padding: 36px 22px; }
 }
 

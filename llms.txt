@@ -6,6 +6,7 @@ Welsolved is a small team: the designers and engineers you talk to are the peopl
 
 ## Services
 
+- [Software Development Services](https://welsolved.com/services): Compare Welsolved’s software services: custom software, mobile apps, AI automation, UI/UX design, cloud support and MVPs. See which one fits your situation.
 - [Custom Software Development Company in India](https://welsolved.com/services/custom-software-development): Welsolved designs and builds custom business software, web apps and SaaS products for startups and growing businesses in India. Scope and cost agreed first.
 - [Mobile App Development Company in India](https://welsolved.com/services/mobile-app-development): Welsolved designs and builds iOS and Android apps with Flutter, React Native, Swift and Kotlin for startups and growing businesses in India. Plan agreed first.
 - [AI Automation Services for Businesses](https://welsolved.com/services/ai-automation): Welsolved builds AI and business automation: workflows, assistants and integrations that remove repetitive work for startups and growing businesses in India.
@@ -15,7 +16,7 @@ Welsolved is a small team: the designers and engineers you talk to are the peopl
 
 ## Company
 
-- [Custom Software, Apps & AI Automation](https://welsolved.com/): Welsolved builds custom business software, web and mobile apps, AI automation and digital products for startups and growing businesses in India.
+- [Software Development Company in India](https://welsolved.com/): Welsolved is a software development company in India. We design and build custom software, mobile apps and AI automation for startups and growing businesses.
 - [About Welsolved — Software Development Company in India](https://welsolved.com/about): Welsolved is a small software development company in India building custom software, apps and AI automation for startups and growing businesses worldwide.
 - [Contact Welsolved — Start a Software Project](https://welsolved.com/contact): Contact Welsolved to start a software project. Send a brief, chat on WhatsApp or email us. We reply to every brief within 24 hours.
 - [Privacy Policy](https://welsolved.com/privacy): How Welsolved handles the information you share through this website.
