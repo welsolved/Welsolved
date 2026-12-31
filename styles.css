@@ -11,7 +11,7 @@
   --page: #f5f5f7;
   --ink: #0b0d1f;
   --ink-2: rgba(11, 13, 31, .72);
-  --ink-3: rgba(11, 13, 31, .56);
+  --ink-3: rgba(11, 13, 31, .62); /* 4.5:1 or better on white, --page and card hover */
   --hair: rgba(11, 13, 31, .1);
   --hair-2: rgba(11, 13, 31, .17);
 
@@ -720,13 +720,13 @@ h1, h2, h3, h4 { margin: 0; font-family: var(--display); font-weight: 600; color
 .flow-tab {
   position: relative; padding: 20px 0 22px; text-align: left;
   border: 0; border-bottom: 1px solid var(--hair); background: none; cursor: pointer;
-  opacity: .45; transition: opacity .3s;
 }
-.flow-tab:hover { opacity: .75; }
-.flow-tab.is-active { opacity: 1; }
-.flow-num { display: block; margin-bottom: 4px; font-size: 12px; font-weight: 600; color: var(--blue); }
-.flow-title { display: block; font: 600 19px/1.25 var(--display); letter-spacing: -.012em; }
-.flow-desc { display: block; margin-top: 4px; font-size: 15px; line-height: 1.45; color: var(--ink-2); }
+.flow-num { display: block; margin-bottom: 4px; font-size: 12px; font-weight: 600; color: var(--ink-3); transition: color .3s; }
+.flow-title { display: block; font: 600 19px/1.25 var(--display); letter-spacing: -.012em; color: var(--ink-3); transition: color .3s; }
+.flow-desc { display: block; margin-top: 4px; font-size: 15px; line-height: 1.45; color: var(--ink-3); transition: color .3s; }
+.flow-tab:hover .flow-title, .flow-tab.is-active .flow-title { color: var(--ink); }
+.flow-tab.is-active .flow-num { color: var(--blue); }
+.flow-tab.is-active .flow-desc { color: var(--ink-2); }
 .flow-bar { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; overflow: hidden; }
 .flow-bar i { display: block; width: 100%; height: 100%; background: var(--blue); transform: scaleX(0); transform-origin: left; }
 .flow-tab.is-active .flow-bar i { animation: fill 6.5s linear forwards; }
@@ -1173,12 +1173,11 @@ h1, h2, h3, h4 { margin: 0; font-family: var(--display); font-weight: 600; color
 .ft-col a { color: var(--ink-2); text-decoration: none; overflow-wrap: anywhere; }
 .ft-col a:hover { color: var(--ink); text-decoration: underline; }
 .ft-more { padding: 18px 0 10px; }
-.ft-more a { color: var(--blue); text-decoration: none; }
-.ft-more a:hover { text-decoration: underline; }
+.ft-more a { color: var(--blue); }
 .ft-legal { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 28px; padding-top: 10px; border-top: 1px solid var(--hair); margin-top: 8px; }
 .ft-legal-links { display: flex; flex-wrap: wrap; }
 .ft-legal-links li + li::before { content: ""; display: inline-block; width: 1px; height: 10px; margin: 0 10px; background: var(--hair-2); vertical-align: -1px; }
-.ft-legal-links a { color: var(--ink-2); text-decoration: none; }
+.ft-legal-links a { display: inline-block; padding: 5px 0; color: var(--ink-2); text-decoration: none; }
 .ft-legal-links a:hover { text-decoration: underline; }
 .ft-locale { margin-left: auto; color: var(--ink-2); }
 @media (max-width: 834px) { .ft-dir { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 28px; } }
@@ -1250,6 +1249,11 @@ html.has-subnav { scroll-padding-top: calc(var(--gn-h) + var(--ln-h) + 16px); }
 .sp strong { font-weight: 600; color: var(--ink); }
 .sp a { color: var(--blue); text-decoration: none; }
 .sp a:hover { text-decoration: underline; }
+/* links inside running text are underlined, so colour is not the only cue */
+.sp :is(p, li, td) a:not(.btn, .bl-card, .sp-related a),
+.legal p a, .legal li a, p .text-link, .ft-more a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+.sp :is(p, li, td) a:not(.btn, .bl-card, .sp-related a):hover,
+.legal p a:hover, .legal li a:hover, p .text-link:hover, .ft-more a:hover { text-decoration-thickness: 2px; }
 .sp .answer { margin-top: 18px; padding: 22px 26px; border-radius: var(--r-lg); background: var(--page); font-size: 19px; line-height: 1.5; color: var(--ink); }
 .sp .answer strong { color: var(--ink); }
 .sp .note { font-size: 14px; color: var(--ink-3); }
