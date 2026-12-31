@@ -6,14 +6,14 @@ This file collects the text of the main pages and blog posts of https://welsolve
 
 ---
 
-# Custom Software, Apps & AI Automation
+# Software Development Company in India
 
 Source: https://welsolved.com/
 
 ## Have an idea?
 Consider it Welsolved.
 
-Software, designed and built for growing businesses.
+A software development company in India, building for startups and growing businesses.
 
 Start a project
 Explore services
@@ -138,7 +138,7 @@ Hosting, monitoring, fixes and new features, for as long as you need us.
 
 ### Which way of working is right for you?
 
-**Three simple ways to work with us.** Every one starts with a free call and a written plan.
+**Three simple ways to work with us.** Every one starts with a free call and a written plan. [Compare our services](https://welsolved.com/services)
 
 #### Launch
 
@@ -330,6 +330,26 @@ You do. The code lives in a repository you own, the product runs on accounts in 
 
 We grow carefully, but we're always glad to meet great engineers, designers and product people. Send your work to [welsolved@gmail.com](mailto:welsolved@gmail.com?subject=Working%20at%20Welsolved).
 
+### Planning a project?
+
+**Start with a guide.** Plain-language answers to the questions people ask before they build. [See all guides](https://welsolved.com/blog)
+
+#### [How to choose a software company](https://welsolved.com/blog/how-to-choose-a-software-development-company)
+
+What to check, and what to ask, before you sign.
+
+#### [What decides cost and timeline](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
+
+The factors that matter most, and how to get an estimate you can trust.
+
+#### [Custom or off-the-shelf?](https://welsolved.com/blog/custom-software-vs-off-the-shelf)
+
+How to decide between a ready-made tool and your own software.
+
+#### [How to scope an MVP](https://welsolved.com/blog/how-to-scope-an-mvp)
+
+What to build first, and what to leave out.
+
 Contact
 
 ### Let's build something.
@@ -350,6 +370,89 @@ Prefer to talk it through?
 Your requirements are with us. We'll reply to **your email** within 24 hours.
 
 [Say hi on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved!%20I%20just%20sent%20my%20project%20requirements%20through%20your%20website.)
+
+---
+
+# Software Development Services
+
+Source: https://welsolved.com/services
+
+Services
+
+## Software development services
+
+Everything it takes to plan, design, build and look after software, from one small team in India.
+
+[Start a project](https://welsolved.com/contact#contact)
+Find the right service
+
+### What services does Welsolved offer?
+
+**Welsolved offers six services: custom software development, mobile app development, AI and business automation, UI/UX design, software maintenance and cloud support, and MVP development.** We work with startups and growing businesses across India and remotely around the world.
+
+- [Custom software developmentInternal tools, customer portals, web applications and SaaS products, designed around the way your business works.](https://welsolved.com/services/custom-software-development)
+- [Mobile app developmentiOS and Android apps with the backend, admin panel and app store release preparation they need.](https://welsolved.com/services/mobile-app-development)
+- [AI and business automationEnquiry handling, document extraction, messaging flows and reports that run without someone doing every step by hand.](https://welsolved.com/services/ai-automation)
+- [UI/UX designUser flows, wireframes, prototypes and design systems for web, mobile and admin products.](https://welsolved.com/services/ui-ux-design)
+- [Software maintenance and cloud supportHosting, monitoring, fixes, updates and new features each month for a product that is already live.](https://welsolved.com/services/cloud-support)
+- [MVP development for startupsA focused first version with a fixed quote, to test your idea with real users.](https://welsolved.com/services/mvp-development)
+
+### Which service fits your situation?
+
+You don't need to know the name of the service. Find the line that sounds most like you.
+
+*A starting point. If two lines fit, tell us about both and we will suggest where to begin.*
+
+| Your situation | Start with | What you get first |
+| --- | --- | --- |
+| Your team copies data between spreadsheets, email and several apps | [Custom software](https://welsolved.com/services/custom-software-development) | A tool built around your process, connected to the systems you use |
+| The same task happens many times and follows a pattern | [AI and automation](https://welsolved.com/services/ai-automation) | One workflow automated first, with a person approving what matters |
+| Customers or staff need to do something often, on the move | [Mobile app](https://welsolved.com/services/mobile-app-development) | An iOS and Android app, plus the backend and admin panel behind it |
+| You have an idea and want to test demand before spending a large budget | [MVP development](https://welsolved.com/services/mvp-development) | The smallest working version that real people can use |
+| People struggle to use your product, or you need to see it before building | [UI/UX design](https://welsolved.com/services/ui-ux-design) | Tested screens and a clickable prototype, ready for developers |
+| Your product is live and nobody is looking after it | [Maintenance and support](https://welsolved.com/services/cloud-support) | A review of how it runs today, then monthly care |
+
+### Can you combine services?
+
+Yes, and most projects do. A mobile app needs design before it is built and support after it launches. An internal tool often includes some automation. You can also take one service on its own: for example, use our design work with your own developers, or have us look after a product another team built.
+
+When services are combined, the same small team carries the work through, so nothing is lost in hand-over.
+
+### How does a project start?
+
+Every service starts the same way, with a free call and a written plan. The scope, timeline and cost are agreed in writing before any work begins, and the code, designs and accounts are yours.
+
+#### Launch
+
+Typically 4 to 8 weeks
+
+A focused first version, to test your idea with real users.
+
+#### Build
+
+Typically 2 to 6 months
+
+A complete product or platform, designed and engineered end to end.
+
+#### Partner
+
+Month to month
+
+An ongoing team to support, improve and grow your product.
+
+Compare all three on the [homepage](https://welsolved.com/#models).
+
+### Guides to help you decide
+
+- [How to choose a software development company: what to check before you signA practical checklist for comparing software teams, and the questions that reveal the most.](https://welsolved.com/blog/how-to-choose-a-software-development-company)
+- [What decides the cost and timeline of a software projectThe factors that matter most, and how to get an estimate you can trust.](https://welsolved.com/blog/software-project-cost-and-timeline-factors)
+
+### Not sure which one you need?
+
+Send a few lines about the problem. We reply to every brief within 24 hours.
+
+[Start a project](https://welsolved.com/contact#contact)
+[Chat on WhatsApp](https://wa.me/919488329318?text=Hi%20Welsolved%21%20I%27d%20like%20to%20talk%20about%20a%20project.)
 
 ---
 
@@ -1426,7 +1529,7 @@ About
 A small software team in India, building software with care for startups and growing businesses.
 
 [Start a project](https://welsolved.com/contact#contact)
-[See our services](https://welsolved.com/#services)
+[See our services](https://welsolved.com/services)
 
 ### Who is Welsolved?
 

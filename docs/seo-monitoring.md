@@ -25,7 +25,7 @@ Record the numbers in a sheet, one row per month. Compare with the month before 
 
 | Measure | Where | What a good sign looks like | If it is poor |
 |---|---|---|---|
-| Indexed pages | Search Console → Pages | All 12 sitemap URLs indexed | Open the page in URL Inspection, read the reason, fix it, request indexing |
+| Indexed pages | Search Console → Pages | Every URL in the sitemap indexed (40 at the end of 2026) | Open the page in URL Inspection, read the reason, fix it, request indexing |
 | Sitemap status | Search Console → Sitemaps, Bing → Sitemaps | "Success", discovered count equals submitted count | Fetch `/sitemap.xml` and each child file by hand and look for errors |
 | Impressions, clicks, CTR, average position | Search Console → Performance, by page and by query | Impressions rising for the keywords in the table below | Low CTR with good position: rewrite the title and description. Low impressions: the page may not answer the query yet |
 | Queries we did not plan for | Search Console → Performance → Queries | New questions people ask that we could answer | Add a section or FAQ to the closest page, or plan an article |
@@ -45,7 +45,8 @@ Refine this list from Search Console after 4 to 8 weeks of data. Keep what peopl
 
 | Page | Main phrase | Related |
 |---|---|---|
-| `/` | custom software development company India | software development company India |
+| `/` | software development company in India | software company for startups, software development company India |
+| `/services` | software development services | software development services India, software services for startups |
 | `/services/custom-software-development` | custom software development | business software development, web application development, SaaS development |
 | `/services/mobile-app-development` | mobile app development India | iOS and Android app development, Flutter app development |
 | `/services/ai-automation` | AI automation for business | business process automation, AI workflow automation, WhatsApp automation |

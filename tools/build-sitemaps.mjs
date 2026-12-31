@@ -4,9 +4,10 @@
  *
  *   node tools/build-sitemaps.mjs
  *
- * - <lastmod> is the date of the last git commit that touched the page's source
- *   file (or today, if that file has uncommitted changes). A deploy on its own
- *   never changes any date.
+ * - <lastmod> is the date of the last git commit that changed the page's own content,
+ *   meaning anything inside <main> (or today, if that has uncommitted changes).
+ *   Header, footer and nav edits and deploys never change any date, because search
+ *   engines stop trusting <lastmod> when it moves without a real change.
  * - Every URL is checked: the source file must exist, carry a self-referencing
  *   canonical and not be marked noindex. The build stops if any check fails.
  * - Google ignores <priority> and <changefreq>, so they are not written.
@@ -31,10 +32,12 @@ const git = (...args) => {
 
 const today = new Date().toISOString().slice(0, 10);
 
+const mainOf = (html) => (html.replace(/\r\n/g, "\n").match(/<main[\s\S]*<\/main>/) || [""])[0].trim();
+
 const lastmod = (file) => {
-  const dirty = git("status", "--porcelain", "--", file) !== "";
-  if (dirty) return today;
-  const iso = git("log", "-1", "--format=%cI", "--", file);
+  const committed = git("show", `HEAD:${file}`);
+  if (mainOf(committed) !== mainOf(readFileSync(join(ROOT, file), "utf8"))) return today;
+  const iso = git("log", "-s", "--format=%cI", "-L", `/<main/,/<\\/main>/:${file}`).split("\n")[0];
   return iso ? iso.slice(0, 10) : today;
 };
 
