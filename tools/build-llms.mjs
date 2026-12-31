@@ -18,7 +18,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f) => readFileSync(join(ROOT, f), "utf8");
 
 const SUMMARY =
-  "Welsolved is a software development company based in India. It designs and builds custom business software, " +
+  "Welsolved is a software development company based in Chennai, India. It designs and builds custom business software, " +
   "web and mobile apps, AI automation and digital products for startups and growing businesses in India and around the world.";
 
 // ---------- facts read from the homepage's structured data, so they never drift ----------

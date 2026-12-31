@@ -1,6 +1,6 @@
 # Welsolved
 
-> Welsolved is a software development company based in India. It designs and builds custom business software, web and mobile apps, AI automation and digital products for startups and growing businesses in India and around the world.
+> Welsolved is a software development company based in Chennai, India. It designs and builds custom business software, web and mobile apps, AI automation and digital products for startups and growing businesses in India and around the world.
 
 Welsolved is a small team: the designers and engineers you talk to are the people building your product. Work is planned first, with scope, timeline and cost agreed in writing, then built with regular demos. Clients own the code, designs and accounts. Contact: welsolved@gmail.com, WhatsApp or phone +919488329318, or https://welsolved.com/contact. Profiles: https://www.linkedin.com/company/welsolved/, https://www.facebook.com/people/Welsolved/61597580315394/, https://www.instagram.com/welsolved/, https://github.com/welsolved.
 
@@ -17,7 +17,7 @@ Welsolved is a small team: the designers and engineers you talk to are the peopl
 ## Company
 
 - [Welsolved: Software Development Company in India](https://welsolved.com/): Welsolved is a software development company in India. We design and build custom software, mobile apps and AI automation for startups and growing businesses.
-- [About Welsolved — Software Development Company in India](https://welsolved.com/about): Welsolved is a small software development company in India building custom software, apps and AI automation for startups and growing businesses worldwide.
+- [About Welsolved — Software Development Company in India](https://welsolved.com/about): Welsolved is a small software development company in Chennai, India, building custom software, apps and AI automation for startups and businesses worldwide.
 - [Contact Welsolved — Start a Software Project](https://welsolved.com/contact): Contact Welsolved to start a software project. Send a brief, chat on WhatsApp or email us. We reply to every brief within 24 hours.
 - [Privacy Policy](https://welsolved.com/privacy): How Welsolved handles the information you share through this website.
 - [AI Use Policy](https://welsolved.com/ai-use-policy): How the Welsolved website treats search engines, AI search tools and AI assistants: which crawlers are allowed, how to quote us and how to report errors.
